@@ -61,6 +61,14 @@ p { margin: .4rem 0; }
   background: var(--accent); color: var(--accent-ink);
 }
 .topbar h1 { font-size: 1.1rem; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar h1 { flex: 1; min-width: 0; }
+.cook-top {
+  flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; cursor: pointer;
+  border: 2px solid currentColor; background: transparent; color: inherit;
+  font-size: 1.2rem; font-weight: 700; line-height: 1; opacity: .75;
+  display: flex; align-items: center; justify-content: center; transition: .15s;
+}
+.cook-top.on { background: var(--ok); border-color: #fff; color: #fff; opacity: 1; }
 .back {
   background: none; border: 0; color: inherit; font-size: 2rem; line-height: 1;
   padding: 0 .5rem 0 0; cursor: pointer;

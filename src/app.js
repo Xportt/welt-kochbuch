@@ -314,6 +314,7 @@
     if (!e) return notFound();
     const { r, c } = e;
     setTitle(r.title, true);
+    queueMicrotask(updCookTop);
     const servings = S.shop.recipes[id] || S.servings[id] || r.servings;
     const f = servings / r.servings;
     const checkedI = session.ings[id] || (session.ings[id] = new Set());
@@ -607,17 +608,8 @@
         } catch (e) { if (e.name !== 'AbortError') { try { await navigator.clipboard.writeText(text); toast('In die Zwischenablage kopiert'); } catch { toast('Teilen nicht möglich'); } } }
         break;
       }
-      case 'cook':
-        S.cooked[rid] = { date: today(), rating: 0, note: '' };
-        // Rezept ist gekocht: von der Einkaufsliste nehmen
-        if (S.shop.recipes[rid]) delete S.shop.recipes[rid];
-        save();
-        toast(countryDone(recipes.get(rid).c) ? `🎉 ${recipes.get(rid).c.flag} ${esc(recipes.get(rid).c.name)} bereist!` : '✅ Gekocht!');
-        keepScroll(() => viewRecipe(rid));
-        break;
-      case 'uncook':
-        if (confirm('Eintrag (inkl. Bewertung und Notiz) entfernen?')) { delete S.cooked[rid]; save(); keepScroll(() => viewRecipe(rid)); }
-        break;
+      case 'cook': markCooked(rid); break;
+      case 'uncook': unmarkCooked(rid); break;
       case 'rate': S.cooked[rid].rating = +el.dataset.n; save(); keepScroll(() => viewRecipe(rid)); break;
       case 'wake': await toggleWake(); break;
       case 'start-plan':
@@ -646,6 +638,38 @@
         break;
     }
   });
+  function markCooked(rid) {
+    S.cooked[rid] = { date: today(), rating: 0, note: '' };
+    // Rezept ist gekocht: von der Einkaufsliste nehmen
+    if (S.shop.recipes[rid]) delete S.shop.recipes[rid];
+    save();
+    const c = recipes.get(rid).c;
+    toast(countryDone(c) ? `🎉 ${c.flag} ${esc(c.name)} bereist!` : '✅ Gekocht!');
+    keepScroll(() => viewRecipe(rid));
+  }
+  function unmarkCooked(rid) {
+    if (!confirm('Nicht mehr als gekocht markieren? Bewertung und Notiz werden dabei gelöscht.')) return;
+    delete S.cooked[rid];
+    save();
+    keepScroll(() => viewRecipe(rid));
+  }
+  // Häkchen oben rechts in der Kopfzeile (nur in der Rezeptansicht sichtbar)
+  const cookTop = $('#cookTop');
+  cookTop.addEventListener('click', () => {
+    const rid = route().arg;
+    if (!recipes.has(rid)) return;
+    isCooked(rid) ? unmarkCooked(rid) : markCooked(rid);
+  });
+  function updCookTop() {
+    const { name, arg } = route();
+    const show = name === 'rezept' && recipes.has(arg);
+    cookTop.hidden = !show;
+    if (!show) return;
+    const on = isCooked(arg);
+    cookTop.classList.toggle('on', on);
+    cookTop.setAttribute('aria-label', on ? 'Gekocht – antippen zum Zurücknehmen' : 'Als gekocht markieren');
+    cookTop.title = cookTop.getAttribute('aria-label');
+  }
   function keepScroll(fn) { const y = scrollY; fn(); scrollTo(0, y); }
 
   // Bildschirm beim Kochen anlassen
@@ -700,6 +724,7 @@
       case 'mehr': viewMore(); break;
       default: notFound();
     }
+    updCookTop();
     document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('active', a.dataset.tab === TAB_OF[name]));
     updateBadge();
   }

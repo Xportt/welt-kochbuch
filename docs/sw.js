@@ -1,6 +1,6 @@
 // Service Worker: speichert die komplette App auf dem Gerät, damit sie offline läuft.
 // VERSION und FILES werden von tools/build.mjs eingesetzt.
-const VERSION = '899eb7328e';
+const VERSION = 'ac302ed6f5';
 const FILES = ["./","./app.js","./data.js","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest","./robots.txt","./styles.css"];
 const CACHE = 'weltkochbuch-' + VERSION;
 
