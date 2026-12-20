@@ -3,9 +3,10 @@ import sys
 from PIL import Image, ImageDraw
 
 OUT = sys.argv[1]
-BG = (200, 85, 61)
-CREAM = (250, 243, 232)
-DARK = (120, 45, 30)
+BG = (13, 10, 11)
+CREAM = (243, 239, 245)
+DARK = (69, 73, 85)
+LIME = (114, 176, 29)
 
 def draw(size, maskable=False):
     s = 4  # Supersampling
@@ -34,9 +35,9 @@ def draw(size, maskable=False):
     tw = w / 7
     for i in range(4):
         x = fx - w / 2 + i * (w - tw) / 3
-        d.rounded_rectangle([x, top, x + tw, top + r * 0.5], radius=tw / 2, fill=CREAM)
-    d.rounded_rectangle([fx - w / 2, top + r * 0.38, fx + w / 2, top + r * 0.58], radius=tw, fill=CREAM)
-    d.rounded_rectangle([fx - tw * 0.8, top + r * 0.5, fx + tw * 0.8, bot], radius=tw * 0.8, fill=CREAM)
+        d.rounded_rectangle([x, top, x + tw, top + r * 0.5], radius=tw / 2, fill=LIME)
+    d.rounded_rectangle([fx - w / 2, top + r * 0.38, fx + w / 2, top + r * 0.58], radius=tw, fill=LIME)
+    d.rounded_rectangle([fx - tw * 0.8, top + r * 0.5, fx + tw * 0.8, bot], radius=tw * 0.8, fill=LIME)
     return img.resize((size, size), Image.LANCZOS)
 
 draw(192).save(f"{OUT}/icon-192.png")

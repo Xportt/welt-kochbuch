@@ -28,12 +28,11 @@
   }
   const ing = (key) => KB.ingredients[key] || [key, 'trocken', 'vorrat'];
   const kind = (key) => ing(key)[2];
-  const planIndex = new Map(KB.plan.map((id, i) => [id, i]));
   const freshOf = (r) => new Set(r.ingredients.map((i) => i.key).filter((k) => kind(k) === 'frisch'));
   const specialOf = (r) => new Set(r.ingredients.map((i) => i.key).filter((k) => kind(k) === 'vorrat'));
 
   // ---------- Zustand ----------
-  const defaults = () => ({ cooked: {}, shop: { recipes: {}, checked: {}, extra: [] }, planStart: null, servings: {}, hideInstall: false });
+  const defaults = () => ({ cooked: {}, shop: { recipes: {}, checked: {}, extra: [] }, pick: null, skipped: [], servings: {}, hideInstall: false });
   let S;
   try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(STORE_KEY) || '{}')); } catch { S = defaults(); }
   S.shop = Object.assign(defaults().shop, S.shop);
@@ -47,8 +46,6 @@
   const today = () => toISO(new Date());
   function toISO(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
   function parseISO(s) { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); }
-  function monday(d) { const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
-  const fmtDate = (d) => d.toLocaleDateString('de-DE', { day: 'numeric', month: 'short' });
   const fmtDateLong = (s) => parseISO(s).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
   const fmtTime = (m) => {
     if (m >= 1440) { const d = Math.round(m / 720) / 2; return `${String(d).replace('.', ',')} ${d === 1 ? 'Tag' : 'Tage'}`; }
@@ -122,12 +119,21 @@
   }
 
   // ---------- Plan ----------
-  function currentWeek() {
-    if (!S.planStart) return -1;
-    const diff = Math.floor((monday(new Date()) - parseISO(S.planStart)) / (7 * 864e5));
-    return diff;
+  // Reihenfolge: berechneter Plan, übersprungene Länder ans Ende
+  function planOrder() {
+    const skipped = S.skipped.filter((id) => countries.has(id));
+    return [...KB.plan.filter((id) => !skipped.includes(id)), ...skipped];
   }
-  function weekDate(i) { const d = parseISO(S.planStart); d.setDate(d.getDate() + i * 7); return d; }
+  // Das aktuelle Land: selbst gewählt, sonst das erste noch nicht bereiste im Plan
+  function currentCountry() {
+    if (S.pick && countries.has(S.pick) && !countryDone(countries.get(S.pick))) return countries.get(S.pick);
+    const id = planOrder().find((cid) => !countryDone(countries.get(cid)));
+    return id ? countries.get(id) : null;
+  }
+  function daysSinceLastCook() {
+    const dates = Object.values(S.cooked).map((v) => v.date).sort();
+    return dates.length ? Math.round((parseISO(today()) - parseISO(dates[dates.length - 1])) / 864e5) : null;
+  }
   function sharedFresh(aId, bId) {
     const fa = new Set(), fb = new Set();
     for (const r of countries.get(aId).recipes) if (r.type === 'main') freshOf(r).forEach((k) => fa.add(k));
@@ -199,27 +205,27 @@
         <p class="small">${installHint()}</p>${deferredPrompt ? '<button class="btn block" data-act="install">Jetzt installieren</button>' : ''}</div>`;
     }
 
-    const w = currentWeek();
-    if (w >= 0 && w < KB.plan.length) {
-      const c = countries.get(KB.plan[w]);
-      const next = KB.plan[w + 1] ? countries.get(KB.plan[w + 1]) : null;
+    const cur = currentCountry();
+    if (cur) {
+      const c = cur;
+      const since = daysSinceLastCook();
+      const station = nCountries + 1;
       h += `<div class="card hero">
-        <div class="muted small">Woche ${w + 1} von ${KB.plan.length} · ${fmtDate(weekDate(w))} – ${fmtDate(new Date(weekDate(w).getTime() + 6 * 864e5))}</div>
-        <a href="#/land/${c.id}" class="row" style="margin:.4rem 0"><span class="flag big">${c.flag}</span><span class="grow"><div style="font-size:1.4rem;font-weight:700">${esc(c.name)}</div>${dots(c)}</span><span class="chev">›</span></a>
+        <div class="row between"><span class="eyebrow">${nCountries ? `Station ${station} von ${total}` : 'Deine erste Station'}</span>${S.pick === c.id ? '<span class="chip glass">selbst gewählt</span>' : ''}</div>
+        <a href="#/land/${c.id}" class="row hero-head"><span class="flag big">${c.flag}</span><span class="grow"><div class="hero-title">${esc(c.name)}</div><div class="hero-sub">${esc(c.region)}</div></span><span class="chev">›</span></a>
+        <p class="hero-sub">Such dir eins der Gerichte aus. Sobald du ein Hauptgericht abhakst, geht die Reise weiter.</p>
         <div class="list">${c.recipes.map((r) => recipeItem(r, c, true)).join('')}</div>
-        ${next ? `<p class="small muted" style="margin-top:.7rem">Nächste Woche: ${next.flag} ${esc(next.name)}${(() => { const s = sharedFresh(c.id, next.id); return s.length ? ` – Reste wiederverwendbar: ${s.map((k) => esc(ing(k)[0])).join(', ')}` : ''; })()}</p>` : ''}
+        <div class="btns"><a class="btn glass sm" href="#/laender">Anderes Land wählen</a><button class="btn glass sm" data-act="skip" data-id="${c.id}">Überspringen</button></div>
+        ${since !== null && since >= 7 ? `<p class="hero-sub small">⏰ Dein letztes Gericht ist ${since} Tage her. Zeit für ${esc(c.name)}!</p>` : ''}
       </div>`;
-    } else if (w >= KB.plan.length) {
-      h += `<div class="card hero"><b>🎉 Du hast das Jahr geschafft!</b><p>Alle ${KB.plan.length} Wochen sind vorbei. Unter „Plan“ kannst du eine neue Runde starten.</p></div>`;
     } else {
-      h += `<div class="card hero"><div style="font-size:1.3rem;font-weight:700">🌍 Koch dich um die Welt</div>
-        <p>Jede Woche ein Land: ${total} Länder, je 3 typische Hauptgerichte und ein Nachtisch. Die Reihenfolge ist so gewählt, dass Reste aus einer Woche in die nächste passen.</p>
-        <button class="btn block" data-act="start-plan">Plan ab dieser Woche starten</button>
-        <p class="small muted" style="margin-top:.5rem">Oder wähle einfach selbst ein Land unter „Länder“.</p></div>`;
+      h += `<div class="card hero"><div class="hero-title">🎉 Weltreise geschafft!</div>
+        <p class="hero-sub">Du hast aus allen ${total} Ländern gekocht. Jetzt kannst du frei wählen: Probier die übrigen Gerichte oder die Nachtische, oder lass dir ein Zufallsgericht vorschlagen.</p>
+        <div class="btns"><a class="btn" href="#/zufall">🎲 Zufallsgericht</a><a class="btn glass" href="#/laender">Länder</a></div></div>`;
     }
 
     h += `<div class="card"><div class="row between"><b>Fortschritt</b><span class="muted small">${nRecipes} von ${recipes.size} Rezepten</span></div>
-      <div style="margin:.6rem 0 .3rem" class="progress"><div style="width:${(nCountries / total) * 100}%"></div></div>
+      <div style="margin:.7rem 0 .4rem" class="progress"><div style="width:${(nCountries / total) * 100}%"></div></div>
       <div class="small">${nCountries} von ${total} Ländern bereist${nCountries ? ' 🎉' : ''}</div></div>`;
 
     // Reste verwerten
@@ -301,8 +307,12 @@
     const c = countries.get(id);
     if (!c) return notFound();
     setTitle(c.name, true);
-    const pi = planIndex.get(c.id);
-    let h = `<div class="row" style="margin-top:.8rem"><span class="flag big">${c.flag}</span><span class="grow"><div style="font-size:1.5rem;font-weight:700">${esc(c.name)}</div><div class="muted small">${esc(c.region)}${pi !== undefined ? ` · Woche ${pi + 1} im Plan` : ''}</div></span>${dots(c)}</div>
+    const cur = currentCountry();
+    const done = countryDone(c);
+    let h = `<div class="row" style="margin-top:.8rem"><span class="flag big">${c.flag}</span><span class="grow"><div class="page-title">${esc(c.name)}</div><div class="muted small">${esc(c.region)}</div></span>${dots(c)}</div>
+      ${done ? '<div class="note-box ok">✅ Bereist! Du hast hier schon ein Hauptgericht gekocht.</div>'
+        : cur && cur.id === c.id ? '<div class="note-box ok">📍 Das ist gerade dein aktuelles Land.</div>'
+        : `<button class="btn block" data-act="pick" data-id="${c.id}" style="margin:.6rem 0">📍 Als nächstes Land wählen</button>`}
       <p>${esc(c.intro)}</p>
       <h2>Hauptgerichte</h2><div class="list">${c.recipes.filter((r) => r.type === 'main').map((r) => recipeItem(r, c, true)).join('')}</div>
       <h2>Nachtisch</h2><div class="list">${c.recipes.filter((r) => r.type === 'dessert').map((r) => recipeItem(r, c, true)).join('')}</div>`;
@@ -493,34 +503,29 @@
   }
 
   function viewPlan() {
-    setTitle('52-Wochen-Plan', false);
-    const w = currentWeek();
-    let h = `<p class="small muted" style="margin-top:.8rem">Die Reihenfolge ist so gewählt, dass frische Reste einer Woche (z. B. Koriander, Limetten, Joghurt) in der nächsten Woche wieder gebraucht werden und sich die Weltregionen abwechseln.</p>
-      <div class="card"><label class="small" for="start">Start (Montag der ersten Woche)</label>
-      <div class="row" style="margin-top:.3rem"><input type="date" id="start" value="${S.planStart || ''}"><button class="btn sm" data-act="start-plan">Ab heute</button></div>
-      ${S.planStart ? '' : '<p class="small muted">Noch kein Start gesetzt – der Plan ist trotzdem nutzbar.</p>'}</div><div class="list">`;
-    KB.plan.forEach((cid, i) => {
+    setTitle('Deine Weltreise', false);
+    const cur = currentCountry();
+    const order = planOrder();
+    const nDone = KB.countries.filter(countryDone).length;
+    let h = `<div class="card"><div class="row between"><b>${nDone} von ${order.length} Ländern bereist</b></div>
+      <div class="progress" style="margin:.6rem 0"><div style="width:${(nDone / order.length) * 100}%"></div></div>
+      <p class="small muted">Sobald du ein Hauptgericht eines Landes abhakst, ist das nächste Land dran. Die Reihenfolge ist so gewählt, dass frische Reste (z. B. Koriander, Limetten, Joghurt) im nächsten Land wieder gebraucht werden und sich die Weltregionen abwechseln. Du kannst jederzeit ein anderes Land wählen oder eins überspringen.</p></div><div class="list">`;
+    order.forEach((cid, i) => {
       const c = countries.get(cid);
       const done = countryDone(c);
-      const date = S.planStart ? fmtDate(weekDate(i)) : '';
-      h += `<a class="item week ${i === w ? 'now' : ''} ${done ? 'done' : ''}" href="#/land/${cid}" id="wk${i}">
-        <span class="wk"><b>${i + 1}</b>${date}</span><span class="flag">${c.flag}</span>
-        <span class="grow"><div class="title">${esc(c.name)}${done ? ' ✅' : ''}</div><div class="sub">${esc(c.recipes.filter((r) => r.type === 'main').map((r) => r.title).join(' · '))}</div></span></a>`;
-      const next = KB.plan[i + 1];
+      const skipped = S.skipped.includes(cid);
+      h += `<a class="item week ${cur && cur.id === cid ? 'now' : ''} ${done ? 'done' : ''}" href="#/land/${cid}" id="st-${cid}">
+        <span class="wk"><b>${i + 1}</b></span><span class="flag">${c.flag}</span>
+        <span class="grow"><div class="title">${esc(c.name)}${done ? ' ✅' : cur && cur.id === cid ? ' <span class="chip ok">jetzt</span>' : ''}${skipped && !done ? ' <span class="chip out">übersprungen</span>' : ''}</div><div class="sub">${esc(c.recipes.filter((r) => r.type === 'main').map((r) => r.title).join(' · '))}</div></span></a>`;
+      const next = order[i + 1];
       if (next) {
-        const s = sharedFresh(cid, next);
-        if (s.length) h += `<div class="carry">↓ weiterverwenden: ${s.slice(0, 5).map((k) => esc(ing(k)[0])).join(', ')}</div>`;
+        const sh = sharedFresh(cid, next);
+        if (sh.length) h += `<div class="carry">↓ weiterverwenden: ${sh.slice(0, 5).map((k) => esc(ing(k)[0])).join(', ')}</div>`;
       }
     });
     h += '</div>';
     view.innerHTML = h;
-    $('#start').addEventListener('change', (ev) => {
-      if (!ev.target.value) { S.planStart = null; save(); viewPlan(); return; }
-      S.planStart = toISO(monday(parseISO(ev.target.value)));
-      save();
-      viewPlan();
-    });
-    if (w >= 0 && !session.scroll[location.hash]) setTimeout(() => $('#wk' + w)?.scrollIntoView({ block: 'center' }), 50);
+    if (cur && !session.scroll[location.hash]) setTimeout(() => $('#st-' + cur.id)?.scrollIntoView({ block: 'center' }), 50);
   }
 
   function viewLog() {
@@ -612,11 +617,19 @@
       case 'uncook': unmarkCooked(rid); break;
       case 'rate': S.cooked[rid].rating = +el.dataset.n; save(); keepScroll(() => viewRecipe(rid)); break;
       case 'wake': await toggleWake(); break;
-      case 'start-plan':
-        S.planStart = toISO(monday(new Date()));
-        save(); render();
-        toast('Los geht’s! Woche 1 läuft.');
+      case 'pick':
+        S.pick = el.dataset.id;
+        S.skipped = S.skipped.filter((x) => x !== S.pick);
+        save(); toast(`📍 ${esc(countries.get(S.pick).name)} ist jetzt dein aktuelles Land`); location.hash = '#/';
         break;
+      case 'skip': {
+        const id = el.dataset.id;
+        S.skipped = [...S.skipped.filter((x) => x !== id), id];
+        if (S.pick === id) S.pick = null;
+        save(); render();
+        toast(`${esc(countries.get(id).name)} kommt später nochmal`);
+        break;
+      }
       case 'hide-install': S.hideInstall = true; save(); render(); break;
       case 'install':
         if (deferredPrompt) { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; render(); }
@@ -639,14 +652,63 @@
     }
   });
   function markCooked(rid) {
+    const { r, c } = recipes.get(rid);
+    const wasDone = countryDone(c);
     S.cooked[rid] = { date: today(), rating: 0, note: '' };
     // Rezept ist gekocht: von der Einkaufsliste nehmen
     if (S.shop.recipes[rid]) delete S.shop.recipes[rid];
+    if (S.pick === c.id) S.pick = null;
+    S.skipped = S.skipped.filter((x) => x !== c.id);
     save();
-    const c = recipes.get(rid).c;
-    toast(countryDone(c) ? `🎉 ${c.flag} ${esc(c.name)} bereist!` : '✅ Gekocht!');
     keepScroll(() => viewRecipe(rid));
+    if (r.type === 'main' && !wasDone) showNextSheet(rid);
+    else toast('✅ Gekocht!');
   }
+  // Fenster nach dem ersten Hauptgericht eines Landes: weiter zum nächsten Land
+  function showNextSheet(rid) {
+    const { r, c } = recipes.get(rid);
+    const next = currentCountry();
+    const nDone = KB.countries.filter(countryDone).length;
+    let h = `<div class="sheet-flag">${c.flag}</div><div class="sheet-title">${esc(c.name)} bereist!</div>
+      <p class="muted">${nDone} von ${KB.countries.length} Ländern geschafft. Wie war ${esc(r.title)}?</p>
+      <div class="stars center">${[1, 2, 3, 4, 5].map((n) => `<button data-rate-sheet="${n}" aria-label="${n} Sterne">★</button>`).join('')}</div>`;
+    if (next) {
+      const keys = freshOf(r);
+      const shared = new Set();
+      for (const nr of next.recipes) for (const i of nr.ingredients) if (keys.has(i.key)) shared.add(i.key);
+      h += `<hr><div class="eyebrow">Als Nächstes</div>
+        <div class="row" style="justify-content:center;margin:.3rem 0"><span class="flag big">${next.flag}</span><span class="sheet-title">${esc(next.name)}</span></div>
+        <p class="small muted">${esc(next.recipes.filter((x) => x.type === 'main').map((x) => x.title).join(' · '))}</p>
+        ${shared.size ? `<div class="note-box ok small">♻️ Deine Reste passen: ${[...shared].map((k) => esc(ing(k)[0])).join(', ')}</div>` : ''}
+        <a class="btn block" href="#/land/${next.id}" data-close>Weiter nach ${esc(next.name)} →</a>`;
+    } else {
+      h += `<hr><p><b>🎉 Das war das letzte Land: Du hast einmal um die Welt gekocht!</b></p>`;
+    }
+    h += `<button class="btn subtle block" data-close style="margin-top:.5rem">Später</button>`;
+    openSheet(h, (sheet) => {
+      sheet.querySelectorAll('[data-rate-sheet]').forEach((b) => b.addEventListener('click', () => {
+        const n = +b.dataset.rateSheet;
+        if (S.cooked[rid]) { S.cooked[rid].rating = n; save(); }
+        sheet.querySelectorAll('[data-rate-sheet]').forEach((x) => x.classList.toggle('on', +x.dataset.rateSheet <= n));
+        if (route().name === 'rezept') keepScroll(() => viewRecipe(rid));
+      }));
+    });
+  }
+  function openSheet(html, bind) {
+    const wrap = $('#sheet');
+    $('.sheet', wrap).innerHTML = html;
+    wrap.hidden = false;
+    requestAnimationFrame(() => wrap.classList.add('open'));
+    bind?.($('.sheet', wrap));
+  }
+  function closeSheet() {
+    const wrap = $('#sheet');
+    wrap.classList.remove('open');
+    setTimeout(() => { wrap.hidden = true; }, 250);
+  }
+  $('#sheet').addEventListener('click', (ev) => {
+    if (ev.target.id === 'sheet' || ev.target.closest('[data-close]')) closeSheet();
+  });
   function unmarkCooked(rid) {
     if (!confirm('Nicht mehr als gekocht markieren? Bewertung und Notiz werden dabei gelöscht.')) return;
     delete S.cooked[rid];
