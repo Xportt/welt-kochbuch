@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Welt-Kochbuch</title>
+  <meta name="theme-color" content="#c8553d">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Jede Woche ein Land: 52 Länder, je 3 Hauptgerichte und ein Nachtisch.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kochbuch">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="back" id="back" aria-label="Zurück" hidden>‹</button>
+    <h1 id="title">Welt-Kochbuch</h1>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabs" aria-label="Hauptnavigation">
+    <a href="#/" data-tab="home"><span class="ti">🏠</span><span>Start</span></a>
+    <a href="#/laender" data-tab="laender"><span class="ti">🌍</span><span>Länder</span></a>
+    <a href="#/plan" data-tab="plan"><span class="ti">📅</span><span>Plan</span></a>
+    <a href="#/einkauf" data-tab="einkauf"><span class="ti">🛒</span><span>Einkauf</span><b class="badge" id="shopBadge" hidden></b></a>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

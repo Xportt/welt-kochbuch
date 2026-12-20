@@ -1,0 +1,984 @@
+{
+  "countries": [
+    {
+      "id": "PE",
+      "name": "Peru",
+      "flag": "🇵🇪",
+      "region": "Südamerika",
+      "intro": "Perus Küche gilt als eine der vielfältigsten der Welt: Andenzutaten wie Kartoffeln, Mais und Ají-Chilis treffen auf spanische, afrikanische, chinesische (Chifa) und japanische (Nikkei) Einflüsse. Die fruchtig-scharfe gelbe Chili Ají Amarillo ist das Herz vieler Gerichte. Peru kennt über 3.000 Kartoffelsorten – und feiert seinem Ceviche sogar einen eigenen Nationalfeiertag.",
+      "recipes": [
+        {
+          "id": "pe-ceviche",
+          "title": "Ceviche Clásico",
+          "local": "Cebiche de pescado",
+          "type": "main",
+          "desc": "Roher, fangfrischer Fisch, nur wenige Minuten in Limettensaft mit Chili, roter Zwiebel und Koriander „gegart“ – frisch, sauer, scharf. Dazu süße Süßkartoffel und Mais.",
+          "time": 40,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Fisch", "Salat", "scharf"],
+          "ingredients": [
+            { "key": "weisser-fisch", "amount": 400, "unit": "g", "note": "absolut frisch, Sushi-Qualität, z. B. Wolfsbarsch, Dorade oder Heilbutt" },
+            { "key": "limette", "amount": 8, "unit": "Stk", "note": "ca. 150 ml Saft" },
+            { "key": "rote-zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "statt Ají Limo" },
+            { "key": "aji-amarillo-paste", "amount": 1, "unit": "TL", "note": "optional, für die Leche de Tigre" },
+            { "key": "knoblauch", "amount": 1, "unit": "Zehe" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "suesskartoffel", "amount": 1, "unit": "Stk", "group": "Beilage", "note": "ca. 300 g" },
+            { "key": "mais-kolben", "amount": 1, "unit": "Stk", "group": "Beilage" },
+            { "key": "eisbergsalat", "amount": 4, "unit": "Blatt", "group": "Beilage" }
+          ],
+          "steps": [
+            "Süßkartoffel schälen, in 2 cm dicke Scheiben schneiden und in Salzwasser ca. 20 min weich garen. Maiskolben in 4 Stücke schneiden und die letzten 10 min mitgaren. Abgießen und abkühlen lassen.",
+            "Rote Zwiebel halbieren, in hauchdünne Streifen schneiden und 5 min in Eiswasser legen (nimmt die Schärfe), dann gut abtropfen.",
+            "Fisch von Haut und Gräten befreien, in 2 cm große Würfel schneiden und bis zur Verwendung kalt stellen.",
+            "Limetten auspressen, dabei nicht zu kräftig drücken – sonst wird der Saft bitter. Chili entkernen und fein hacken, Knoblauch fein reiben, Koriander hacken.",
+            "Fisch in einer gekühlten Glasschüssel mit 1 TL Salz mischen. Knoblauch, Chili und ggf. Ají-Amarillo-Paste untermischen, dann den Limettensaft angießen.",
+            "2–5 min ziehen lassen, bis der Fisch außen weiß und innen noch glasig ist. Zwiebel und Koriander unterheben und mit Salz abschmecken.",
+            "Sofort auf Salatblättern mit Süßkartoffel und Mais anrichten, die Marinade (Leche de Tigre) darüber geben."
+          ],
+          "tip": "Ceviche nicht vorbereiten – er wird schnell zäh. Die übrige Leche de Tigre trinkt man in Peru gern als „Shot“. Geröstete Maiskörner (Cancha) sind die klassische knusprige Beilage.",
+          "substitutes": [
+            "Ají Amarillo Paste → Asia-/Lateinamerika-Laden oder online; ersatzweise 1 kleine gelbe Paprika mit ½ Habanero fein pürieren",
+            "Wolfsbarsch → jeder sehr frische, feste Weißfisch; kein TK-Fisch mit Wasserlagerung"
+          ]
+        },
+        {
+          "id": "pe-lomo-saltado",
+          "title": "Lomo Saltado",
+          "local": "",
+          "type": "main",
+          "desc": "Der Klassiker der chinesisch-peruanischen Küche: Rinderstreifen im Wok mit Tomaten, roter Zwiebel und Sojasauce – serviert mit Pommes und Reis zugleich.",
+          "time": 45,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Fleisch", "Pfanne", "Reis"],
+          "ingredients": [
+            { "key": "rinderhuefte-duenn", "amount": 350, "unit": "g", "note": "Hüfte oder Filet, in fingerdicken Streifen" },
+            { "key": "rote-zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "note": "fest, nicht zu reif" },
+            { "key": "aji-amarillo-paste", "amount": 1, "unit": "EL" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "sojasauce", "amount": 2, "unit": "EL" },
+            { "key": "rotweinessig", "amount": 1, "unit": "EL" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund", "note": "oder Petersilie" },
+            { "key": "pflanzenoel", "amount": 3, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" },
+            { "key": "kartoffel-mehlig", "amount": 400, "unit": "g", "group": "Beilagen", "note": "für Ofen-Pommes" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "group": "Beilagen" }
+          ],
+          "steps": [
+            "Ofen auf 220 °C Umluft vorheizen. Kartoffeln in 1 cm dicke Stifte schneiden, mit 1 EL Öl und Salz mischen und auf einem Blech ca. 25–30 min goldbraun backen, einmal wenden.",
+            "Reis nach Packungsanweisung kochen.",
+            "Fleisch trocken tupfen, mit Kreuzkümmel, Salz und Pfeffer würzen. Zwiebel in dicke Spalten, Tomaten in Achtel (Kerne entfernen), Knoblauch fein hacken.",
+            "Pfanne oder Wok mit 1 EL Öl sehr stark erhitzen. Fleisch in zwei Portionen je 1–2 min scharf anbraten, herausnehmen.",
+            "Restliches Öl erhitzen, Zwiebel 1 min anbraten (soll knackig bleiben), Knoblauch und Ají-Paste kurz mitbraten.",
+            "Fleisch zurückgeben, Sojasauce und Essig angießen (darf kurz aufflammen/zischen), Tomaten zugeben und nur 1 min mitschwenken.",
+            "Koriander unterheben, Pommes direkt unter das Fleisch mischen oder daneben anrichten und mit Reis servieren."
+          ],
+          "tip": "Hohe Hitze ist alles: Das Fleisch muss braten, nicht kochen – deshalb portionsweise arbeiten. Wer es einfach mag, nimmt TK-Pommes.",
+          "substitutes": [
+            "Ají Amarillo Paste → online oder Lateinamerika-Laden; ersatzweise ½ gelbe Paprika + 1 kleine Chili, püriert"
+          ]
+        },
+        {
+          "id": "pe-aji-de-gallina",
+          "title": "Ají de Gallina",
+          "local": "",
+          "type": "main",
+          "desc": "Zartes, gezupftes Hähnchen in einer cremigen, leuchtend gelben Sauce aus Ají Amarillo, Brot, Milch, Nüssen und Käse – peruanisches Soulfood.",
+          "time": 60,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Geflügel", "Reis", "scharf"],
+          "ingredients": [
+            { "key": "haehnchenbrust", "amount": 400, "unit": "g" },
+            { "key": "huehnerbruehe", "amount": 500, "unit": "ml" },
+            { "key": "toastbrot", "amount": 2, "unit": "Scheibe", "note": "ohne Rinde" },
+            { "key": "kondensmilch-ungezuckert", "amount": 150, "unit": "ml" },
+            { "key": "aji-amarillo-paste", "amount": 2, "unit": "EL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "walnuesse", "amount": 30, "unit": "g", "note": "traditionell Pekannüsse" },
+            { "key": "parmesan", "amount": 30, "unit": "g", "note": "gerieben" },
+            { "key": "kurkuma", "amount": 0.5, "unit": "TL" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "group": "Zum Servieren" },
+            { "key": "kartoffel", "amount": 2, "unit": "Stk", "group": "Zum Servieren" },
+            { "key": "ei", "amount": 1, "unit": "Stk", "group": "Zum Servieren", "note": "hart gekocht" },
+            { "key": "oliven-schwarz", "amount": 4, "unit": "Stk", "group": "Zum Servieren" }
+          ],
+          "steps": [
+            "Hähnchenbrust in der Brühe aufkochen und bei kleiner Hitze 15–18 min gar ziehen lassen. Herausnehmen, abkühlen lassen und mit zwei Gabeln in feine Fasern zupfen. Brühe aufbewahren.",
+            "Inzwischen Reis kochen, Kartoffeln in Schale ca. 20 min garen, Ei 10 min hart kochen.",
+            "Toastbrot in der Kondensmilch einweichen. Walnüsse in einer trockenen Pfanne kurz rösten.",
+            "Zwiebel und Knoblauch fein würfeln und im Öl bei mittlerer Hitze 8 min glasig-weich dünsten. Ají-Paste und Kurkuma zugeben, 2 min mitrösten.",
+            "Eingeweichtes Brot mit Milch, Walnüssen und der Zwiebelmischung mit dem Pürierstab glatt pürieren, zurück in den Topf geben.",
+            "Mit ca. 200 ml Brühe zu einer cremigen Sauce verrühren, 5 min köcheln, Parmesan einrühren. Hähnchen untermischen und erhitzen; ist es zu dick, mehr Brühe zugeben. Mit Salz und Pfeffer abschmecken.",
+            "Mit Reis, halbierten Kartoffeln, Ei-Vierteln und Oliven servieren."
+          ],
+          "tip": "Die Sauce soll dick-cremig wie ein gutes Curry sein. Reste schmecken am nächsten Tag noch besser.",
+          "substitutes": [
+            "Ají Amarillo Paste → online/Lateinamerika-Laden; ersatzweise 1 gelbe Paprika + 1 Chili anrösten und pürieren",
+            "Ungezuckerte Kondensmilch → Vollmilch mit 2 EL Sahne"
+          ]
+        },
+        {
+          "id": "pe-suspiro-limena",
+          "title": "Suspiro a la Limeña",
+          "local": "",
+          "type": "dessert",
+          "desc": "Der „Seufzer aus Lima“: cremiger Milchkaramell (Manjar Blanco) unter einer Haube aus Portwein-Baiser mit Zimt – süß, luftig, unwiderstehlich.",
+          "time": 150,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": ["vegetarisch", "Vorbereiten", "festlich"],
+          "ingredients": [
+            { "key": "kondensmilch-gezuckert", "amount": 200, "unit": "g", "group": "Manjar Blanco" },
+            { "key": "kondensmilch-ungezuckert", "amount": 200, "unit": "ml", "group": "Manjar Blanco" },
+            { "key": "ei", "amount": 2, "unit": "Stk", "group": "Manjar Blanco", "note": "nur Eigelb, Eiweiß fürs Baiser" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck", "group": "Manjar Blanco" },
+            { "key": "zucker", "amount": 80, "unit": "g", "group": "Portwein-Baiser" },
+            { "key": "portwein", "amount": 50, "unit": "ml", "group": "Portwein-Baiser" },
+            { "key": "zimt", "amount": 1, "unit": "Prise", "group": "Portwein-Baiser" }
+          ],
+          "steps": [
+            "Beide Kondensmilchsorten in einem Topf mit dickem Boden verrühren und bei mittlerer Hitze unter ständigem Rühren 20–25 min einkochen, bis die Masse dick und hellbraun ist und man den Topfboden beim Rühren kurz sieht.",
+            "Topf vom Herd nehmen. Eigelbe mit 2 EL der heißen Masse verquirlen, dann zügig unterrühren und noch 1 min bei kleiner Hitze rühren. Vanillezucker unterrühren.",
+            "Manjar Blanco in 4 Gläser füllen und vollständig abkühlen lassen (ca. 1 h).",
+            "Für das Baiser Portwein und Zucker aufkochen und ca. 5 min sprudelnd kochen, bis ein dicker Sirup entsteht, der Fäden zieht.",
+            "Inzwischen die Eiweiße steif schlagen. Den heißen Sirup in dünnem Strahl bei laufendem Mixer einlaufen lassen und weiterschlagen, bis das Baiser glänzt und abgekühlt ist (ca. 5 min).",
+            "Baiser auf den Manjar Blanco spritzen oder löffeln und mit Zimt bestäuben. Bis zum Servieren kühl stellen."
+          ],
+          "tip": "Hält gut 1 Tag im Kühlschrank. Das Baiser ist durch den heißen Sirup gegart (italienische Meringue).",
+          "substitutes": [
+            "Portwein → süßer Sherry oder roter Traubensaft mit einem Spritzer Zitrone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BR",
+      "name": "Brasilien",
+      "flag": "🇧🇷",
+      "region": "Südamerika",
+      "intro": "Brasiliens Küche ist so groß wie das Land: indigene Zutaten wie Maniok, portugiesische Eintöpfe und afrikanische Einflüsse – besonders in Bahia mit Palmöl und Kokosmilch. Bohnen mit Reis (Feijão com Arroz) gibt es fast täglich. Am Wochenende trifft man sich zur Feijoada oder zum Churrasco, dem brasilianischen Grillfest.",
+      "recipes": [
+        {
+          "id": "br-feijoada",
+          "title": "Feijoada",
+          "local": "",
+          "type": "main",
+          "desc": "Brasiliens Nationalgericht: schwarze Bohnen langsam mit geräuchertem Schweinefleisch und Würsten geschmort, serviert mit Reis, Grünkohl, Farofa und Orangenscheiben.",
+          "time": 120,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Eintopf", "Fleisch", "Reis"],
+          "ingredients": [
+            { "key": "schweinebauch", "amount": 250, "unit": "g", "group": "Feijoada", "note": "am besten geräuchert (Kasseler-Bauch)" },
+            { "key": "chorizo", "amount": 150, "unit": "g", "group": "Feijoada", "note": "statt Linguiça; oder geräucherte Mettenden" },
+            { "key": "speck", "amount": 80, "unit": "g", "group": "Feijoada" },
+            { "key": "schwarze-bohnen-dose", "amount": 2, "unit": "Dose", "group": "Feijoada", "note": "à 400 g, abgespült" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "group": "Feijoada" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "group": "Feijoada" },
+            { "key": "lorbeer", "amount": 2, "unit": "Blatt", "group": "Feijoada" },
+            { "key": "pfeffer", "amount": null, "unit": "", "group": "Feijoada" },
+            { "key": "salz", "amount": null, "unit": "", "group": "Feijoada" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "group": "Beilagen" },
+            { "key": "gruenkohl", "amount": 200, "unit": "g", "group": "Beilagen", "note": "Blätter ohne Stiele" },
+            { "key": "orange", "amount": 1, "unit": "Stk", "group": "Beilagen" },
+            { "key": "olivenoel", "amount": 1, "unit": "EL", "group": "Beilagen" },
+            { "key": "maniokmehl", "amount": 80, "unit": "g", "group": "Farofa" },
+            { "key": "butter", "amount": 30, "unit": "g", "group": "Farofa" },
+            { "key": "zwiebel", "amount": 0.5, "unit": "Stk", "group": "Farofa" }
+          ],
+          "steps": [
+            "Schweinebauch in 3 cm Würfel schneiden, mit Lorbeer in 800 ml Wasser aufkochen und zugedeckt 60 min leise köcheln lassen.",
+            "Speck würfeln, Chorizo in Scheiben schneiden, Zwiebel und 2 Knoblauchzehen fein würfeln. Speck in einer Pfanne auslassen, Chorizo, Zwiebel und Knoblauch darin 5 min anbraten.",
+            "Pfanneninhalt und Bohnen zum Schweinebauch geben. Ca. ein Drittel der Bohnen mit einer Kelle am Topfrand zerdrücken. Offen 30–40 min sämig einköcheln lassen, mit Pfeffer und ggf. Salz abschmecken.",
+            "Inzwischen Reis kochen.",
+            "Farofa: Zwiebel fein würfeln und in der Butter 3 min dünsten. Maniokmehl zugeben und unter Rühren 5–6 min goldgelb rösten, salzen.",
+            "Grünkohl aufrollen und in sehr feine Streifen schneiden. Restlichen Knoblauch im Olivenöl anschwitzen, Kohl 2–3 min unter Rühren braten, salzen.",
+            "Feijoada mit Reis, Kohl, Farofa und geschälten Orangenscheiben servieren."
+          ],
+          "tip": "Die Orangen sind kein Deko: Ihre Säure macht das deftige Gericht leichter. Feijoada schmeckt aufgewärmt am nächsten Tag noch besser. Original wird mit getrockneten Bohnen (über Nacht eingeweicht, ca. 2 h gekocht) gearbeitet.",
+          "substitutes": [
+            "Maniokmehl (Farinha de Mandioca) → Afro-/Lateinamerika-Laden oder online; ersatzweise Paniermehl in Butter geröstet",
+            "Grünkohl → Wirsing oder Blattspinat",
+            "Linguiça → Chorizo oder geräucherte Mettwurst"
+          ]
+        },
+        {
+          "id": "br-moqueca",
+          "title": "Moqueca Baiana",
+          "local": "",
+          "type": "main",
+          "desc": "Fischeintopf aus Bahia mit Kokosmilch, Tomaten, Paprika und rotem Palmöl – farbenfroh, mild-würzig und herrlich aromatisch.",
+          "time": 55,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Fisch", "Eintopf"],
+          "ingredients": [
+            { "key": "weisser-fisch", "amount": 400, "unit": "g", "note": "fest, z. B. Kabeljau, Seelachs oder Seeteufel" },
+            { "key": "garnelen", "amount": 150, "unit": "g", "note": "optional" },
+            { "key": "limette", "amount": 1, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "tomate", "amount": 2, "unit": "Stk" },
+            { "key": "paprika-rot", "amount": 0.5, "unit": "Stk" },
+            { "key": "paprika-gelb", "amount": 0.5, "unit": "Stk" },
+            { "key": "kokosmilch", "amount": 200, "unit": "ml" },
+            { "key": "palmoel-rot", "amount": 2, "unit": "EL" },
+            { "key": "koriander-frisch", "amount": 1, "unit": "Bund" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "optional" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "group": "Beilage" }
+          ],
+          "steps": [
+            "Fisch in große Stücke (ca. 5 cm) schneiden. Mit Limettensaft, 1 gepressten Knoblauchzehe und ½ TL Salz mischen und 20 min marinieren.",
+            "Zwiebel, Tomaten und Paprika in dünne Ringe bzw. Scheiben schneiden. Restlichen Knoblauch hacken, Koriander grob hacken (Stiele fein).",
+            "In einem breiten Topf die Hälfte der Zwiebeln, Tomaten und Paprika schichten, Knoblauch und die Hälfte des Korianders darüberstreuen.",
+            "Fisch (und Garnelen) darauflegen, mit restlichem Gemüse und der Chili abdecken.",
+            "Kokosmilch und Palmöl darübergießen, leicht salzen. Zugedeckt aufkochen und bei mittlerer Hitze 12–15 min köcheln, ohne umzurühren – den Topf nur gelegentlich schwenken.",
+            "Mit restlichem Koriander bestreuen und mit Reis servieren."
+          ],
+          "tip": "Reis kochen, während der Fisch mariniert. Dazu passt Pirão (Fischsud mit Maniokmehl angedickt) oder einfach Farofa.",
+          "substitutes": [
+            "Rotes Palmöl (Dendê) → Afro-Laden oder online; ersatzweise 2 EL Olivenöl mit 1 TL Paprika edelsüß und 1 Prise Kurkuma"
+          ]
+        },
+        {
+          "id": "br-picanha",
+          "title": "Picanha mit Farofa und Vinagrete",
+          "local": "Picanha com farofa e vinagrete",
+          "type": "main",
+          "desc": "Das Herzstück jedes brasilianischen Churrascos: saftiges Rindfleisch mit Fettdeckel, nur mit grobem Salz gegrillt, dazu knusprige Farofa und frische Tomaten-Vinagrete.",
+          "time": 50,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Fleisch", "Grill"],
+          "ingredients": [
+            { "key": "rindersteak", "amount": 500, "unit": "g", "note": "Picanha (Tafelspitz/Hüftdeckel) mit Fettdeckel, beim Metzger bestellen" },
+            { "key": "salz", "amount": 1, "unit": "EL", "note": "grobes Meersalz" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "group": "Vinagrete" },
+            { "key": "zwiebel", "amount": 0.5, "unit": "Stk", "group": "Vinagrete" },
+            { "key": "paprika-gruen", "amount": 0.5, "unit": "Stk", "group": "Vinagrete" },
+            { "key": "petersilie", "amount": 0.5, "unit": "Bund", "group": "Vinagrete" },
+            { "key": "olivenoel", "amount": 3, "unit": "EL", "group": "Vinagrete" },
+            { "key": "weissweinessig", "amount": 2, "unit": "EL", "group": "Vinagrete" },
+            { "key": "maniokmehl", "amount": 100, "unit": "g", "group": "Farofa" },
+            { "key": "speck", "amount": 50, "unit": "g", "group": "Farofa" },
+            { "key": "butter", "amount": 40, "unit": "g", "group": "Farofa" },
+            { "key": "zwiebel", "amount": 0.5, "unit": "Stk", "group": "Farofa" }
+          ],
+          "steps": [
+            "Fleisch 30 min vorher aus dem Kühlschrank nehmen. Fettdeckel rautenförmig einschneiden, ohne das Fleisch zu verletzen. In 3 cm dicke Steaks quer zur Faser schneiden und rundum kräftig mit grobem Salz einreiben.",
+            "Vinagrete: Tomaten entkernen, Tomaten, Zwiebel und Paprika sehr fein würfeln, Petersilie hacken. Mit Öl, Essig, Salz und 2 EL Wasser mischen und ziehen lassen.",
+            "Farofa: Speck und Zwiebel fein würfeln, in der Butter 5 min auslassen. Maniokmehl zugeben und unter Rühren 5–6 min goldgelb rösten, salzen.",
+            "Grill oder schwere Pfanne stark erhitzen. Steaks zuerst auf der Fettseite 4–5 min braten, bis das Fett knusprig ist, dann je Seite 3–4 min (medium-rare).",
+            "5 min ruhen lassen, gegen die Faser in dünne Scheiben schneiden und mit Farofa und Vinagrete servieren."
+          ],
+          "tip": "Traditionell wird die Picanha in C-Form auf Spieße gesteckt und über Holzkohle gegrillt. Dazu Reis und schwarze Bohnen.",
+          "substitutes": [
+            "Picanha → Rumpsteak mit Fettrand",
+            "Maniokmehl → Afro-/Lateinamerika-Laden oder online; ersatzweise grobes Paniermehl"
+          ]
+        },
+        {
+          "id": "br-brigadeiro",
+          "title": "Brigadeiros",
+          "local": "",
+          "type": "dessert",
+          "desc": "Brasiliens Lieblingssüßigkeit: weiche Schokoladenkugeln aus Kondensmilch, Kakao und Butter, gerollt in Schokostreuseln – Pflicht auf jedem Kindergeburtstag.",
+          "time": 90,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "Vorbereiten"],
+          "ingredients": [
+            { "key": "kondensmilch-gezuckert", "amount": 397, "unit": "g", "note": "1 Dose" },
+            { "key": "kakao", "amount": 20, "unit": "g", "note": "ca. 2 EL" },
+            { "key": "butter", "amount": 15, "unit": "g", "note": "plus etwas für die Hände" },
+            { "key": "salz", "amount": 1, "unit": "Prise" },
+            { "key": "schokostreusel", "amount": 60, "unit": "g" }
+          ],
+          "steps": [
+            "Kondensmilch, gesiebten Kakao, Butter und Salz in einem Topf mit dickem Boden verrühren.",
+            "Bei mittlerer bis kleiner Hitze unter ständigem Rühren 10–12 min einkochen, bis sich die Masse als Ganzes vom Topfboden löst und eine Spur beim Durchziehen kurz sichtbar bleibt.",
+            "Auf einen gebutterten Teller geben und ca. 1 h abkühlen lassen (oder 30 min im Kühlschrank).",
+            "Hände leicht buttern, walnussgroße Kugeln (ca. 20 Stück) rollen und in Schokostreuseln wälzen.",
+            "In kleine Papierförmchen setzen und kühl lagern."
+          ],
+          "tip": "Nicht zu lange kochen, sonst werden sie fest statt cremig. Variante „Beijinho“: Kakao weglassen und in Kokosraspeln wälzen."
+        }
+      ]
+    },
+    {
+      "id": "AR",
+      "name": "Argentinien",
+      "flag": "🇦🇷",
+      "region": "Südamerika",
+      "intro": "Argentinien ist Rindfleisch-Land: Beim Asado am Wochenende glüht der Grill stundenlang, dazu gibt es Chimichurri und Rotwein. Italienische und spanische Einwanderer prägten die Alltagsküche mit Milanesas, Pasta und Pizza. Und für Süßes gibt es nur ein Wort: Dulce de Leche.",
+      "recipes": [
+        {
+          "id": "ar-bife-chimichurri",
+          "title": "Bife de Chorizo mit Chimichurri",
+          "local": "",
+          "type": "main",
+          "desc": "Ein dickes, saftiges Rumpsteak wie vom Asado-Grill, dazu die berühmte Kräuter-Knoblauch-Sauce Chimichurri. „Chorizo“ meint hier übrigens den Steak-Zuschnitt, nicht die Wurst.",
+          "time": 50,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Fleisch", "Grill"],
+          "ingredients": [
+            { "key": "rindersteak", "amount": 2, "unit": "Stk", "note": "Rumpsteak, je ca. 250–300 g, 3 cm dick" },
+            { "key": "salz", "amount": null, "unit": "", "note": "grobes Meersalz" },
+            { "key": "petersilie", "amount": 1, "unit": "Bund", "group": "Chimichurri" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "group": "Chimichurri" },
+            { "key": "oregano-getrocknet", "amount": 1, "unit": "TL", "group": "Chimichurri" },
+            { "key": "chiliflocken", "amount": 0.5, "unit": "TL", "group": "Chimichurri" },
+            { "key": "paprika-edelsuess", "amount": 0.5, "unit": "TL", "group": "Chimichurri" },
+            { "key": "rotweinessig", "amount": 2, "unit": "EL", "group": "Chimichurri" },
+            { "key": "olivenoel", "amount": 80, "unit": "ml", "group": "Chimichurri" },
+            { "key": "pfeffer", "amount": null, "unit": "", "group": "Chimichurri" }
+          ],
+          "steps": [
+            "Chimichurri: Petersilie sehr fein hacken (nicht pürieren), Knoblauch fein hacken. Mit Oregano, Chiliflocken, Paprika, Essig, Öl, 2 EL warmem Wasser, ½ TL Salz und Pfeffer mischen. Mindestens 30 min ziehen lassen.",
+            "Steaks 30 min vor dem Braten aus dem Kühlschrank nehmen und trocken tupfen.",
+            "Grill oder Grillpfanne sehr stark erhitzen. Steaks kräftig salzen und je Seite 3–4 min braten (medium-rare), dabei den Fettrand kurz aufrecht anbraten.",
+            "Steaks 5 min auf einem warmen Teller ruhen lassen.",
+            "In Scheiben schneiden oder ganz servieren und Chimichurri großzügig darüber geben."
+          ],
+          "tip": "Dazu eine „Ensalada mixta“ (Tomate, Zwiebel, Salat) und Ofenkartoffeln. Chimichurri hält im Glas 1 Woche im Kühlschrank.",
+          "substitutes": []
+        },
+        {
+          "id": "ar-empanadas",
+          "title": "Empanadas Criollas",
+          "local": "",
+          "type": "main",
+          "desc": "Goldene Teigtaschen mit saftiger Rindfleisch-Zwiebel-Füllung, Kreuzkümmel, Ei und Oliven – Argentiniens liebster Snack zum Mitnehmen und Teilen.",
+          "time": 110,
+          "active": 55,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Fleisch", "Ofen", "Teig", "Streetfood"],
+          "ingredients": [
+            { "key": "mehl", "amount": 300, "unit": "g", "group": "Teig" },
+            { "key": "butter", "amount": 80, "unit": "g", "group": "Teig", "note": "geschmolzen; traditionell Rinderschmalz" },
+            { "key": "salz", "amount": 1, "unit": "TL", "group": "Teig" },
+            { "key": "rinderhack", "amount": 300, "unit": "g", "group": "Füllung", "note": "noch besser: Rinderhüfte, fein gewürfelt" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk", "group": "Füllung" },
+            { "key": "fruehlingszwiebel", "amount": 2, "unit": "Stk", "group": "Füllung" },
+            { "key": "kreuzkuemmel", "amount": 1, "unit": "TL", "group": "Füllung" },
+            { "key": "paprika-edelsuess", "amount": 1, "unit": "TL", "group": "Füllung" },
+            { "key": "chiliflocken", "amount": 0.5, "unit": "TL", "group": "Füllung" },
+            { "key": "ei", "amount": 2, "unit": "Stk", "group": "Füllung", "note": "1 hart gekocht, 1 zum Bestreichen" },
+            { "key": "oliven-gruen", "amount": 8, "unit": "Stk", "group": "Füllung" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Füllung" },
+            { "key": "pfeffer", "amount": null, "unit": "", "group": "Füllung" }
+          ],
+          "steps": [
+            "Teig: Mehl und Salz mischen, geschmolzene Butter und 130 ml lauwarmes Wasser zugeben und 5 min zu einem glatten Teig kneten. Abgedeckt 30 min ruhen lassen.",
+            "Füllung: Zwiebeln fein würfeln und im Öl 10 min weich dünsten. Hack zugeben, krümelig braten, bis es nicht mehr rosa ist. Kreuzkümmel, Paprika, Chili, Salz und Pfeffer zugeben, Frühlingszwiebeln in Ringen unterrühren.",
+            "Füllung vollständig abkühlen lassen (mind. 30 min, gern im Kühlschrank) – sonst weicht der Teig auf. Hartes Ei hacken, Oliven halbieren.",
+            "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Teig 2–3 mm dünn ausrollen und ca. 10 Kreise (12 cm Ø) ausstechen.",
+            "Je 1 gehäuften EL Füllung, etwas Ei und ½ Olive in die Mitte geben, Rand mit Wasser befeuchten, zuklappen und den Rand fest zusammendrücken oder zu einem Zopfmuster (Repulgue) falten.",
+            "Auf ein Backblech mit Backpapier setzen, mit verquirltem Ei bestreichen und 18–20 min goldbraun backen."
+          ],
+          "tip": "Lauwarm mit einem Glas Malbec servieren. Ungebackene Empanadas lassen sich gut einfrieren und gefroren (+5 min) backen. Für die Abkühlzeit der Füllung ist sie mit eingerechnet.",
+          "substitutes": [
+            "Selbstgemachter Teig → fertige Empanada-Teigplatten (Tapas para empanadas) aus dem Lateinamerika-Laden oder Mürbe-/Quicheteig"
+          ]
+        },
+        {
+          "id": "ar-milanesa-napolitana",
+          "title": "Milanesa a la Napolitana",
+          "local": "",
+          "type": "main",
+          "desc": "Paniertes Rinderschnitzel, überbacken mit Tomatensauce, Kochschinken und geschmolzenem Mozzarella – Argentiniens Antwort auf Schnitzel und Pizza zugleich.",
+          "time": 40,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Fleisch", "Pfanne", "Ofen"],
+          "ingredients": [
+            { "key": "rindersteak", "amount": 2, "unit": "Stk", "note": "dünne Schnitzel aus Hüfte oder Oberschale, je ca. 150 g" },
+            { "key": "ei", "amount": 1, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 1, "unit": "Zehe" },
+            { "key": "petersilie", "amount": 2, "unit": "EL", "note": "gehackt" },
+            { "key": "paniermehl", "amount": 80, "unit": "g" },
+            { "key": "parmesan", "amount": 2, "unit": "EL", "note": "gerieben" },
+            { "key": "pflanzenoel", "amount": 100, "unit": "ml", "note": "zum Ausbacken" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" },
+            { "key": "passierte-tomaten", "amount": 100, "unit": "ml", "group": "Belag" },
+            { "key": "oregano-getrocknet", "amount": 0.5, "unit": "TL", "group": "Belag" },
+            { "key": "kochschinken", "amount": 2, "unit": "Scheibe", "group": "Belag" },
+            { "key": "mozzarella", "amount": 125, "unit": "g", "group": "Belag" }
+          ],
+          "steps": [
+            "Schnitzel zwischen Frischhaltefolie auf ca. 5 mm plattieren, salzen und pfeffern.",
+            "Ei mit gepresstem Knoblauch, Petersilie und einer Prise Salz verquirlen. Paniermehl mit Parmesan mischen.",
+            "Schnitzel durchs Ei ziehen, im Paniermehl wenden und die Panade gut andrücken.",
+            "Passierte Tomaten mit Oregano und Salz in einem kleinen Topf 5 min dicklich einkochen. Ofen auf 220 °C Grillfunktion (Oberhitze) vorheizen.",
+            "Öl in einer großen Pfanne erhitzen und die Milanesas je Seite 2–3 min goldbraun ausbacken. Auf Küchenpapier abtropfen.",
+            "Auf ein Blech legen, mit Tomatensauce bestreichen, mit Schinken und Mozzarellascheiben belegen.",
+            "Im Ofen 4–6 min überbacken, bis der Käse blubbert. Mit etwas Oregano bestreuen."
+          ],
+          "tip": "Klassisch mit Pommes (Papas fritas) oder Kartoffelpüree. Auch mit Hähnchenbrust (Milanesa de pollo) sehr beliebt.",
+          "substitutes": [
+            "Rinderschnitzel → Kalbs- oder Hähnchenschnitzel"
+          ]
+        },
+        {
+          "id": "ar-alfajores",
+          "title": "Alfajores de Maicena",
+          "local": "",
+          "type": "dessert",
+          "desc": "Zarte, mürbe Speisestärke-Kekse, die auf der Zunge zergehen, doppelt zusammengesetzt mit Dulce de Leche und am Rand in Kokosraspeln gerollt.",
+          "time": 90,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": ["vegetarisch", "Backen"],
+          "ingredients": [
+            { "key": "butter", "amount": 100, "unit": "g", "group": "Teig", "note": "weich" },
+            { "key": "puderzucker", "amount": 70, "unit": "g", "group": "Teig" },
+            { "key": "ei", "amount": 2, "unit": "Stk", "group": "Teig", "note": "nur Eigelb" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck", "group": "Teig" },
+            { "key": "zitrone", "amount": 0.5, "unit": "Stk", "group": "Teig", "note": "nur abgeriebene Schale (unbehandelt)" },
+            { "key": "speisestaerke", "amount": 120, "unit": "g", "group": "Teig" },
+            { "key": "mehl", "amount": 80, "unit": "g", "group": "Teig" },
+            { "key": "backpulver", "amount": 1, "unit": "TL", "group": "Teig" },
+            { "key": "dulce-de-leche", "amount": 200, "unit": "g", "group": "Füllung" },
+            { "key": "kokosraspeln", "amount": 30, "unit": "g", "group": "Füllung" }
+          ],
+          "steps": [
+            "Butter mit Puderzucker cremig rühren. Eigelbe, Vanillezucker und Zitronenschale unterrühren.",
+            "Speisestärke, Mehl und Backpulver mischen, zugeben und nur kurz zu einem glatten Teig verkneten. In Folie 30 min kühlen.",
+            "Ofen auf 170 °C Ober-/Unterhitze vorheizen. Teig auf bemehlter Fläche 5 mm dick ausrollen und Kreise von 4–5 cm Ø ausstechen (ca. 24 Stück).",
+            "Auf ein Blech mit Backpapier legen und 10–12 min backen – sie sollen hell bleiben und nur unten leicht Farbe nehmen.",
+            "Vollständig abkühlen lassen (sie sind warm sehr zerbrechlich).",
+            "Die Hälfte der Kekse mit je 1 TL Dulce de Leche bestreichen, zweiten Keks daraufsetzen, leicht andrücken und den Rand in Kokosraspeln rollen."
+          ],
+          "tip": "Am besten erst am nächsten Tag essen – dann werden sie noch zarter. Luftdicht verpackt halten sie 5 Tage.",
+          "substitutes": [
+            "Dulce de Leche → Lateinamerika-/Spanien-Regal oder online; selbst gemacht: geschlossene Dose gezuckerte Kondensmilch vollständig mit Wasser bedeckt 2,5 h köcheln (Dose stets unter Wasser halten!), komplett abkühlen lassen, erst dann öffnen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO",
+      "name": "Kolumbien",
+      "flag": "🇨🇴",
+      "region": "Südamerika",
+      "intro": "Kolumbiens Küche ist bodenständig und großzügig: Suppen und Eintöpfe mit Kartoffeln, Maniok und Kochbananen, dazu fast immer Reis, Avocado und eine Arepa. Jede Region hat ihre Spezialität – vom Ajiaco im kühlen Bogotá bis zur üppigen Bandeja Paisa aus Medellín. Zu Weihnachten gehören Natilla und Buñuelos auf jeden Tisch.",
+      "recipes": [
+        {
+          "id": "co-ajiaco",
+          "title": "Ajiaco Santafereño",
+          "local": "",
+          "type": "main",
+          "desc": "Bogotás berühmte Hähnchen-Kartoffel-Suppe: sämig durch zerfallende Kartoffeln, aromatisch durch das Andenkraut Guascas, serviert mit Sahne, Kapern und Avocado.",
+          "time": 75,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Suppe", "Geflügel"],
+          "ingredients": [
+            { "key": "haehnchenbrust", "amount": 300, "unit": "g" },
+            { "key": "huehnerbruehe", "amount": 1200, "unit": "ml" },
+            { "key": "fruehlingszwiebel", "amount": 2, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund" },
+            { "key": "kartoffel-mehlig", "amount": 400, "unit": "g", "note": "zerfällt und bindet die Suppe" },
+            { "key": "kartoffel", "amount": 300, "unit": "g", "note": "am besten kleine gelbe Drillinge (statt Papa Criolla)" },
+            { "key": "mais-kolben", "amount": 1, "unit": "Stk" },
+            { "key": "guascas", "amount": 2, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" },
+            { "key": "sahne", "amount": 100, "unit": "ml", "group": "Zum Servieren" },
+            { "key": "kapern", "amount": 2, "unit": "EL", "group": "Zum Servieren" },
+            { "key": "avocado", "amount": 1, "unit": "Stk", "group": "Zum Servieren" }
+          ],
+          "steps": [
+            "Brühe mit Hähnchenbrust, Frühlingszwiebeln (ganz), angedrücktem Knoblauch und Korianderstielen aufkochen und 20 min leise köcheln. Hähnchen herausnehmen, Aromaten entfernen.",
+            "Mehlige Kartoffeln schälen, in dünne Scheiben schneiden, in die Brühe geben und 15 min kochen.",
+            "Festkochende Kartoffeln schälen und halbieren (Drillinge ganz lassen), Maiskolben in 4 Stücke schneiden. Beides zugeben und weitere 20 min köcheln.",
+            "Inzwischen das Hähnchen in Fasern zupfen.",
+            "Guascas einrühren und 10 min mitköcheln. Die mehligen Kartoffeln mit einem Löffel am Topfrand teilweise zerdrücken, bis die Suppe sämig ist. Hähnchen zurückgeben, mit Salz und Pfeffer abschmecken.",
+            "In tiefen Tellern servieren. Sahne, Kapern, Avocadoscheiben und gehacktes Koriandergrün separat dazu reichen."
+          ],
+          "tip": "In Bogotá gibt es dazu eine Schale Reis. Jeder gibt Sahne und Kapern nach Geschmack selbst in die Suppe.",
+          "substitutes": [
+            "Guascas → getrocknet online oder im Lateinamerika-Laden; ohne Guascas schmeckt es anders, ersatzweise ½ TL getrockneter Oregano + ½ TL Thymian",
+            "Papa Criolla → kleine gelbe Drillinge oder ein Teil Süßkartoffel für die Farbe"
+          ]
+        },
+        {
+          "id": "co-bandeja-paisa",
+          "title": "Bandeja Paisa",
+          "local": "",
+          "type": "main",
+          "desc": "Die legendäre „Platte aus Antioquia“: rote Bohnen, Reis, Hackfleisch, knuspriger Schweinebauch (Chicharrón), Chorizo, Spiegelei, gebratene Kochbanane und Avocado – ein Festmahl für großen Hunger.",
+          "time": 90,
+          "active": 55,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Fleisch", "Reis"],
+          "ingredients": [
+            { "key": "tomate", "amount": 2, "unit": "Stk", "group": "Hogao" },
+            { "key": "fruehlingszwiebel", "amount": 3, "unit": "Stk", "group": "Hogao" },
+            { "key": "knoblauch", "amount": 1, "unit": "Zehe", "group": "Hogao" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL", "group": "Hogao" },
+            { "key": "pflanzenoel", "amount": 3, "unit": "EL", "group": "Hogao" },
+            { "key": "kidneybohnen-dose", "amount": 1, "unit": "Dose", "group": "Bohnen & Fleisch", "note": "400 g, mit Flüssigkeit" },
+            { "key": "rinderhack", "amount": 200, "unit": "g", "group": "Bohnen & Fleisch" },
+            { "key": "schweinebauch", "amount": 250, "unit": "g", "group": "Bohnen & Fleisch", "note": "mit Schwarte, für Chicharrón" },
+            { "key": "chorizo", "amount": 2, "unit": "Stk", "group": "Bohnen & Fleisch", "note": "frische Chorizo-Würstchen, ca. 150 g" },
+            { "key": "reis-langkorn", "amount": 120, "unit": "g", "group": "Beilagen" },
+            { "key": "ei", "amount": 2, "unit": "Stk", "group": "Beilagen" },
+            { "key": "kochbanane", "amount": 1, "unit": "Stk", "group": "Beilagen", "note": "sehr reif, Schale fast schwarz" },
+            { "key": "avocado", "amount": 1, "unit": "Stk", "group": "Beilagen" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Schweinebauch in 3–4 cm breite Streifen schneiden, Schwarte mehrmals einritzen. In Salzwasser 30 min köcheln, gut abtropfen und trocken tupfen.",
+            "Hogao: Tomaten und Frühlingszwiebeln fein würfeln, Knoblauch hacken. In 2 EL Öl mit Kreuzkümmel und Salz 10 min zu einer dicken Sauce einkochen.",
+            "Bohnen mit Flüssigkeit und 1/3 des Hogao 15 min köcheln, leicht salzen. Reis kochen.",
+            "Rinderhack in 1 EL Öl krümelig braten, ⅓ des Hogao unterrühren, salzen und pfeffern.",
+            "Schweinebauch in einer Pfanne ohne Öl bei mittlerer Hitze ca. 15 min rundum knusprig braten, Schwarte nach unten. Chorizos im Fett mitbraten.",
+            "Kochbanane schälen, schräg in 1 cm dicke Scheiben schneiden und im Bratfett je Seite 2–3 min karamellisiert braten. Zum Schluss 2 Spiegeleier braten.",
+            "Alles auf großen Tellern anrichten: Reis, Bohnen, Hack, Chicharrón, Chorizo, Spiegelei, Kochbanane, Avocadoscheiben und restliches Hogao."
+          ],
+          "tip": "Original gehört noch eine kleine Arepa dazu (siehe Venezuela-Rezept, nur dünner und ohne Füllung). Lieber eine halbe Portion mehr Hunger mitbringen.",
+          "substitutes": [
+            "Chorizo colombiano → frische spanische Chorizo oder grobe Bratwurst mit Paprika",
+            "Kochbanane → Asia-/Afro-Laden; reif nachreifen lassen, bis die Schale schwarz ist"
+          ]
+        },
+        {
+          "id": "co-sancocho",
+          "title": "Sancocho de Pollo",
+          "local": "",
+          "type": "main",
+          "desc": "Kräftiger Hähnchen-Eintopf mit Maniok, grüner Kochbanane, Kartoffeln und Mais – Kolumbiens Sonntagsessen für die ganze Familie.",
+          "time": 80,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Suppe", "Eintopf", "Geflügel"],
+          "ingredients": [
+            { "key": "haehnchenkeule", "amount": 2, "unit": "Stk", "note": "ca. 600 g" },
+            { "key": "huehnerbruehe", "amount": 1200, "unit": "ml" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "fruehlingszwiebel", "amount": 3, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL" },
+            { "key": "koriander-frisch", "amount": 1, "unit": "Bund" },
+            { "key": "maniok", "amount": 300, "unit": "g" },
+            { "key": "kochbanane", "amount": 1, "unit": "Stk", "note": "grün/unreif" },
+            { "key": "kartoffel", "amount": 300, "unit": "g" },
+            { "key": "mais-kolben", "amount": 1, "unit": "Stk" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" },
+            { "key": "limette", "amount": 1, "unit": "Stk", "group": "Zum Servieren" },
+            { "key": "avocado", "amount": 1, "unit": "Stk", "group": "Zum Servieren" },
+            { "key": "reis-langkorn", "amount": 120, "unit": "g", "group": "Zum Servieren" }
+          ],
+          "steps": [
+            "Zwiebel grob würfeln, Frühlingszwiebeln in Stücke schneiden, Knoblauch andrücken. Mit Hähnchenkeulen, Kreuzkümmel, den Korianderstielen und der Brühe aufkochen und 20 min köcheln.",
+            "Maniok schälen (dicke Schale mit dem Messer ablösen), in 5 cm Stücke schneiden, harten Mittelstrang entfernen. Kochbanane schälen und in 4 cm Stücke brechen (gebrochen bindet sie besser). Mais in 4 Stücke schneiden.",
+            "Maniok, Kochbanane und Mais in die Brühe geben und 15 min köcheln.",
+            "Kartoffeln schälen, halbieren und zugeben, weitere 20 min köcheln, bis alles weich ist. Inzwischen Reis kochen.",
+            "Hähnchen herausnehmen, Haut und Knochen entfernen, Fleisch in große Stücke zupfen und zurückgeben. Mit Salz und Pfeffer abschmecken.",
+            "Mit reichlich gehacktem Koriander bestreuen. Reis, Avocado und Limettenspalten separat dazu reichen."
+          ],
+          "tip": "In Kolumbien wird Sancocho oft am Fluss über offenem Feuer gekocht. Ein Spritzer Limette und Ají (scharfe Salsa) machen ihn perfekt.",
+          "substitutes": [
+            "Maniok → Asia-/Afro-Laden frisch oder tiefgekühlt (TK ist bereits geschält, sehr praktisch); ersatzweise mehr Kartoffeln",
+            "Grüne Kochbanane → Asia-/Afro-Laden; ersatzweise weglassen"
+          ]
+        },
+        {
+          "id": "co-natilla",
+          "title": "Natilla Colombiana",
+          "local": "",
+          "type": "dessert",
+          "desc": "Kolumbiens Weihnachtsdessert: ein schnittfester Pudding aus Milch, Panela, Zimt und Nelken mit einem Hauch Kokos – zum Mitnehmen in die Hand.",
+          "time": 150,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "festlich", "Vorbereiten"],
+          "ingredients": [
+            { "key": "milch", "amount": 750, "unit": "ml" },
+            { "key": "brauner-zucker", "amount": 180, "unit": "g", "note": "ideal Panela (Rohrohrzucker-Block)" },
+            { "key": "speisestaerke", "amount": 80, "unit": "g" },
+            { "key": "zimtstange", "amount": 1, "unit": "Stk" },
+            { "key": "nelken", "amount": 3, "unit": "Stk" },
+            { "key": "butter", "amount": 20, "unit": "g" },
+            { "key": "kokosraspeln", "amount": 30, "unit": "g", "note": "optional" },
+            { "key": "salz", "amount": 1, "unit": "Prise" },
+            { "key": "zimt", "amount": 1, "unit": "Prise", "note": "zum Bestäuben" }
+          ],
+          "steps": [
+            "Speisestärke in 200 ml kalter Milch glatt rühren.",
+            "Restliche Milch mit Zucker, Zimtstange, Nelken und Salz aufkochen und 10 min bei kleiner Hitze ziehen lassen, bis sich der Zucker gelöst hat. Gewürze entfernen.",
+            "Stärkemilch nochmals umrühren und unter ständigem Rühren in die heiße Milch gießen.",
+            "Bei mittlerer Hitze 10–15 min weiterrühren, bis die Masse sehr dick ist und sich vom Topfrand löst. Butter und Kokosraspeln unterrühren.",
+            "In eine leicht gebutterte Form (ca. 20 × 15 cm) füllen, glatt streichen und abkühlen lassen. Mindestens 2 h kalt stellen.",
+            "In Rauten schneiden und mit Zimt bestäuben."
+          ],
+          "tip": "Zu Weihnachten isst man Natilla mit Buñuelos (frittierte Käsebällchen). Hält 3 Tage im Kühlschrank.",
+          "substitutes": [
+            "Panela → Lateinamerika-/Asia-Laden (auch als Jaggery im indischen Laden); ersatzweise dunkler Muscovado oder brauner Zucker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "flag": "🇨🇱",
+      "region": "Südamerika",
+      "intro": "Chiles Küche verbindet Mapuche-Traditionen mit spanischen Wurzeln: Mais, Bohnen, Kürbis und Basilikum prägen die Sommerküche, der lange Pazifikküste verdankt das Land großartige Meeresfrüchte. Die Empanada de Pino ist der Nationalsnack, besonders am Nationalfeiertag im September. Dazu trinkt man gern einen Pisco Sour oder chilenischen Wein.",
+      "recipes": [
+        {
+          "id": "cl-pastel-de-choclo",
+          "title": "Pastel de Choclo",
+          "local": "",
+          "type": "main",
+          "desc": "Chiles Sommer-Auflauf: würzige Rindfleisch-Zwiebel-Füllung (Pino) mit Ei, Oliven und Rosinen unter einer cremigen Decke aus püriertem Basilikum-Mais, karamellisiert mit Zucker.",
+          "time": 80,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Ofen", "Fleisch"],
+          "ingredients": [
+            { "key": "rinderhack", "amount": 300, "unit": "g", "group": "Pino", "note": "traditionell fein gewürfeltes Rindfleisch" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk", "group": "Pino" },
+            { "key": "kreuzkuemmel", "amount": 1, "unit": "TL", "group": "Pino" },
+            { "key": "paprika-edelsuess", "amount": 1, "unit": "TL", "group": "Pino" },
+            { "key": "oregano-getrocknet", "amount": 0.5, "unit": "TL", "group": "Pino" },
+            { "key": "rinderbruehe", "amount": 100, "unit": "ml", "group": "Pino" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Pino" },
+            { "key": "ei", "amount": 1, "unit": "Stk", "group": "Pino", "note": "hart gekocht" },
+            { "key": "oliven-schwarz", "amount": 6, "unit": "Stk", "group": "Pino" },
+            { "key": "rosinen", "amount": 1, "unit": "EL", "group": "Pino" },
+            { "key": "mais-dose", "amount": 500, "unit": "g", "group": "Maisdecke", "note": "abgetropft, oder TK-Mais aufgetaut" },
+            { "key": "milch", "amount": 150, "unit": "ml", "group": "Maisdecke" },
+            { "key": "basilikum", "amount": 1, "unit": "Handvoll", "group": "Maisdecke" },
+            { "key": "butter", "amount": 30, "unit": "g", "group": "Maisdecke" },
+            { "key": "zucker", "amount": 1, "unit": "EL", "group": "Maisdecke", "note": "zum Bestreuen" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Pino: Zwiebeln fein würfeln und im Öl 10 min weich dünsten. Hack zugeben und krümelig braten. Kreuzkümmel, Paprika, Oregano, Salz und Pfeffer zugeben, Brühe angießen und 10 min saftig einköcheln.",
+            "Mais mit Milch und Basilikum mit dem Pürierstab fein pürieren. Butter in einem Topf schmelzen, Maismasse zugeben und unter Rühren 8–10 min köcheln, bis sie dick wie Polenta ist. Salzen.",
+            "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+            "Pino in eine Auflaufform (ca. 20 × 15 cm, ideal Tonform) geben. Ei in Scheiben, Oliven und Rosinen darauf verteilen.",
+            "Maismasse darüber streichen und gleichmäßig mit Zucker bestreuen.",
+            "25–30 min backen, die letzten 3–4 min mit Grillfunktion, bis die Oberfläche goldbraun karamellisiert ist. 5 min ruhen lassen."
+          ],
+          "tip": "Dazu passt Ensalada Chilena (Tomate mit hauchdünnen, gewässerten Zwiebelringen und Koriander). Oft kommt noch ein Stück gegartes Hähnchen in die Füllung.",
+          "substitutes": [
+            "Frischer Choclo (stärkehaltiger Andenmais) → TK- oder Dosenmais; für mehr Bindung 1 EL Speisestärke in die Maismasse rühren"
+          ]
+        },
+        {
+          "id": "cl-cazuela",
+          "title": "Cazuela de Vacuno",
+          "local": "",
+          "type": "main",
+          "desc": "Klare, kräftige Rindfleischsuppe mit großen Stücken Fleisch, Kartoffel, Kürbis, Maiskolben und grünen Bohnen – jeder Teller ein komplettes Essen.",
+          "time": 135,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Suppe", "Eintopf", "Fleisch"],
+          "ingredients": [
+            { "key": "rindergulasch", "amount": 400, "unit": "g", "note": "ideal Beinscheibe mit Knochen, in 2 großen Stücken" },
+            { "key": "rinderbruehe", "amount": 1200, "unit": "ml" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "karotte", "amount": 1, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "paprika-rot", "amount": 0.5, "unit": "Stk" },
+            { "key": "oregano-getrocknet", "amount": 0.5, "unit": "TL" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL" },
+            { "key": "paprika-edelsuess", "amount": 0.5, "unit": "TL" },
+            { "key": "kartoffel", "amount": 4, "unit": "Stk", "note": "klein" },
+            { "key": "kuerbis", "amount": 250, "unit": "g" },
+            { "key": "mais-kolben", "amount": 1, "unit": "Stk" },
+            { "key": "gruene-bohnen", "amount": 100, "unit": "g" },
+            { "key": "reis-langkorn", "amount": 2, "unit": "EL" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund", "note": "oder Petersilie" },
+            { "key": "pflanzenoel", "amount": 1, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Fleisch salzen und im Öl in einem großen Topf rundum anbraten. Zwiebel, Karotte und Paprika grob würfeln, Knoblauch hacken, mit Oregano, Kreuzkümmel und Paprikapulver kurz mitrösten.",
+            "Mit Brühe aufgießen und zugedeckt 75–90 min leise köcheln, bis das Fleisch weich ist. Schaum abschöpfen.",
+            "Kartoffeln schälen, Kürbis in 2 große Stücke schneiden (Hokkaido mit Schale), Mais halbieren. Alles in die Suppe geben und 15 min köcheln.",
+            "Grüne Bohnen und Reis zugeben und weitere 15 min garen, bis alles weich ist. Mit Salz und Pfeffer abschmecken.",
+            "In tiefen Tellern so anrichten, dass jeder ein Stück Fleisch, Kartoffeln, Kürbis und Mais bekommt. Mit gehacktem Koriander bestreuen."
+          ],
+          "tip": "Man isst die Stücke mit Messer und Gabel und löffelt dann die Brühe. Ein Spritzer scharfe Salsa (Pebre) passt perfekt.",
+          "substitutes": []
+        },
+        {
+          "id": "cl-porotos-granados",
+          "title": "Porotos Granados",
+          "local": "",
+          "type": "main",
+          "desc": "Chilenischer Sommereintopf aus weißen Bohnen, Kürbis und Mais mit frischem Basilikum – cremig, sättigend und ganz ohne Fleisch.",
+          "time": 45,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegan", "Eintopf"],
+          "ingredients": [
+            { "key": "weisse-bohnen-dose", "amount": 2, "unit": "Dose", "note": "à 400 g, abgespült" },
+            { "key": "kuerbis", "amount": 300, "unit": "g", "note": "Butternut, geschält" },
+            { "key": "mais-dose", "amount": 200, "unit": "g", "note": "abgetropft" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "paprika-edelsuess", "amount": 1, "unit": "TL" },
+            { "key": "oregano-getrocknet", "amount": 0.5, "unit": "TL" },
+            { "key": "gemuesebruehe", "amount": 500, "unit": "ml" },
+            { "key": "basilikum", "amount": 1, "unit": "Handvoll" },
+            { "key": "olivenoel", "amount": 2, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Zwiebel und Knoblauch fein würfeln und im Öl 5 min dünsten. Paprikapulver und Oregano kurz mitrösten.",
+            "Kürbis in 1–2 cm Würfel schneiden, mit der Brühe zugeben und 15 min köcheln, bis der Kürbis zerfällt. Mit einem Löffel grob zerdrücken – er bindet den Eintopf.",
+            "Die Hälfte des Maises mit 3 EL Brühe aus dem Topf und den Basilikumstielen fein pürieren.",
+            "Bohnen, ganzen und pürierten Mais zugeben und 10 min sämig köcheln. Mit Salz und Pfeffer abschmecken.",
+            "Grob gezupftes Basilikum unterrühren und sofort servieren."
+          ],
+          "tip": "Dazu Ensalada Chilena oder Pebre (Tomaten-Koriander-Salsa). Für die nicht-vegane Variante etwas Parmesan darüber.",
+          "substitutes": [
+            "Frische Cranberry-/Borlottibohnen (Porotos granados) → weiße Bohnen oder Borlotti aus der Dose"
+          ]
+        },
+        {
+          "id": "cl-leche-asada",
+          "title": "Leche Asada",
+          "local": "",
+          "type": "dessert",
+          "desc": "Chiles Lieblingsnachtisch: gebackene Vanille-Eiermilch mit gebräunter Oberfläche und einem Hauch Karamell – schlicht, cremig, wie bei der Großmutter.",
+          "time": 180,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "Ofen", "Vorbereiten"],
+          "ingredients": [
+            { "key": "zucker", "amount": 80, "unit": "g", "group": "Karamell" },
+            { "key": "milch", "amount": 500, "unit": "ml" },
+            { "key": "ei", "amount": 3, "unit": "Stk" },
+            { "key": "zucker", "amount": 100, "unit": "g" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck" },
+            { "key": "zitrone", "amount": 0.5, "unit": "Stk", "note": "nur abgeriebene Schale, optional" }
+          ],
+          "steps": [
+            "Ofen auf 180 °C Ober-/Unterhitze vorheizen. 80 g Zucker in einem kleinen Topf ohne Rühren goldbraun karamellisieren und sofort auf 4 ofenfeste Förmchen (à ca. 150 ml) verteilen.",
+            "Milch lauwarm erhitzen. Eier mit 100 g Zucker, Vanillezucker und Zitronenschale verquirlen (nicht schaumig schlagen), Milch unterrühren.",
+            "Masse durch ein Sieb in die Förmchen gießen.",
+            "Förmchen in eine Auflaufform stellen und heißes Wasser bis zur halben Höhe angießen. 35–40 min backen, bis die Creme gestockt ist und die Oberfläche goldbraune Flecken hat (ggf. die letzten 2–3 min Grillfunktion).",
+            "Abkühlen lassen und mindestens 2 h kalt stellen. In den Förmchen servieren oder auf Teller stürzen."
+          ],
+          "tip": "Die Creme ist fertig, wenn sie in der Mitte nur noch leicht wackelt. Hält 2–3 Tage im Kühlschrank."
+        }
+      ]
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "flag": "🇻🇪",
+      "region": "Südamerika",
+      "intro": "In Venezuela dreht sich (fast) alles um die Arepa: das Maisfladenbrot aus vorgegartem Maismehl wird zu jeder Tageszeit gegessen und mit allem Erdenklichen gefüllt. Schwarze Bohnen, Kochbananen und weißer Käse sind allgegenwärtig. Das berühmteste Festgericht, die Hallaca (in Bananenblättern gegarte Maistaschen zu Weihnachten), braucht einen ganzen Familientag – darum hier die alltäglicheren Klassiker.",
+      "recipes": [
+        {
+          "id": "ve-pabellon-criollo",
+          "title": "Pabellón Criollo",
+          "local": "",
+          "type": "main",
+          "desc": "Venezuelas Nationalgericht: gezupftes Schmorrindfleisch in Tomaten-Sofrito, schwarze Bohnen, weißer Reis und süße gebratene Kochbanane – die Farben der Flagge auf einem Teller.",
+          "time": 150,
+          "active": 50,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Fleisch", "Reis", "Vorbereiten"],
+          "ingredients": [
+            { "key": "rindergulasch", "amount": 400, "unit": "g", "group": "Carne mechada", "note": "am Stück: Flanke, Brust oder Oberschale" },
+            { "key": "lorbeer", "amount": 1, "unit": "Blatt", "group": "Carne mechada" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "group": "Carne mechada" },
+            { "key": "paprika-rot", "amount": 1, "unit": "Stk", "group": "Carne mechada" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "group": "Carne mechada" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "group": "Carne mechada" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL", "group": "Carne mechada" },
+            { "key": "worcestersauce", "amount": 1, "unit": "EL", "group": "Carne mechada" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Carne mechada" },
+            { "key": "schwarze-bohnen-dose", "amount": 1, "unit": "Dose", "group": "Caraotas negras", "note": "400 g, mit Flüssigkeit" },
+            { "key": "zwiebel", "amount": 0.5, "unit": "Stk", "group": "Caraotas negras" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL", "group": "Caraotas negras" },
+            { "key": "brauner-zucker", "amount": 1, "unit": "TL", "group": "Caraotas negras" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "group": "Beilagen" },
+            { "key": "kochbanane", "amount": 1, "unit": "Stk", "group": "Beilagen", "note": "sehr reif, Schale fast schwarz" },
+            { "key": "pflanzenoel", "amount": 3, "unit": "EL", "group": "Beilagen" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Fleisch mit Lorbeer, ¼ der Zwiebel, 1 Knoblauchzehe und 1 TL Salz knapp mit Wasser bedeckt aufkochen und zugedeckt 1,5–2 h köcheln, bis es zerfällt. Etwas abkühlen lassen, mit zwei Gabeln in feine Fasern zupfen, 200 ml Kochsud aufheben.",
+            "Restliche Zwiebel, Paprika, Tomaten und Knoblauch fein würfeln. Im Öl 8 min dünsten, Kreuzkümmel und Worcestersauce zugeben.",
+            "Fleisch und 150 ml Kochsud zugeben und 10 min einköcheln lassen, bis es saftig, aber nicht suppig ist. Abschmecken.",
+            "Caraotas: Zwiebel fein würfeln, in etwas Öl anschwitzen, Bohnen mit Flüssigkeit, Kreuzkümmel und Zucker zugeben und 15 min sämig köcheln, salzen.",
+            "Reis kochen.",
+            "Kochbanane schälen, schräg in lange 1 cm dicke Scheiben (Tajadas) schneiden und im Öl je Seite 2–3 min goldbraun-karamellig braten.",
+            "Reis, Fleisch, Bohnen und Tajadas nebeneinander auf dem Teller anrichten."
+          ],
+          "tip": "Das Fleisch lässt sich gut am Vortag kochen. Mit Spiegelei obendrauf heißt das Gericht „a caballo“ (zu Pferd). Etwas geriebener Feta über den Bohnen ist typisch.",
+          "substitutes": [
+            "Kochbanane → Asia-/Afro-Laden; zuhause nachreifen lassen, bis die Schale schwarz ist"
+          ]
+        },
+        {
+          "id": "ve-arepa-reina-pepiada",
+          "title": "Arepas Reina Pepiada",
+          "local": "",
+          "type": "main",
+          "desc": "Knusprige Maisfladen, gefüllt mit einem cremigen Salat aus Hähnchen, Avocado und Koriander – benannt nach einer venezolanischen Schönheitskönigin.",
+          "time": 45,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Streetfood", "Geflügel"],
+          "ingredients": [
+            { "key": "masarepa", "amount": 200, "unit": "g", "group": "Arepas", "note": "weißes, vorgegartes Maismehl" },
+            { "key": "salz", "amount": 1, "unit": "TL", "group": "Arepas" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Arepas" },
+            { "key": "haehnchenbrust", "amount": 250, "unit": "g", "group": "Füllung" },
+            { "key": "huehnerbruehe", "amount": 500, "unit": "ml", "group": "Füllung", "note": "zum Garen" },
+            { "key": "avocado", "amount": 1, "unit": "Stk", "group": "Füllung", "note": "reif" },
+            { "key": "mayonnaise", "amount": 2, "unit": "EL", "group": "Füllung" },
+            { "key": "limette", "amount": 0.5, "unit": "Stk", "group": "Füllung" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund", "group": "Füllung" },
+            { "key": "zwiebel", "amount": 0.25, "unit": "Stk", "group": "Füllung" },
+            { "key": "pfeffer", "amount": null, "unit": "", "group": "Füllung" }
+          ],
+          "steps": [
+            "Hähnchenbrust in der Brühe aufkochen und bei kleiner Hitze 15 min gar ziehen lassen. Abkühlen lassen und fein zupfen.",
+            "Avocado mit Limettensaft und Mayonnaise zerdrücken. Zwiebel sehr fein würfeln, Koriander hacken. Mit dem Hähnchen mischen, mit Salz und Pfeffer abschmecken.",
+            "Teig: Maismehl mit Salz mischen, 280 ml lauwarmes Wasser zugießen und mit der Hand verkneten. 5 min quellen lassen – der Teig soll weich sein und an den Rändern nicht reißen (sonst etwas Wasser zugeben).",
+            "Ofen auf 180 °C Umluft vorheizen. Teig in 4 Portionen teilen, zu Kugeln rollen und zu 1,5 cm dicken Fladen (ca. 10 cm Ø) flachdrücken.",
+            "Eine Pfanne mit dem Öl bei mittlerer Hitze erhitzen und die Arepas je Seite 5–6 min braten, bis sich eine goldene Kruste bildet.",
+            "Im Ofen 10 min fertig backen – sie sind gar, wenn sie beim Draufklopfen hohl klingen.",
+            "Arepas seitlich aufschneiden (wie ein Pitabrot) und großzügig mit der Füllung befüllen."
+          ],
+          "tip": "Arepas immer frisch und heiß füllen. Andere Klassiker: „Dominó“ (schwarze Bohnen + weißer Käse) oder „Pelúa“ (Carne mechada + Gouda).",
+          "substitutes": [
+            "Masarepa → Lateinamerika-/Asia-Laden oder online (weißes vorgegartes Maismehl, „harina de maíz precocida“); normale Polenta oder Maismehl funktioniert NICHT"
+          ]
+        },
+        {
+          "id": "ve-cachapas",
+          "title": "Cachapas con Queso",
+          "local": "",
+          "type": "main",
+          "desc": "Süßlich-herzhafte Pfannkuchen aus frischem Mais, noch warm mit weichem weißem Käse gefüllt und zusammengeklappt – Straßenküchen-Liebling Venezuelas.",
+          "time": 30,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegetarisch", "schnell", "Streetfood"],
+          "ingredients": [
+            { "key": "mais-dose", "amount": 400, "unit": "g", "note": "abgetropft, oder TK-Mais aufgetaut" },
+            { "key": "masarepa", "amount": 50, "unit": "g", "note": "oder 40 g Weizenmehl" },
+            { "key": "milch", "amount": 60, "unit": "ml" },
+            { "key": "zucker", "amount": 1, "unit": "EL" },
+            { "key": "salz", "amount": 0.5, "unit": "TL" },
+            { "key": "butter", "amount": 30, "unit": "g" },
+            { "key": "mozzarella", "amount": 250, "unit": "g", "note": "statt Queso de Mano, in Scheiben" }
+          ],
+          "steps": [
+            "Mais mit Milch, Zucker und Salz mit dem Pürierstab grob pürieren – es dürfen kleine Stückchen bleiben.",
+            "Maismehl unterrühren und 5 min quellen lassen. Der Teig soll dickflüssig wie Pfannkuchenteig für Pancakes sein.",
+            "Eine beschichtete Pfanne bei mittlerer Hitze mit etwas Butter auspinseln. Eine Kelle Teig hineingeben und zu einem ca. 15 cm großen, 5 mm dicken Fladen verstreichen.",
+            "3–4 min braten, bis die Unterseite gebräunt ist und die Oberfläche trocken wirkt, vorsichtig wenden und weitere 2–3 min braten.",
+            "Mit Butter bestreichen, eine Hälfte mit Käse belegen, zuklappen und kurz in der Pfanne lassen, bis der Käse schmilzt. Mit dem restlichen Teig ebenso verfahren (ca. 4 Stück)."
+          ],
+          "tip": "Dazu passt ein Spiegelei oder etwas gebratener Speck. Je süßer der Mais, desto besser – frischer Zuckermais im Spätsommer ist ideal.",
+          "substitutes": [
+            "Queso de Mano / Queso Telita → Mozzarella oder eine Mischung aus Mozzarella und etwas Feta",
+            "Masarepa → Lateinamerika-Laden oder online; hier ersatzweise Weizenmehl"
+          ]
+        },
+        {
+          "id": "ve-quesillo",
+          "title": "Quesillo",
+          "local": "",
+          "type": "dessert",
+          "desc": "Venezuelas Karamellflan aus Kondensmilch und ganzen Eiern – dichter als Crème Caramel, mit kleinen Löchern, die an Käse erinnern (daher der Name).",
+          "time": 320,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "Ofen", "Vorbereiten"],
+          "ingredients": [
+            { "key": "zucker", "amount": 100, "unit": "g", "group": "Karamell" },
+            { "key": "kondensmilch-gezuckert", "amount": 397, "unit": "g", "note": "1 Dose" },
+            { "key": "milch", "amount": 250, "unit": "ml" },
+            { "key": "ei", "amount": 4, "unit": "Stk" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck" },
+            { "key": "rum", "amount": 1, "unit": "EL", "note": "optional" }
+          ],
+          "steps": [
+            "Ofen auf 170 °C Ober-/Unterhitze vorheizen. Zucker mit 2 EL Wasser in einem Topf ohne Rühren zu goldbraunem Karamell kochen und sofort in eine runde Form (ca. 18 cm Ø, 1 l Inhalt) gießen, Boden und etwas Rand durch Schwenken überziehen.",
+            "Kondensmilch, Milch, Eier, Vanillezucker und Rum mit dem Pürierstab 30 Sekunden mixen – die Luftbläschen sorgen für die typischen Löcher.",
+            "Masse in die Form gießen und mit Alufolie abdecken.",
+            "Form in eine größere Auflaufform stellen, heißes Wasser bis zur halben Höhe angießen und 55–65 min backen, bis die Mitte nur noch leicht wackelt.",
+            "Abkühlen lassen und mindestens 4 h (besser über Nacht) kalt stellen.",
+            "Mit einem Messer am Rand lösen, eine Platte auflegen und zügig stürzen, damit der Karamell darüber läuft."
+          ],
+          "tip": "In Venezuela wird Quesillo oft im Wasserbad auf dem Herd gegart (Form mit Deckel, ca. 45 min). Die Kühlzeit ist in der Gesamtzeit enthalten."
+        }
+      ]
+    }
+  ],
+  "newIngredients": {
+    "aji-amarillo-paste": ["Ají-Amarillo-Paste", "asia", "vorrat"],
+    "kondensmilch-ungezuckert": ["Kondensmilch (ungezuckert)", "konserven", "vorrat"],
+    "portwein": ["Portwein", "getraenke", "vorrat"],
+    "gruenkohl": ["Grünkohl", "gemuese", "frisch"],
+    "maniokmehl": ["Maniokmehl (Farinha de Mandioca)", "asia", "vorrat"],
+    "palmoel-rot": ["Rotes Palmöl (Dendê)", "asia", "vorrat"],
+    "schokostreusel": ["Schokostreusel", "backen", "vorrat"],
+    "kochschinken": ["Kochschinken", "fleisch", "frisch"],
+    "dulce-de-leche": ["Dulce de Leche", "konserven", "vorrat"],
+    "guascas": ["Guascas (getrocknet)", "asia", "vorrat"],
+    "maniok": ["Maniok / Yuca (frisch oder TK)", "asia", "frisch"],
+    "masarepa": ["Vorgegartes Maismehl (Masarepa)", "asia", "vorrat"]
+  }
+}

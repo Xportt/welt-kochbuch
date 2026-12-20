@@ -1,0 +1,2231 @@
+{
+  "countries": [
+    {
+      "id": "US",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "region": "Nordamerika & Karibik",
+      "intro": "Die US-Küche ist ein Schmelztiegel aus europäischen, afrikanischen, lateinamerikanischen und asiatischen Einflüssen – und stolz auf ihre Regionalküchen. Herzstück ist das Barbecue: Fleisch wird stundenlang im Smoker bei niedriger Temperatur gegart, bis es zerfällt. Zu Hause gelingt das erstaunlich gut im Backofen. Dazu kommen Comfort-Food-Klassiker wie Burger, Mac and Cheese und cremiger Cheesecake.",
+      "recipes": [
+        {
+          "id": "us-cheeseburger",
+          "title": "Classic Cheeseburger",
+          "local": "",
+          "type": "main",
+          "desc": "Saftiges Rindfleisch-Patty mit kräftiger Kruste, geschmolzenem Cheddar und hausgemachter Burgersauce im getoasteten Brötchen – der amerikanische Klassiker schlechthin.",
+          "time": 25,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Pfanne",
+            "schnell"
+          ],
+          "ingredients": [
+            {
+              "key": "rinderhack",
+              "amount": 300,
+              "unit": "g",
+              "note": "mit ca. 20 % Fett, gut gekühlt"
+            },
+            {
+              "key": "burgerbroetchen",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "cheddar",
+              "amount": 2,
+              "unit": "Scheibe"
+            },
+            {
+              "key": "eisbergsalat",
+              "amount": 2,
+              "unit": "Blatt"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "rote-zwiebel",
+              "amount": 0.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "mayonnaise",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für die Burgersauce"
+            },
+            {
+              "key": "ketchup",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für die Burgersauce"
+            },
+            {
+              "key": "senf",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Burgersauce"
+            },
+            {
+              "key": "gewuerzgurke",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "1 fein gehackt für die Sauce, 1 in Scheiben",
+              "group": "Für die Burgersauce"
+            }
+          ],
+          "steps": [
+            "Hackfleisch ohne viel Kneten in 2 Portionen à 150 g teilen und zu flachen Patties formen, etwas größer als die Brötchen. In die Mitte mit dem Daumen eine leichte Mulde drücken. Bis zum Braten kalt stellen.",
+            "Für die Sauce Mayonnaise, Ketchup, Senf und 1 fein gehackte Gewürzgurke verrühren.",
+            "Tomate in Scheiben, rote Zwiebel in feine Ringe, zweite Gewürzgurke in Scheiben schneiden. Salat waschen und trocken tupfen.",
+            "Brötchen aufschneiden und mit der Schnittfläche nach unten in einer trockenen Pfanne ca. 1 Minute goldbraun rösten.",
+            "Pfanne (am besten Gusseisen) stark erhitzen, Öl dazugeben. Patties einlegen, kräftig salzen und pfeffern und 3 Minuten ohne Bewegen braten, bis sich eine dunkle Kruste bildet.",
+            "Patties wenden, je 1 Scheibe Cheddar auflegen, Deckel aufsetzen und weitere 2 Minuten braten (medium), bis der Käse geschmolzen ist.",
+            "Brötchenunterseite mit Sauce bestreichen, Salat, Patty, Tomate, Zwiebel und Gurkenscheiben schichten, Deckel aufsetzen und sofort servieren."
+          ],
+          "tip": "Dazu passen Pommes oder Coleslaw. Für einen Smash-Burger 2 dünne Patties à 75 g in die heiße Pfanne pressen – so wird die Kruste noch knuspriger.",
+          "substitutes": [
+            "Burgerbrötchen → Brioche-Brötchen oder weiche Laugenbrötchen",
+            "Cheddar-Scheiben → Gouda-Scheiben"
+          ]
+        },
+        {
+          "id": "us-pulled-pork",
+          "title": "Pulled Pork aus dem Ofen",
+          "local": "",
+          "type": "main",
+          "desc": "Butterzarter, gezupfter Schweinenacken mit würziger Rauchpaprika-Kruste, rauchiger BBQ-Sauce und knackigem Coleslaw im Brötchen – Südstaaten-Barbecue ohne Smoker.",
+          "time": 420,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Ofen",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "schweinenacken",
+              "amount": 1000,
+              "unit": "g",
+              "note": "am Stück, ohne Knochen – ergibt Reste"
+            },
+            {
+              "key": "senf",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "bier",
+              "amount": 200,
+              "unit": "ml",
+              "note": "oder Apfelsaft"
+            },
+            {
+              "key": "burgerbroetchen",
+              "amount": 4,
+              "unit": "Stk"
+            },
+            {
+              "key": "paprika-geraeuchert",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "salz",
+              "amount": 2,
+              "unit": "TL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "cayennepfeffer",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für den Rub"
+            },
+            {
+              "key": "ketchup",
+              "amount": 150,
+              "unit": "ml",
+              "group": "Für die BBQ-Sauce"
+            },
+            {
+              "key": "weissweinessig",
+              "amount": 2,
+              "unit": "EL",
+              "note": "oder Apfelessig",
+              "group": "Für die BBQ-Sauce"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für die BBQ-Sauce"
+            },
+            {
+              "key": "worcestersauce",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für die BBQ-Sauce"
+            },
+            {
+              "key": "paprika-geraeuchert",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die BBQ-Sauce"
+            },
+            {
+              "key": "weisskohl",
+              "amount": 200,
+              "unit": "g",
+              "group": "Für den Coleslaw"
+            },
+            {
+              "key": "karotte",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Für den Coleslaw"
+            },
+            {
+              "key": "mayonnaise",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für den Coleslaw"
+            },
+            {
+              "key": "weissweinessig",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für den Coleslaw"
+            },
+            {
+              "key": "zucker",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Coleslaw"
+            }
+          ],
+          "steps": [
+            "Alle Zutaten für den Rub mischen. Fleisch trocken tupfen, rundum dünn mit Senf bestreichen und den Rub kräftig einmassieren. Wenn Zeit ist: in Frischhaltefolie gewickelt über Nacht kühlen.",
+            "Backofen auf 130 °C Ober-/Unterhitze vorheizen. Fleisch in einen Bräter legen und offen 2 Stunden garen, bis sich eine dunkle Kruste (Bark) gebildet hat.",
+            "Bier angießen, Bräter mit Deckel oder Alufolie dicht verschließen und weitere 3–4 Stunden garen, bis das Fleisch eine Kerntemperatur von 92–95 °C hat und sich mit einer Gabel mühelos zerteilen lässt.",
+            "Inzwischen für die BBQ-Sauce alle Zutaten in einem kleinen Topf aufkochen und 10 Minuten sämig einköcheln lassen.",
+            "Für den Coleslaw Kohl in feine Streifen hobeln, Karotte grob raspeln. Mit Mayonnaise, Essig, Zucker, Salz und Pfeffer gut vermengen und mindestens 20 Minuten ziehen lassen.",
+            "Fleisch aus dem Ofen nehmen, 15 Minuten ruhen lassen, dann mit zwei Gabeln in Fasern zupfen. Mit etwas Bratensaft aus dem Bräter und 3–4 EL BBQ-Sauce vermischen.",
+            "Brötchen aufschneiden und kurz rösten. Mit Pulled Pork, Coleslaw und restlicher BBQ-Sauce füllen."
+          ],
+          "tip": "Die Zeit enthält ca. 6 Stunden Ofengarzeit, über Nacht marinieren ist optional. Reste lassen sich portionsweise einfrieren und schmecken auch in Tacos oder auf Ofenkartoffeln.",
+          "substitutes": [
+            "Smoker → Backofen wie beschrieben; wer einen Kugelgrill hat, kann die ersten 2 Stunden indirekt mit Räucherchips garen",
+            "Burgerbrötchen → weiche Brötchen oder Brioche"
+          ]
+        },
+        {
+          "id": "us-mac-and-cheese",
+          "title": "Baked Mac and Cheese",
+          "local": "",
+          "type": "main",
+          "desc": "Makkaroni in samtiger Cheddar-Käsesauce, im Ofen mit knuspriger Bröselkruste überbacken – amerikanisches Soulfood und Comfort-Food in einem.",
+          "time": 45,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "vegetarisch",
+            "Pasta",
+            "Ofen"
+          ],
+          "ingredients": [
+            {
+              "key": "nudeln-kurz",
+              "amount": 200,
+              "unit": "g",
+              "note": "Makkaroni oder Hörnchennudeln"
+            },
+            {
+              "key": "butter",
+              "amount": 30,
+              "unit": "g"
+            },
+            {
+              "key": "mehl",
+              "amount": 25,
+              "unit": "g"
+            },
+            {
+              "key": "milch",
+              "amount": 400,
+              "unit": "ml"
+            },
+            {
+              "key": "cheddar",
+              "amount": 150,
+              "unit": "g",
+              "note": "kräftig, frisch gerieben"
+            },
+            {
+              "key": "parmesan",
+              "amount": 20,
+              "unit": "g"
+            },
+            {
+              "key": "senf",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "paprika-edelsuess",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "muskat",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "paniermehl",
+              "amount": 3,
+              "unit": "EL",
+              "note": "oder Panko",
+              "group": "Für die Kruste"
+            },
+            {
+              "key": "butter",
+              "amount": 10,
+              "unit": "g",
+              "note": "geschmolzen",
+              "group": "Für die Kruste"
+            }
+          ],
+          "steps": [
+            "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+            "Nudeln in reichlich Salzwasser 2 Minuten kürzer als auf der Packung angegeben kochen, abgießen.",
+            "Butter in einem Topf schmelzen, Mehl einrühren und 1 Minute anschwitzen, ohne dass es braun wird.",
+            "Milch nach und nach mit dem Schneebesen einrühren, aufkochen und 5 Minuten unter Rühren leicht köcheln lassen, bis die Sauce sämig ist.",
+            "Topf vom Herd nehmen. 120 g Cheddar, Parmesan, Senf, Paprikapulver und Muskat einrühren, bis der Käse geschmolzen ist. Mit Salz und Pfeffer abschmecken.",
+            "Nudeln unter die Sauce mischen und in eine gefettete Auflaufform (ca. 20 × 15 cm) geben.",
+            "Restlichen Cheddar darüberstreuen. Paniermehl mit geschmolzener Butter mischen und gleichmäßig verteilen.",
+            "Auf mittlerer Schiene 15–20 Minuten goldbraun überbacken und 5 Minuten ruhen lassen."
+          ],
+          "tip": "Klassisch als Beilage zu BBQ, aber mit grünem Salat ein vollwertiges Hauptgericht. Ein Teil Gouda statt Cheddar macht die Sauce noch cremiger.",
+          "substitutes": [
+            "Cheddar → würziger Gouda oder Bergkäse"
+          ]
+        },
+        {
+          "id": "us-cheesecake",
+          "title": "New York Cheesecake",
+          "local": "",
+          "type": "dessert",
+          "desc": "Dichter, cremiger Käsekuchen mit Frischkäse auf knusprigem Keksboden – das berühmte Dessert aus den Diners von Manhattan.",
+          "time": 510,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "Backen",
+            "Vorbereiten",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "butterkeks",
+              "amount": 100,
+              "unit": "g",
+              "group": "Für den Boden"
+            },
+            {
+              "key": "butter",
+              "amount": 40,
+              "unit": "g",
+              "note": "geschmolzen",
+              "group": "Für den Boden"
+            },
+            {
+              "key": "frischkaese",
+              "amount": 400,
+              "unit": "g",
+              "note": "Doppelrahmstufe, zimmerwarm",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "zucker",
+              "amount": 90,
+              "unit": "g",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "speisestaerke",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "ei",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "zimmerwarm",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "schmand",
+              "amount": 100,
+              "unit": "g",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "zitrone",
+              "amount": 0.5,
+              "unit": "Stk",
+              "note": "Abrieb und 1 TL Saft",
+              "group": "Für die Füllung"
+            }
+          ],
+          "steps": [
+            "Backofen auf 160 °C Ober-/Unterhitze vorheizen. Boden einer kleinen Springform (18 cm) mit Backpapier auslegen, den Rand fetten.",
+            "Kekse im Gefrierbeutel mit einem Nudelholz fein zerbröseln, mit der geschmolzenen Butter mischen und fest auf den Boden drücken. 10 Minuten vorbacken, dann etwas abkühlen lassen. Ofen auf 150 °C herunterschalten.",
+            "Frischkäse mit Zucker, Vanillezucker und Speisestärke auf niedriger Stufe glatt rühren. Eier einzeln nur kurz unterrühren, dann Schmand, Zitronenabrieb und -saft einrühren – nicht schaumig schlagen, sonst reißt der Kuchen.",
+            "Masse auf den Boden gießen und glatt streichen. Eine ofenfeste Schale mit heißem Wasser auf den Ofenboden stellen.",
+            "Cheesecake auf mittlerer Schiene ca. 55 Minuten backen, bis der Rand fest ist und die Mitte beim Rütteln noch leicht wackelt.",
+            "Ofen ausschalten, Tür einen Spalt öffnen und den Kuchen 1 Stunde darin langsam abkühlen lassen.",
+            "Kuchen mit einem Messer vom Rand lösen und mindestens 6 Stunden, besser über Nacht, im Kühlschrank fest werden lassen."
+          ],
+          "tip": "Die Gesamtzeit enthält 1 Stunde Abkühlen im Ofen und 6 Stunden Kühlzeit. Klassisch mit frischen Erdbeeren oder einem schnellen Beerenkompott servieren.",
+          "substitutes": [
+            "Graham Crackers → Butterkekse oder Vollkornkekse",
+            "Sour Cream → Schmand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CA",
+      "name": "Kanada",
+      "flag": "🇨🇦",
+      "region": "Nordamerika & Karibik",
+      "intro": "Kanadas Küche vereint französische Tradition aus Québec, britische Einflüsse und die Vorratsküche der First Nations. Typisch sind herzhafte Wintergerichte, Wildlachs von der Pazifikküste und natürlich Ahornsirup – rund 70 % der Weltproduktion stammen aus Québec. Im Frühjahr feiert man in den Zuckerhütten (cabanes à sucre) die Ahornernte mit üppigen Festessen.",
+      "recipes": [
+        {
+          "id": "ca-poutine",
+          "title": "Poutine",
+          "local": "Poutine",
+          "type": "main",
+          "desc": "Knusprige Pommes mit Käsestücken, übergossen mit heißer, kräftiger Bratensauce – Québecs Kult-Imbiss und Kanadas inoffizielles Nationalgericht.",
+          "time": 75,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Streetfood",
+            "Snack",
+            "Ofen"
+          ],
+          "ingredients": [
+            {
+              "key": "kartoffel-mehlig",
+              "amount": 700,
+              "unit": "g"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "mozzarella",
+              "amount": 150,
+              "unit": "g",
+              "note": "als Ersatz für Cheese Curds, am besten fester Pizza-Mozzarella am Stück"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "butter",
+              "amount": 30,
+              "unit": "g",
+              "group": "Für die Gravy"
+            },
+            {
+              "key": "mehl",
+              "amount": 20,
+              "unit": "g",
+              "group": "Für die Gravy"
+            },
+            {
+              "key": "rinderbruehe",
+              "amount": 400,
+              "unit": "ml",
+              "group": "Für die Gravy"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 1,
+              "unit": "Zehe",
+              "group": "Für die Gravy"
+            },
+            {
+              "key": "worcestersauce",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Gravy"
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": "",
+              "group": "Für die Gravy"
+            }
+          ],
+          "steps": [
+            "Kartoffeln schälen, in 1 cm dicke Stifte schneiden und 30 Minuten in kaltem Wasser wässern, damit Stärke austritt.",
+            "Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen. Kartoffeln abgießen und mit einem Küchentuch sehr gründlich trocken tupfen.",
+            "Kartoffelstifte mit Öl und 1 TL Salz mischen und mit Abstand in einer Lage auf zwei mit Backpapier belegte Bleche verteilen. 30–35 Minuten backen, nach der Hälfte wenden, bis sie goldbraun und knusprig sind.",
+            "Für die Gravy Butter in einem Topf schmelzen, Mehl einrühren und unter Rühren 3–4 Minuten anrösten, bis die Mehlschwitze haselnussbraun ist.",
+            "Brühe nach und nach mit dem Schneebesen einrühren, gepressten Knoblauch und Worcestersauce zugeben und 10 Minuten köcheln lassen, bis die Sauce sämig ist. Kräftig pfeffern.",
+            "Mozzarella in mundgerechte Stücke zupfen und Zimmertemperatur annehmen lassen.",
+            "Heiße Pommes in tiefe Teller geben, Käse darauf verteilen und mit der sehr heißen Gravy übergießen, sodass der Käse anschmilzt. Sofort servieren."
+          ],
+          "tip": "Noch authentischer werden die Pommes, wenn man sie zweimal frittiert (erst 160 °C, dann 180 °C). Beliebte Extras sind Pulled Pork oder gebratene Pilze.",
+          "substitutes": [
+            "Cheese Curds (Käsebruch) → fester Mozzarella oder junger Gouda in Stücken; sehr selten auch als Cheese Curds im Feinkosthandel"
+          ]
+        },
+        {
+          "id": "ca-tourtiere",
+          "title": "Tourtière",
+          "local": "Tourtière",
+          "type": "main",
+          "desc": "Gedeckte Fleischpastete aus Québec mit würziger Füllung aus Hackfleisch, Kartoffel, Zimt und Nelke in buttrigem Mürbeteig – traditionell zum Weihnachtsabend.",
+          "time": 120,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Ofen",
+            "Teig",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "mehl",
+              "amount": 200,
+              "unit": "g",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "butter",
+              "amount": 120,
+              "unit": "g",
+              "note": "eiskalt, gewürfelt",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "salz",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "gemischtes-hack",
+              "amount": 350,
+              "unit": "g",
+              "note": "gern mit hohem Schweineanteil",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "kartoffel-mehlig",
+              "amount": 150,
+              "unit": "g",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 1,
+              "unit": "Zehe",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "rinderbruehe",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "zimt",
+              "amount": 0.25,
+              "unit": "TL",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "nelken",
+              "amount": 1,
+              "unit": "Prise",
+              "note": "gemahlen oder 2 Nelken gemörsert",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "piment",
+              "amount": 1,
+              "unit": "Prise",
+              "note": "gemahlen",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "thymian-getrocknet",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": "",
+              "group": "Für die Füllung"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "zum Bestreichen"
+            }
+          ],
+          "steps": [
+            "Für den Teig Mehl und Salz mischen, kalte Butter zugeben und mit den Fingern zu feinen Krümeln reiben. 4–5 EL eiskaltes Wasser zugeben und rasch zu einem Teig zusammendrücken. Im Verhältnis 60:40 teilen, flach drücken, abdecken und 30 Minuten kühlen.",
+            "Kartoffel schälen, würfeln, in Salzwasser 15 Minuten weich kochen, abgießen und fein zerdrücken.",
+            "Zwiebel fein würfeln, Knoblauch hacken. Hackfleisch in einer Pfanne ohne Öl krümelig braun anbraten, Zwiebel und Knoblauch 3 Minuten mitbraten.",
+            "Gewürze, 1 TL Salz und Brühe zugeben und 15 Minuten offen köcheln lassen, bis die Flüssigkeit fast verkocht ist. Kartoffelpüree untermischen, abschmecken und etwas abkühlen lassen.",
+            "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Größeres Teigstück 3 mm dick ausrollen und eine gefettete Tarte- oder Springform (18–20 cm) samt Rand damit auslegen.",
+            "Füllung einfüllen. Kleineres Teigstück als Deckel ausrollen, auflegen, Ränder fest andrücken und in der Mitte 2–3 Dampflöcher einschneiden. Mit verquirltem Ei bestreichen.",
+            "15 Minuten bei 200 °C backen, dann auf 180 °C reduzieren und weitere 25–30 Minuten goldbraun backen. Vor dem Anschneiden 10 Minuten ruhen lassen."
+          ],
+          "tip": "Klassisch mit Ketchup, Chow-Chow (süß-saurem Gemüserelish) oder Preiselbeeren servieren. Reste schmecken am nächsten Tag kalt hervorragend.",
+          "substitutes": [
+            "Selbstgemachter Teig → 2 Rollen fertiger Mürbe- oder Quicheteig aus dem Kühlregal"
+          ]
+        },
+        {
+          "id": "ca-ahornlachs",
+          "title": "Ahorn-Lachs aus dem Ofen",
+          "local": "Maple-Glazed Salmon",
+          "type": "main",
+          "desc": "Lachsfilet mit glänzender Glasur aus Ahornsirup, Sojasauce und Senf, im Ofen saftig gegart – ein Klassiker der kanadischen Westküste.",
+          "time": 35,
+          "active": 15,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Fisch",
+            "Ofen"
+          ],
+          "ingredients": [
+            {
+              "key": "lachs",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "à ca. 150 g, mit Haut"
+            },
+            {
+              "key": "ahornsirup",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "dijonsenf",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 1,
+              "unit": "Zehe"
+            },
+            {
+              "key": "zitrone",
+              "amount": 0.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "gruene-bohnen",
+              "amount": 250,
+              "unit": "g"
+            },
+            {
+              "key": "butter",
+              "amount": 10,
+              "unit": "g"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Ahornsirup, Sojasauce, Senf, gepressten Knoblauch und 1 TL Zitronensaft in einem kleinen Topf aufkochen und 1–2 Minuten leicht sirupartig einköcheln lassen.",
+            "Lachs trocken tupfen, mit der Hautseite nach unten auf ein mit Backpapier belegtes Blech legen, leicht salzen und pfeffern. Mit der Hälfte der Glasur bestreichen und 10 Minuten ziehen lassen.",
+            "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+            "Lachs auf mittlerer Schiene 12–14 Minuten garen. Nach 7 Minuten mit der restlichen Glasur bestreichen. Für extra Farbe die letzten 1–2 Minuten den Grill zuschalten.",
+            "Inzwischen Bohnen putzen und in kochendem Salzwasser 5–6 Minuten bissfest garen, abgießen und in der Butter schwenken.",
+            "Lachs mit Bohnen und Zitronenspalten servieren."
+          ],
+          "tip": "Dazu passt Wildreis. Im Sommer den Lachs auf einem gewässerten Zedernholzbrett indirekt auf dem Grill garen – so wird er an der Westküste traditionell zubereitet.",
+          "substitutes": [
+            "Ahornsirup → Honig (Geschmack weniger karamellig)"
+          ]
+        },
+        {
+          "id": "ca-pouding-chomeur",
+          "title": "Pouding chômeur",
+          "local": "Pouding chômeur",
+          "type": "dessert",
+          "desc": "Warmer Rührkuchen, der beim Backen in einer Sauce aus Ahornsirup und Sahne versinkt – das „Arbeitslosen-Pudding“ genannte Seelenwärmer-Dessert aus Québec.",
+          "time": 55,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": [
+            "Backen",
+            "vegetarisch"
+          ],
+          "ingredients": [
+            {
+              "key": "ahornsirup",
+              "amount": 150,
+              "unit": "ml",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "sahne",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "butter",
+              "amount": 50,
+              "unit": "g",
+              "note": "weich",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "zucker",
+              "amount": 50,
+              "unit": "g",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "mehl",
+              "amount": 125,
+              "unit": "g",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "backpulver",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Für den Teig"
+            },
+            {
+              "key": "milch",
+              "amount": 80,
+              "unit": "ml",
+              "group": "Für den Teig"
+            }
+          ],
+          "steps": [
+            "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Auflaufform (ca. 1 l Inhalt, z. B. 20 × 15 cm) fetten.",
+            "Ahornsirup und Sahne in einem Topf aufkochen und warm halten.",
+            "Butter mit Zucker und Vanillezucker cremig rühren, Ei unterrühren.",
+            "Mehl, Backpulver und Salz mischen und abwechselnd mit der Milch kurz unter die Buttermasse rühren.",
+            "Teig in die Form streichen und die heiße Ahornsauce gleichmäßig darübergießen – nicht umrühren. Der Teig steigt beim Backen nach oben, die Sauce sinkt nach unten.",
+            "Auf mittlerer Schiene 30–35 Minuten backen, bis die Oberfläche goldbraun ist und ein Holzstäbchen im Kuchenteil sauber herauskommt.",
+            "10 Minuten abkühlen lassen und warm servieren."
+          ],
+          "tip": "Mit einer Kugel Vanilleeis oder geschlagener Sahne servieren. Der Name stammt aus der Wirtschaftskrise um 1930, als das Dessert ursprünglich mit braunem Zuckersirup gebacken wurde.",
+          "substitutes": [
+            "Ahornsirup → 120 g brauner Zucker in 150 ml Wasser aufgekocht (die historische Krisen-Version)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MX",
+      "name": "Mexiko",
+      "flag": "🇲🇽",
+      "region": "Nordamerika & Karibik",
+      "intro": "Die mexikanische Küche ist seit 2010 UNESCO-Weltkulturerbe. Ihre Basis sind Mais, Bohnen und eine enorme Vielfalt an frischen und getrockneten Chilis, die eher Aroma als nur Schärfe bringen. Getrocknete Chilis werden geröstet, eingeweicht und zu Saucen püriert. Die berühmte Mole Poblano mit über 20 Zutaten ist ein Festtagsgericht – für den Alltag sind Tacos, Enchiladas und Suppen die Klassiker. Zum Nachtisch gibt es den saftigen Geburtstagskuchen Tres Leches.",
+      "recipes": [
+        {
+          "id": "mx-tacos-al-pastor",
+          "title": "Tacos al Pastor",
+          "local": "Tacos al pastor",
+          "type": "main",
+          "desc": "Dünne Schweinefleischscheiben in roter Chili-Achiote-Marinade, scharf angebraten und mit karamellisierter Ananas, Zwiebel und Koriander in Maistortillas – Mexiko-Stadts beliebtestes Streetfood.",
+          "time": 175,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Streetfood",
+            "Pfanne"
+          ],
+          "ingredients": [
+            {
+              "key": "schweinenacken",
+              "amount": 400,
+              "unit": "g",
+              "note": "in 5 mm dünnen Scheiben"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "chilischote-getrocknet",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "Guajillo",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "achiote",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "ananas",
+              "amount": 50,
+              "unit": "g",
+              "note": "von der Ananas unten",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "weissweinessig",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "nelken",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für die Marinade"
+            },
+            {
+              "key": "tortilla-mais",
+              "amount": 8,
+              "unit": "Stk",
+              "note": "klein, ca. 12 cm",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "ananas",
+              "amount": 150,
+              "unit": "g",
+              "note": "in 1 cm dicken Scheiben",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 0.5,
+              "unit": "Stk",
+              "note": "fein gewürfelt",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Bund",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "limette",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Zum Servieren"
+            }
+          ],
+          "steps": [
+            "Chilis entstielen und entkernen, in einer trockenen Pfanne ca. 30 Sekunden pro Seite rösten, bis sie duften. In 150 ml heißem Wasser 15 Minuten einweichen.",
+            "Chilis mit 100 ml Einweichwasser, Achiote, 50 g Ananas, Essig, Knoblauch, Oregano, Kreuzkümmel, Nelken, Salz und Pfeffer sehr fein pürieren.",
+            "Fleischscheiben gründlich mit der Marinade einreiben und abgedeckt mindestens 2 Stunden, besser über Nacht, im Kühlschrank marinieren.",
+            "Pfanne stark erhitzen, Öl zugeben. Fleisch portionsweise 2–3 Minuten pro Seite braten, bis die Ränder leicht verkohlen. Herausnehmen und in kleine Stücke schneiden.",
+            "Ananasscheiben in derselben Pfanne pro Seite 2 Minuten karamellisieren lassen und klein würfeln.",
+            "Tortillas in einer trockenen Pfanne je 30 Sekunden pro Seite erhitzen und in einem Küchentuch warm halten.",
+            "Tortillas mit Fleisch, Ananas, Zwiebel und Koriander belegen, mit Limettensaft beträufeln und sofort essen."
+          ],
+          "tip": "Die Zeit enthält 2 Stunden Marinieren. Ofen-Variante statt Drehspieß (trompo): Marinierte Scheiben in einer Kastenform schichten, bei 180 °C Ober-/Unterhitze 60 Minuten garen, dann dünn aufschneiden und in der Pfanne knusprig braten. Dazu eine scharfe Salsa reichen.",
+          "substitutes": [
+            "Guajillo-Chilis → Ancho-Chilis oder 2 TL Paprika edelsüß + ½ TL Chiliflocken",
+            "Achiotepaste → 1 EL Paprika edelsüß + ½ TL Oregano + 1 EL Limettensaft (Farbe und Geschmack nur annähernd)"
+          ]
+        },
+        {
+          "id": "mx-enchiladas-rojas",
+          "title": "Enchiladas Rojas mit Hähnchen",
+          "local": "Enchiladas rojas",
+          "type": "main",
+          "desc": "Maistortillas, getaucht in eine rauchige Sauce aus getrockneten Chilis und gerösteten Tomaten, gefüllt mit Hähnchen und getoppt mit Käse, Crema und Zwiebel.",
+          "time": 60,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Geflügel",
+            "Pfanne",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenbrust",
+              "amount": 300,
+              "unit": "g"
+            },
+            {
+              "key": "huehnerbruehe",
+              "amount": 500,
+              "unit": "ml"
+            },
+            {
+              "key": "tortilla-mais",
+              "amount": 6,
+              "unit": "Stk"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "chilischote-getrocknet",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "Guajillo oder Ancho",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "tomate",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 0.5,
+              "unit": "Stk",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": "",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "feta",
+              "amount": 80,
+              "unit": "g",
+              "note": "statt Queso fresco",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "schmand",
+              "amount": 100,
+              "unit": "g",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "rote-zwiebel",
+              "amount": 0.5,
+              "unit": "Stk",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Zum Servieren"
+            }
+          ],
+          "steps": [
+            "Hähnchenbrust in der Brühe aufkochen und bei kleiner Hitze 15 Minuten gar ziehen lassen. Herausnehmen, mit zwei Gabeln zerzupfen und leicht salzen. Brühe aufbewahren.",
+            "Chilis entstielen und entkernen, in einer trockenen Pfanne 30 Sekunden pro Seite rösten und in 150 ml heißem Wasser 15 Minuten einweichen.",
+            "Tomaten, Zwiebel und ungeschälten Knoblauch in derselben trockenen Pfanne 8–10 Minuten rösten, bis die Haut stellenweise schwarz ist. Knoblauch schälen.",
+            "Chilis (ohne Einweichwasser), Tomaten, Zwiebel, Knoblauch, Oregano, Kreuzkümmel und 200 ml Brühe fein pürieren und mit Salz abschmecken.",
+            "1 EL Öl in einem Topf erhitzen, Sauce hineingießen (Vorsicht, spritzt) und 10 Minuten unter Rühren köcheln lassen, bis sie dunkler und sämig ist. 3 EL davon unter das Hähnchen mischen.",
+            "Restliches Öl in einer Pfanne erhitzen. Tortillas einzeln je 5 Sekunden pro Seite darin erwärmen, damit sie geschmeidig werden, dann durch die warme Sauce ziehen.",
+            "Jede Tortilla mit Hähnchen füllen, aufrollen und je 3 Stück auf vorgewärmte Teller legen. Mit restlicher heißer Sauce übergießen.",
+            "Mit zerbröseltem Feta, Schmand, roten Zwiebelringen und Koriander bestreuen und sofort servieren."
+          ],
+          "tip": "Mit mexikanischem Reis oder Bohnenmus servieren. Die Sauce lässt sich gut doppelt kochen und einfrieren.",
+          "substitutes": [
+            "Queso fresco → Feta oder milder Hirtenkäse",
+            "Crema mexicana → Schmand, mit etwas Limettensaft verrührt"
+          ]
+        },
+        {
+          "id": "mx-sopa-de-tortilla",
+          "title": "Sopa de Tortilla",
+          "local": "Sopa de tortilla",
+          "type": "main",
+          "desc": "Würzige Tomaten-Chili-Brühe über knusprigen Tortillastreifen, getoppt mit Avocado, Käse und Crema – die Suppe aus Mexiko-Stadt mit dem Crunch.",
+          "time": 45,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Suppe"
+          ],
+          "ingredients": [
+            {
+              "key": "tomate",
+              "amount": 400,
+              "unit": "g"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 0.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe"
+            },
+            {
+              "key": "chilischote-getrocknet",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "Pasilla oder Ancho, 1 davon für die Garnitur"
+            },
+            {
+              "key": "huehnerbruehe",
+              "amount": 750,
+              "unit": "ml"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "tortilla-mais",
+              "amount": 4,
+              "unit": "Stk"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 100,
+              "unit": "ml",
+              "note": "zum Ausbacken"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "avocado",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "feta",
+              "amount": 60,
+              "unit": "g",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "schmand",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "limette",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Zum Servieren"
+            }
+          ],
+          "steps": [
+            "Tomaten, Zwiebel und ungeschälten Knoblauch in einer trockenen Pfanne 10 Minuten rundum rösten, bis die Haut stellenweise schwarz ist. Knoblauch schälen.",
+            "1 Chili entstielen, entkernen und 30 Sekunden pro Seite in der Pfanne rösten. Mit Tomaten, Zwiebel, Knoblauch und 200 ml Brühe fein pürieren.",
+            "1 EL Öl in einem Topf erhitzen, Püree zugeben und 5 Minuten unter Rühren einkochen. Restliche Brühe und Oregano zugeben und 15 Minuten köcheln lassen. Mit Salz abschmecken.",
+            "Tortillas halbieren und in 1 cm breite Streifen schneiden. Restliches Öl in einer kleinen Pfanne erhitzen und die Streifen portionsweise 1–2 Minuten goldbraun ausbacken. Auf Küchenpapier abtropfen lassen und salzen.",
+            "Zweite Chili entkernen, in Ringe schneiden und 10 Sekunden im heißen Öl knusprig frittieren.",
+            "Avocado würfeln, Feta zerbröseln. Tortillastreifen in tiefe Teller geben und mit der heißen Suppe übergießen.",
+            "Mit Avocado, Feta, Schmand, Chiliringen, Koriander und Limettenspalten servieren."
+          ],
+          "tip": "Mit Gemüsebrühe wird die Suppe vegetarisch. Fettärmer: Tortillastreifen mit 1 EL Öl mischen und bei 200 °C Ober-/Unterhitze 8–10 Minuten im Ofen rösten.",
+          "substitutes": [
+            "Pasilla-Chili → Ancho-Chili oder 1 TL Paprika geräuchert + 1 Prise Chiliflocken",
+            "Queso fresco → Feta"
+          ]
+        },
+        {
+          "id": "mx-tres-leches",
+          "title": "Pastel de Tres Leches",
+          "local": "Pastel de tres leches",
+          "type": "dessert",
+          "desc": "Luftiger Biskuit, getränkt in drei Sorten Milch und mit Sahne bedeckt – saftig, kühl und herrlich süß. Auf jedem mexikanischen Geburtstag zu finden.",
+          "time": 300,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 6,
+          "tags": [
+            "vegetarisch",
+            "Backen",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "ei",
+              "amount": 4,
+              "unit": "Stk",
+              "group": "Für den Biskuit",
+              "note": "getrennt"
+            },
+            {
+              "key": "zucker",
+              "amount": 150,
+              "unit": "g",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "mehl",
+              "amount": 130,
+              "unit": "g",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "backpulver",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "milch",
+              "amount": 60,
+              "unit": "ml",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Für den Biskuit"
+            },
+            {
+              "key": "kondensmilch-gezuckert",
+              "amount": 200,
+              "unit": "ml",
+              "group": "Für die Tränke"
+            },
+            {
+              "key": "kondensmilch-ungezuckert",
+              "amount": 200,
+              "unit": "ml",
+              "group": "Für die Tränke"
+            },
+            {
+              "key": "milch",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Für die Tränke"
+            },
+            {
+              "key": "sahne",
+              "amount": 250,
+              "unit": "ml",
+              "group": "Für das Topping"
+            },
+            {
+              "key": "puderzucker",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für das Topping"
+            },
+            {
+              "key": "zimt",
+              "amount": null,
+              "unit": "",
+              "group": "Für das Topping",
+              "note": "zum Bestäuben"
+            }
+          ],
+          "steps": [
+            "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Eine Auflaufform (ca. 20 × 20 cm) fetten und mit Mehl ausstäuben.",
+            "Eiweiß mit der Prise Salz steif schlagen, dabei nach und nach die Hälfte des Zuckers einrieseln lassen.",
+            "Eigelb mit dem restlichen Zucker und Vanillezucker hell-cremig schlagen, dann die Milch unterrühren.",
+            "Mehl und Backpulver mischen, über die Eigelbmasse sieben und kurz unterrühren. Eischnee in zwei Portionen vorsichtig unterheben.",
+            "Teig in die Form füllen und 25–30 Minuten backen, bis ein Holzstäbchen sauber herauskommt. 15 Minuten abkühlen lassen.",
+            "Beide Kondensmilchsorten mit der Milch verrühren. Den noch warmen Biskuit mit einer Gabel dicht einstechen und die Milchmischung langsam und gleichmäßig darübergießen.",
+            "Abgedeckt mindestens 4 Stunden (besser über Nacht) im Kühlschrank durchziehen lassen.",
+            "Sahne mit Puderzucker steif schlagen, auf dem Kuchen verstreichen und mit Zimt bestäuben. Gut gekühlt servieren."
+          ],
+          "tip": "Der Kuchen wird am Tag danach noch besser – ideal zum Vorbereiten. Mit frischen Erdbeeren oder Mango servieren.",
+          "substitutes": [
+            "Ungezuckerte Kondensmilch (Evaporated Milk) → in fast jedem Supermarkt als Kaffeesahne/Kondensmilch 7,5 % erhältlich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CU",
+      "name": "Kuba",
+      "flag": "🇨🇺",
+      "region": "Nordamerika & Karibik",
+      "intro": "Die kubanische Küche (comida criolla) verbindet spanische, westafrikanische und karibische Wurzeln. Grundlage vieler Gerichte ist ein Sofrito aus Zwiebel, Paprika und Knoblauch, gewürzt mit Kreuzkümmel und Oregano statt mit scharfen Chilis. Zu fast jedem Essen gibt es Reis, schwarze Bohnen und gebratene Kochbananen. Beim Festessen darf das ganze Spanferkel aus der Grube nicht fehlen – zu Hause gelingt es als Schweinebraten im Ofen.",
+      "recipes": [
+        {
+          "id": "cu-ropa-vieja",
+          "title": "Ropa Vieja",
+          "local": "Ropa vieja",
+          "type": "main",
+          "desc": "Zart geschmortes, in Fasern gezupftes Rindfleisch in einer Sauce aus Tomaten, Paprika und Zwiebeln – Kubas Nationalgericht, dessen Name „alte Kleider“ bedeutet.",
+          "time": 170,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Eintopf",
+            "Reis"
+          ],
+          "ingredients": [
+            {
+              "key": "rindergulasch",
+              "amount": 500,
+              "unit": "g",
+              "note": "am besten Flanke/Bavette am Stück"
+            },
+            {
+              "key": "lorbeer",
+              "amount": 1,
+              "unit": "Blatt"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "paprika-rot",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "paprika-gruen",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "olivenoel",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "tomatenmark",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "weisswein",
+              "amount": 100,
+              "unit": "ml"
+            },
+            {
+              "key": "passierte-tomaten",
+              "amount": 200,
+              "unit": "ml"
+            },
+            {
+              "key": "oliven-gruen",
+              "amount": 50,
+              "unit": "g",
+              "note": "optional, mit Paprika gefüllt"
+            },
+            {
+              "key": "reis-langkorn",
+              "amount": 150,
+              "unit": "g"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Fleisch mit 1 l Wasser, ½ Zwiebel, Lorbeerblatt und 1 TL Salz in einem Topf aufkochen. Abschäumen und zugedeckt bei kleiner Hitze ca. 2 Stunden köcheln lassen, bis es sich leicht zerfasern lässt.",
+            "Fleisch herausnehmen, etwas abkühlen lassen und mit zwei Gabeln in feine Fasern zupfen. 200 ml Brühe aufbewahren.",
+            "Restliche Zwiebel und Paprika in Streifen schneiden, Knoblauch hacken. Olivenöl in einer großen Pfanne erhitzen und Zwiebel und Paprika 8 Minuten weich braten.",
+            "Knoblauch, Kreuzkümmel und Oregano 1 Minute mitbraten, Tomatenmark einrühren und 1 Minute anrösten. Mit Weißwein ablöschen und fast vollständig einkochen lassen.",
+            "Passierte Tomaten, die aufbewahrte Brühe, das Fleisch und die Oliven zugeben und offen 20 Minuten sämig einköcheln lassen. Mit Salz und Pfeffer abschmecken.",
+            "Inzwischen Reis nach Packungsanweisung garen und zur Ropa Vieja servieren."
+          ],
+          "tip": "Klassisch mit schwarzen Bohnen und süß gebratenen Kochbananen (maduros) servieren. Im Schnellkochtopf verkürzt sich die Garzeit des Fleisches auf ca. 40 Minuten.",
+          "substitutes": [
+            "Flanke → Rindergulasch aus der Schulter oder Brustkern"
+          ]
+        },
+        {
+          "id": "cu-lechon-asado",
+          "title": "Lechón Asado mit Mojo",
+          "local": "Lechón asado",
+          "type": "main",
+          "desc": "In Knoblauch-Zitrus-Marinade (Mojo) eingelegter Schweinebraten, langsam im Ofen gegart, bis er saftig zerfällt und eine würzige Kruste hat.",
+          "time": 420,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Ofen",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "schweinenacken",
+              "amount": 800,
+              "unit": "g",
+              "note": "am Stück – ergibt Reste"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "orange",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "limette",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 6,
+              "unit": "Zehe",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "olivenoel",
+              "amount": 4,
+              "unit": "EL",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "salz",
+              "amount": 1.5,
+              "unit": "TL",
+              "group": "Für den Mojo"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für den Mojo"
+            }
+          ],
+          "steps": [
+            "Knoblauch schälen und mit dem Salz im Mörser oder mit der Messerklinge zu einer Paste zerreiben. Saft der Orangen und Limetten auspressen (ergibt ca. 200 ml) und mit Knoblauchpaste, Kreuzkümmel, Oregano, Pfeffer und 3 EL Olivenöl verrühren.",
+            "Zwiebel in Ringe schneiden. Fleisch rundum mit einem spitzen Messer mehrfach tief einstechen. Mit zwei Dritteln des Mojo und den Zwiebelringen in einen Gefrierbeutel geben und mindestens 4 Stunden, besser über Nacht, im Kühlschrank marinieren. Restlichen Mojo abgedeckt kühlen.",
+            "Backofen auf 160 °C Ober-/Unterhitze vorheizen. Fleisch mit Marinade und Zwiebeln in eine Auflaufform geben, mit Alufolie abdecken und 2 Stunden garen.",
+            "Folie entfernen, Ofen auf 200 °C hochschalten und das Fleisch weitere 30 Minuten braten, bis es eine braune Kruste hat. Dabei zweimal mit dem Bratensaft begießen.",
+            "Braten 10 Minuten ruhen lassen. Restlichen Mojo mit 1 EL Olivenöl in einem kleinen Topf 1 Minute erwärmen, damit der Knoblauch milder wird.",
+            "Fleisch in Scheiben schneiden oder grob zupfen, mit den geschmorten Zwiebeln anrichten und mit dem warmen Mojo beträufeln."
+          ],
+          "tip": "Die Zeit enthält 4 Stunden Marinieren. Dazu Moros y Cristianos (Reis mit schwarzen Bohnen) und gebratene Kochbananen. Aus Resten wird mit Schinken, Käse und Gewürzgurke das berühmte Cubano-Sandwich.",
+          "substitutes": [
+            "Bitterorangen (naranja agria) → 2 Teile Orangensaft + 1 Teil Limettensaft",
+            "Ganzes Spanferkel aus der Grube → Schweinenacken oder -schulter im Ofen"
+          ]
+        },
+        {
+          "id": "cu-picadillo",
+          "title": "Picadillo a la Cubana",
+          "local": "Picadillo a la cubana",
+          "type": "main",
+          "desc": "Würziges Rinderhack mit Tomaten, Oliven und Rosinen, dazu knusprige Kartoffelwürfel – ein süß-salziger kubanischer Alltagsklassiker.",
+          "time": 40,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Pfanne",
+            "Reis"
+          ],
+          "ingredients": [
+            {
+              "key": "rinderhack",
+              "amount": 400,
+              "unit": "g"
+            },
+            {
+              "key": "kartoffel",
+              "amount": 200,
+              "unit": "g"
+            },
+            {
+              "key": "olivenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "paprika-gruen",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "lorbeer",
+              "amount": 1,
+              "unit": "Blatt"
+            },
+            {
+              "key": "tomatenmark",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "weisswein",
+              "amount": 50,
+              "unit": "ml"
+            },
+            {
+              "key": "passierte-tomaten",
+              "amount": 200,
+              "unit": "ml"
+            },
+            {
+              "key": "oliven-gruen",
+              "amount": 40,
+              "unit": "g",
+              "note": "mit Paprika gefüllt, halbiert"
+            },
+            {
+              "key": "rosinen",
+              "amount": 30,
+              "unit": "g"
+            },
+            {
+              "key": "reis-langkorn",
+              "amount": 150,
+              "unit": "g"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Reis nach Packungsanweisung garen.",
+            "Kartoffeln schälen und in 1 cm große Würfel schneiden. 2 EL Olivenöl in einer Pfanne erhitzen und die Würfel 12–15 Minuten rundum goldbraun und gar braten, salzen und herausnehmen.",
+            "Zwiebel, Paprika und Knoblauch fein würfeln. Restliches Öl in der Pfanne erhitzen und das Hackfleisch krümelig braun anbraten.",
+            "Zwiebel und Paprika zugeben und 5 Minuten mitbraten. Knoblauch, Kreuzkümmel, Oregano und Tomatenmark 1 Minute mitrösten, mit Weißwein ablöschen.",
+            "Passierte Tomaten, Lorbeer, Oliven und Rosinen zugeben und 10 Minuten offen köcheln lassen. Mit Salz und Pfeffer abschmecken.",
+            "Kartoffelwürfel unterheben und Picadillo mit Reis servieren."
+          ],
+          "tip": "Mit einem Spiegelei obendrauf heißt das Gericht „a caballo“ (zu Pferd). Ein Teelöffel Kapern gibt zusätzliche Würze.",
+          "substitutes": []
+        },
+        {
+          "id": "cu-flan",
+          "title": "Flan de Leche",
+          "local": "Flan de leche",
+          "type": "dessert",
+          "desc": "Seidig-dichter Karamellpudding mit Kondensmilch, im Wasserbad gegart und gestürzt – Kubas liebstes Dessert.",
+          "time": 335,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Ofen",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "zucker",
+              "amount": 80,
+              "unit": "g",
+              "group": "Für das Karamell"
+            },
+            {
+              "key": "ei",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Für die Creme"
+            },
+            {
+              "key": "kondensmilch-gezuckert",
+              "amount": 200,
+              "unit": "g",
+              "group": "Für die Creme"
+            },
+            {
+              "key": "kondensmilch",
+              "amount": 170,
+              "unit": "ml",
+              "group": "Für die Creme"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck",
+              "group": "Für die Creme"
+            }
+          ],
+          "steps": [
+            "Zucker mit 2 EL Wasser in einem kleinen Topf bei mittlerer Hitze ohne Rühren 6–8 Minuten zu bernsteinfarbenem Karamell kochen. Sofort in 4 ofenfeste Förmchen (à ca. 150 ml) gießen und durch Schwenken den Boden bedecken.",
+            "Backofen auf 160 °C Ober-/Unterhitze vorheizen.",
+            "Eier in einer Schüssel nur kurz verquirlen, ohne dass Schaum entsteht. Beide Kondensmilchsorten und Vanillezucker unterrühren und die Masse durch ein Sieb gießen.",
+            "Creme auf das erstarrte Karamell in die Förmchen verteilen. Förmchen in eine tiefe Auflaufform stellen und heißes Wasser bis zur halben Höhe der Förmchen angießen.",
+            "40–45 Minuten im Wasserbad garen, bis die Creme gestockt ist und in der Mitte nur noch leicht wackelt.",
+            "Förmchen aus dem Wasserbad nehmen, abkühlen lassen und mindestens 4 Stunden im Kühlschrank fest werden lassen.",
+            "Zum Servieren mit einem dünnen Messer am Rand lösen, einen Teller auflegen und schwungvoll stürzen, sodass das Karamell über den Flan läuft."
+          ],
+          "tip": "Die Zeit enthält 4 Stunden Kühlzeit. Der Flan kann problemlos am Vortag zubereitet werden; das Karamell wird über Nacht noch flüssiger.",
+          "substitutes": [
+            "Ungezuckerte Kondensmilch → Vollmilch (Flan wird etwas weniger cremig)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JM",
+      "name": "Jamaika",
+      "flag": "🇯🇲",
+      "region": "Nordamerika & Karibik",
+      "intro": "„Out of many, one people“ – Jamaikas Motto passt auch zur Küche, in der afrikanische, britische, indische und chinesische Einflüsse verschmelzen. Hauptdarsteller sind Piment (Allspice, auf Jamaika heimisch), Thymian, Frühlingszwiebeln und die feurige Scotch-Bonnet-Chili. Das Nationalgericht Ackee and Saltfish lässt sich hierzulande kaum stilecht kochen, weil die Ackee-Frucht nur als teure Konserve im Afroshop zu finden ist – Jerk Chicken und Curry Goat sind ebenso ikonisch.",
+      "recipes": [
+        {
+          "id": "jm-jerk-chicken",
+          "title": "Jerk Chicken",
+          "local": "",
+          "type": "main",
+          "desc": "Hähnchenkeulen in einer scharf-würzigen Paste aus Scotch Bonnet, Piment, Thymian und Frühlingszwiebeln, mit karamellisierter, leicht verkohlter Kruste.",
+          "time": 305,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Geflügel",
+            "scharf",
+            "Ofen",
+            "Grill"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenkeule",
+              "amount": 4,
+              "unit": "Stk",
+              "note": "ca. 1 kg, Ober- und Unterschenkel"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 4,
+              "unit": "Stk",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "habanero",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "für mehr Schärfe 2",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "piment",
+              "amount": 1,
+              "unit": "EL",
+              "note": "gemahlen oder Körner frisch gemörsert",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "thymian",
+              "amount": 4,
+              "unit": "Zweig",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "zimt",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "muskat",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "limette",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Jerk-Marinade"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Jerk-Marinade"
+            }
+          ],
+          "steps": [
+            "Frühlingszwiebeln grob schneiden, Habanero entstielen (Handschuhe tragen!), Knoblauch und Ingwer schälen, Thymianblättchen abzupfen.",
+            "Alles mit Piment, Zimt, Muskat, braunem Zucker, Sojasauce, Saft der Limette, Öl, Salz und Pfeffer zu einer groben Paste pürieren.",
+            "Hähnchenkeulen auf jeder Seite 3–4-mal bis auf den Knochen einschneiden. Mit der Marinade gründlich einreiben, auch in die Einschnitte, und abgedeckt mindestens 4 Stunden, besser über Nacht, kühlen. 2 EL Marinade zurückbehalten.",
+            "Backofen auf 200 °C Umluft vorheizen. Keulen mit der Hautseite nach oben auf ein Gitter über einem mit Alufolie ausgelegten Blech legen.",
+            "35–40 Minuten braten, nach 20 Minuten mit der zurückbehaltenen Marinade bestreichen.",
+            "Zum Schluss 3–5 Minuten den Grill zuschalten, bis die Haut stellenweise dunkel und knusprig ist. Die Keulen sind gar, wenn die Kerntemperatur am Knochen 80 °C erreicht."
+          ],
+          "tip": "Die Zeit enthält 4 Stunden Marinieren. Original wird über Pimentholz gegrillt: auf dem Holzkohlegrill indirekt garen und eine Handvoll eingeweichte Pimentkörner auf die Glut streuen. Dazu Rice and Peas (Reis in Kokosmilch mit Kidneybohnen).",
+          "substitutes": [
+            "Scotch Bonnet → Habanero (gleiche Schärfe) oder 2–3 rote Chilischoten für mildere Schärfe",
+            "Frischer Thymian → 1 TL getrockneter Thymian"
+          ]
+        },
+        {
+          "id": "jm-curry-goat",
+          "title": "Curry Goat",
+          "local": "",
+          "type": "main",
+          "desc": "Zart geschmortes Ziegen- oder Lammfleisch in würziger, goldgelber Currysauce mit Kartoffeln, Thymian und Piment – das Festtagsgericht jeder jamaikanischen Feier.",
+          "time": 220,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Curry",
+            "Fleisch",
+            "Eintopf",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "lammschulter",
+              "amount": 600,
+              "unit": "g",
+              "note": "ohne Knochen, in 3 cm Würfeln (oder 800 g mit Knochen)"
+            },
+            {
+              "key": "currypulver",
+              "amount": 2,
+              "unit": "EL",
+              "note": "mild"
+            },
+            {
+              "key": "piment",
+              "amount": 0.5,
+              "unit": "TL",
+              "note": "gemahlen"
+            },
+            {
+              "key": "thymian",
+              "amount": 3,
+              "unit": "Zweig"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "habanero",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "ganz, unverletzt"
+            },
+            {
+              "key": "kartoffel",
+              "amount": 300,
+              "unit": "g"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "reis-langkorn",
+              "amount": 150,
+              "unit": "g"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Zwiebel würfeln, Knoblauch und Ingwer fein hacken. Fleisch mit 1 EL Currypulver, Piment, der Hälfte von Zwiebel, Knoblauch und Ingwer, Thymian, 1 TL Salz und Pfeffer vermengen und mindestens 1 Stunde (besser über Nacht) marinieren.",
+            "Öl in einem schweren Topf erhitzen. Restliches Currypulver darin 1 Minute unter Rühren rösten, bis es dunkler wird und duftet („burn the curry“).",
+            "Fleisch samt Marinade zugeben und bei starker Hitze 8 Minuten rundum anbraten.",
+            "Restliche Zwiebel, Knoblauch, Ingwer und Frühlingszwiebeln in Ringen kurz mitbraten. Habanero ganz dazugeben, mit 500 ml Wasser auffüllen.",
+            "Zugedeckt bei kleiner Hitze 1½ Stunden schmoren lassen, gelegentlich umrühren.",
+            "Kartoffeln schälen, in 2 cm Würfel schneiden, zugeben und weitere 30 Minuten offen garen, bis das Fleisch sehr zart ist und die Kartoffeln die Sauce andicken. Habanero und Thymianstiele entfernen, abschmecken.",
+            "Inzwischen Reis nach Packungsanweisung garen und zum Curry servieren."
+          ],
+          "tip": "Die Zeit enthält 1 Stunde Marinieren. Die ganze Chili gibt nur Aroma und milde Schärfe ab – wer es feurig mag, sticht sie vor dem Schmoren an. Ziegenfleisch gibt es oft beim türkischen oder afrikanischen Metzger.",
+          "substitutes": [
+            "Ziegenfleisch → Lammschulter",
+            "Jamaikanisches Currypulver → mildes Currypulver + ½ TL Kurkuma + ½ TL Piment",
+            "Scotch Bonnet → Habanero"
+          ]
+        },
+        {
+          "id": "jm-oxtail",
+          "title": "Oxtail mit Butterbohnen",
+          "local": "Oxtail and Butter Beans",
+          "type": "main",
+          "desc": "Ochsenschwanz, stundenlang in einer dunklen, würzigen Sauce mit Piment und Thymian geschmort, bis das Fleisch vom Knochen fällt – mit cremigen Bohnen.",
+          "time": 290,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Eintopf"
+          ],
+          "ingredients": [
+            {
+              "key": "ochsenschwanz",
+              "amount": 1000,
+              "unit": "g",
+              "note": "in Scheiben, beim Metzger vorbestellen"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 4,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 3,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomatenmark",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "rinderbruehe",
+              "amount": 750,
+              "unit": "ml"
+            },
+            {
+              "key": "thymian",
+              "amount": 4,
+              "unit": "Zweig"
+            },
+            {
+              "key": "piment",
+              "amount": 1,
+              "unit": "TL",
+              "note": "ganze Körner"
+            },
+            {
+              "key": "habanero",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "ganz, unverletzt"
+            },
+            {
+              "key": "karotte",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "weisse-bohnen-dose",
+              "amount": 1,
+              "unit": "Dose",
+              "note": "am besten Butterbohnen (Limabohnen)"
+            },
+            {
+              "key": "speisestaerke",
+              "amount": 1,
+              "unit": "TL",
+              "note": "nach Bedarf"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Ochsenschwanz trocken tupfen und mit Sojasauce, braunem Zucker, ½ TL Salz, Pfeffer und 2 gehackten Knoblauchzehen einreiben. Mindestens 1 Stunde marinieren.",
+            "Öl in einem schweren Bräter stark erhitzen. Fleisch portionsweise rundum 8–10 Minuten sehr dunkel anbraten – der karamellisierte Zucker gibt die typische braune Farbe. Herausnehmen.",
+            "Zwiebel würfeln, restlichen Knoblauch und Ingwer hacken, Frühlingszwiebeln in Ringe schneiden und 3 Minuten im Bratfett andünsten. Tomatenmark 1 Minute mitrösten.",
+            "Fleisch zurück in den Topf geben, mit Brühe ablöschen, Thymian, Pimentkörner und die ganze Habanero zugeben. Zugedeckt bei kleiner Hitze 3 Stunden schmoren (alternativ im Ofen bei 160 °C Ober-/Unterhitze), bis das Fleisch vom Knochen fällt. Bei Bedarf Wasser nachgießen.",
+            "Karotte in Scheiben schneiden und für die letzten 30 Minuten zugeben. Bohnen abspülen und für die letzten 15 Minuten zugeben.",
+            "Fett von der Oberfläche abschöpfen, Habanero und Thymianstiele entfernen. Ist die Sauce zu dünn, mit in wenig kaltem Wasser angerührter Stärke binden. Mit Salz und Pfeffer abschmecken."
+          ],
+          "tip": "Die Zeit enthält 1 Stunde Marinieren. Klassisch mit Rice and Peas oder weißem Reis. Am nächsten Tag aufgewärmt schmeckt es noch besser.",
+          "substitutes": [
+            "Butterbohnen → weiße Riesenbohnen oder Cannellini (Dose)",
+            "Jamaikanisches Browning → der karamellisierte braune Zucker beim Anbraten"
+          ]
+        },
+        {
+          "id": "jm-sweet-potato-pudding",
+          "title": "Sweet Potato Pudding",
+          "local": "",
+          "type": "dessert",
+          "desc": "Dichter, saftiger Ofenpudding aus geriebener Süßkartoffel, Kokosmilch, Rum und warmen Gewürzen mit karamellisierter Kokosschicht obenauf.",
+          "time": 125,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": [
+            "Backen",
+            "vegetarisch"
+          ],
+          "ingredients": [
+            {
+              "key": "suesskartoffel",
+              "amount": 450,
+              "unit": "g"
+            },
+            {
+              "key": "kokosmilch",
+              "amount": 250,
+              "unit": "ml"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 90,
+              "unit": "g"
+            },
+            {
+              "key": "mehl",
+              "amount": 65,
+              "unit": "g"
+            },
+            {
+              "key": "butter",
+              "amount": 30,
+              "unit": "g",
+              "note": "geschmolzen"
+            },
+            {
+              "key": "rosinen",
+              "amount": 30,
+              "unit": "g"
+            },
+            {
+              "key": "rum",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck"
+            },
+            {
+              "key": "zimt",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "muskat",
+              "amount": 0.25,
+              "unit": "TL"
+            },
+            {
+              "key": "ingwer-gemahlen",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "kokosmilch",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Für das Topping"
+            },
+            {
+              "key": "brauner-zucker",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Für das Topping"
+            }
+          ],
+          "steps": [
+            "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Auflaufform (ca. 20 × 15 cm) mit Butter fetten.",
+            "Süßkartoffel schälen und auf der feinen Seite der Reibe fein reiben.",
+            "Mit 250 ml Kokosmilch, 90 g braunem Zucker, Mehl, geschmolzener Butter, Rosinen, Rum, Vanillezucker, Gewürzen und Salz zu einer dickflüssigen Masse verrühren.",
+            "Masse in die Form füllen und auf mittlerer Schiene 50 Minuten backen.",
+            "100 ml Kokosmilch mit 1 EL braunem Zucker verrühren, über den Pudding gießen und weitere 20–25 Minuten backen, bis die Oberfläche gestockt und goldbraun ist.",
+            "Mindestens 30 Minuten abkühlen lassen, damit der Pudding fest wird, dann in Stücke schneiden."
+          ],
+          "tip": "Auf Jamaika sagt man: „Hell a top, hell a bottom, hallelujah in the middle“ – früher wurde der Pudding mit Glut von oben und unten gebacken. Schmeckt lauwarm oder kalt.",
+          "substitutes": [
+            "Brauner Rum → 1 TL Vanilleextrakt oder weglassen"
+          ]
+        }
+      ]
+    }
+  ],
+  "newIngredients": {
+    "burgerbroetchen": [
+      "Burgerbrötchen",
+      "brot",
+      "frisch"
+    ],
+    "gewuerzgurke": [
+      "Gewürzgurken",
+      "konserven",
+      "vorrat"
+    ],
+    "butterkeks": [
+      "Butterkekse",
+      "backen",
+      "vorrat"
+    ],
+    "ahornsirup": [
+      "Ahornsirup",
+      "konserven",
+      "vorrat"
+    ],
+    "achiote": [
+      "Achiotepaste (Annatto)",
+      "asia",
+      "vorrat"
+    ],
+    "kondensmilch": [
+      "Kondensmilch (ungezuckert)",
+      "konserven",
+      "vorrat"
+    ],
+    "habanero": [
+      "Habanero / Scotch Bonnet",
+      "gemuese",
+      "frisch"
+    ],
+    "ochsenschwanz": [
+      "Ochsenschwanz",
+      "fleisch",
+      "frisch"
+    ]
+  }
+}

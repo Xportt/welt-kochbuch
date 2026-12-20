@@ -1,0 +1,3051 @@
+{
+  "countries": [
+    {
+      "id": "IN",
+      "name": "Indien",
+      "flag": "🇮🇳",
+      "region": "Südasien & Zentralasien",
+      "intro": "Indiens Küche ist eigentlich viele Küchen: vom cremigen, tandoorgeprägten Norden bis zum kokos- und curryblattduftenden Süden. Gemeinsam ist allen die Kunst, ganze und gemahlene Gewürze in Fett anzurösten (Tadka), dazu Linsen, Reis, Joghurt und frisches Brot. Ein großer Teil der Bevölkerung isst vegetarisch – entsprechend raffiniert sind Gemüse- und Paneer-Gerichte.",
+      "recipes": [
+        {
+          "id": "in-butter-chicken",
+          "title": "Butter Chicken",
+          "local": "Murgh Makhani",
+          "type": "main",
+          "desc": "Mariniertes, kräftig angeröstetes Hähnchen in einer samtigen, leicht süßlichen Tomaten-Butter-Sahne-Sauce – der Klassiker aus Delhi.",
+          "time": 80,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Curry",
+            "Geflügel"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenschenkel",
+              "amount": 400,
+              "unit": "g",
+              "group": "Marinade"
+            },
+            {
+              "key": "joghurt",
+              "amount": 100,
+              "unit": "g",
+              "group": "Marinade"
+            },
+            {
+              "key": "ingwer",
+              "amount": 4,
+              "unit": "cm",
+              "group": "Marinade",
+              "note": "gerieben, Hälfte für die Sauce"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 4,
+              "unit": "Zehe",
+              "group": "Marinade",
+              "note": "gerieben, Hälfte für die Sauce"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 2,
+              "unit": "TL",
+              "group": "Marinade",
+              "note": "1 TL Marinade, 1 TL Sauce"
+            },
+            {
+              "key": "paprika-edelsuess",
+              "amount": 2,
+              "unit": "TL",
+              "group": "Marinade",
+              "note": "ideal Kashmiri-Chilipulver; 1 TL Marinade, 1 TL Sauce"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Marinade"
+            },
+            {
+              "key": "zitrone",
+              "amount": 0.5,
+              "unit": "Stk",
+              "group": "Marinade",
+              "note": "Saft"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Marinade"
+            },
+            {
+              "key": "butter",
+              "amount": 40,
+              "unit": "g",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "passierte-tomaten",
+              "amount": 400,
+              "unit": "ml",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "cashews",
+              "amount": 30,
+              "unit": "g",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "sahne",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "bockshornklee",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Sauce",
+              "note": "getrocknete Blätter (Kasuri Methi)"
+            },
+            {
+              "key": "zucker",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Für die Sauce"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Hähnchen in mundgerechte Stücke schneiden. Mit Joghurt, der Hälfte von Ingwer und Knoblauch, je 1 TL Garam Masala und Paprikapulver, Kurkuma, Zitronensaft und 1 TL Salz mischen. Mindestens 30 Minuten (gern über Nacht) abgedeckt im Kühlschrank marinieren.",
+            "Backofengrill auf höchste Stufe vorheizen. Hähnchen auf einem mit Backpapier belegten Blech verteilen, mit dem Öl beträufeln und auf der obersten Schiene 8–10 Minuten grillen, bis die Ränder stellenweise dunkel gebräunt sind. Alternativ portionsweise in einer sehr heißen Pfanne anbraten.",
+            "Inzwischen Zwiebel fein würfeln. Die Hälfte der Butter in einem Topf schmelzen, Zwiebel darin 6–8 Minuten goldgelb dünsten. Restlichen Ingwer und Knoblauch 1 Minute mitbraten.",
+            "Restliches Garam Masala und Paprikapulver 30 Sekunden anrösten. Passierte Tomaten, Cashews und 100 ml Wasser zugeben und 15 Minuten offen köcheln lassen.",
+            "Sauce mit dem Pürierstab sehr fein pürieren. Sahne und Zucker einrühren, Bockshornkleeblätter zwischen den Handflächen zerreiben und dazugeben. Mit Salz abschmecken.",
+            "Hähnchen in die Sauce geben und bei kleiner Hitze 5–8 Minuten ziehen lassen, bis es durchgegart ist. Restliche Butter in Flöckchen unterrühren."
+          ],
+          "tip": "Die Marinierzeit (mind. 30 Minuten) ist in der Gesamtzeit enthalten. Dazu Basmatireis oder Naan servieren.",
+          "substitutes": [
+            "Kasuri Methi → weglassen oder eine Prise gemahlener Bockshornklee",
+            "Kashmiri-Chilipulver → Paprika edelsüß plus eine Prise Cayennepfeffer"
+          ]
+        },
+        {
+          "id": "in-biryani",
+          "title": "Hähnchen-Biryani",
+          "local": "Murgh Dum Biryani",
+          "type": "main",
+          "desc": "Würzig mariniertes Hähnchen und duftender Basmatireis werden geschichtet und im geschlossenen Topf gedämpft – mit Safran, Minze und knusprigen Röstzwiebeln.",
+          "time": 110,
+          "active": 50,
+          "difficulty": 3,
+          "servings": 2,
+          "tags": [
+            "Reis",
+            "Geflügel",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenschenkel",
+              "amount": 450,
+              "unit": "g",
+              "group": "Hähnchen",
+              "note": "in großen Stücken; mit Knochen noch aromatischer"
+            },
+            {
+              "key": "joghurt",
+              "amount": 150,
+              "unit": "g",
+              "group": "Hähnchen"
+            },
+            {
+              "key": "ingwer",
+              "amount": 3,
+              "unit": "cm",
+              "group": "Hähnchen",
+              "note": "gerieben"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe",
+              "group": "Hähnchen",
+              "note": "gerieben"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 1.5,
+              "unit": "TL",
+              "group": "Hähnchen"
+            },
+            {
+              "key": "cayennepfeffer",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Hähnchen"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Hähnchen"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Hähnchen",
+              "note": "längs halbiert"
+            },
+            {
+              "key": "zitrone",
+              "amount": 0.5,
+              "unit": "Stk",
+              "group": "Hähnchen",
+              "note": "Saft"
+            },
+            {
+              "key": "reis-basmati",
+              "amount": 200,
+              "unit": "g",
+              "group": "Reis"
+            },
+            {
+              "key": "lorbeer",
+              "amount": 1,
+              "unit": "Blatt",
+              "group": "Reis"
+            },
+            {
+              "key": "kardamom",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Reis",
+              "note": "angedrückt"
+            },
+            {
+              "key": "nelken",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Reis"
+            },
+            {
+              "key": "zimtstange",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Reis"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Zum Schichten",
+              "note": "in feinen Halbringen"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 5,
+              "unit": "EL",
+              "group": "Zum Schichten"
+            },
+            {
+              "key": "ghee",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Zum Schichten"
+            },
+            {
+              "key": "minze",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Zum Schichten"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Zum Schichten"
+            },
+            {
+              "key": "safran",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Zum Schichten"
+            },
+            {
+              "key": "milch",
+              "amount": 3,
+              "unit": "EL",
+              "group": "Zum Schichten",
+              "note": "warm"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Hähnchen mit Joghurt, Ingwer, Knoblauch, Garam Masala, Cayennepfeffer, Kurkuma, Chili, Zitronensaft und 1 TL Salz mischen und mindestens 30 Minuten kalt marinieren. Reis waschen, bis das Wasser klar ist, und 30 Minuten in kaltem Wasser einweichen. Safran in der warmen Milch ziehen lassen.",
+            "Öl in einem schweren Topf (ca. 20 cm, mit Deckel) erhitzen. Zwiebeln darin bei mittlerer Hitze 12–15 Minuten unter Rühren tiefgoldbraun und knusprig braten, herausheben und auf Küchenpapier abtropfen lassen.",
+            "Hähnchen samt Marinade in das verbliebene Öl geben, die Hälfte der Röstzwiebeln untermischen und bei mittlerer Hitze 10 Minuten offen schmoren, bis die Sauce etwas eingedickt ist.",
+            "Inzwischen 2 l Wasser mit 1 EL Salz, Lorbeer, Kardamom, Nelken und Zimt aufkochen. Abgetropften Reis 5 Minuten sprudelnd kochen, er soll noch deutlich Biss haben. Abgießen.",
+            "Reis locker auf das Hähnchen schichten. Gehackte Minze und Koriander, restliche Röstzwiebeln, Safranmilch und Ghee darauf verteilen. Nicht umrühren.",
+            "Topf mit Alufolie und Deckel fest verschließen. 2 Minuten bei mittlerer Hitze, dann 25 Minuten bei kleinster Hitze dämpfen. 5 Minuten geschlossen ruhen lassen.",
+            "Zum Servieren mit einem großen Löffel von unten nach oben ausstechen, sodass Reis und Hähnchen gemischt auf den Teller kommen."
+          ],
+          "tip": "Marinier- und Einweichzeit (30 Minuten) sind in der Gesamtzeit enthalten. Dazu passt Raita aus Joghurt, Gurke und Minze.",
+          "substitutes": [
+            "Safran → 1/4 TL Kurkuma in der Milch (nur für die Farbe)"
+          ]
+        },
+        {
+          "id": "in-palak-paneer",
+          "title": "Palak Paneer",
+          "local": "पालक पनीर",
+          "type": "main",
+          "desc": "Goldbraun angebratener indischer Frischkäse in einer leuchtend grünen, würzigen Spinatsauce – vegetarisches Lieblingsgericht Nordindiens.",
+          "time": 40,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "vegetarisch",
+            "Curry"
+          ],
+          "ingredients": [
+            {
+              "key": "spinat",
+              "amount": 400,
+              "unit": "g"
+            },
+            {
+              "key": "paneer",
+              "amount": 200,
+              "unit": "g",
+              "note": "in 2 cm Würfeln"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "ghee",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "sahne",
+              "amount": 50,
+              "unit": "ml"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Spinat waschen und in kochendem Salzwasser 1 Minute blanchieren, sofort in eiskaltem Wasser abschrecken. Leicht ausdrücken und mit der Chili und 3–4 EL Wasser fein pürieren.",
+            "1 EL Ghee in einer Pfanne erhitzen und die Paneerwürfel rundum 4–5 Minuten goldbraun braten. Herausnehmen.",
+            "Zwiebel fein würfeln, Ingwer und Knoblauch reiben, Tomate klein schneiden.",
+            "Restliches Ghee erhitzen, Kreuzkümmel darin 30 Sekunden rösten, bis er duftet. Zwiebel 6–8 Minuten goldgelb dünsten, Ingwer und Knoblauch 1 Minute mitbraten.",
+            "Koriander und Garam Masala kurz anrösten, Tomate zugeben und 3–4 Minuten weich schmoren.",
+            "Spinatpüree einrühren und 5 Minuten bei kleiner Hitze köcheln lassen (nicht länger, sonst wird es graugrün). Sahne und Paneer unterheben, 2 Minuten erwärmen und salzen."
+          ],
+          "tip": "Mit einem Klecks Sahne oder Butter servieren, dazu Naan, Chapati oder Basmatireis.",
+          "substitutes": [
+            "Frischer Spinat → 450 g TK-Blattspinat, aufgetaut und ausgedrückt (dann nicht blanchieren)",
+            "Paneer → Halloumi (30 Minuten gewässert) oder fester Tofu"
+          ]
+        },
+        {
+          "id": "in-gajar-halwa",
+          "title": "Karotten-Halwa",
+          "local": "Gajar ka Halwa",
+          "type": "dessert",
+          "desc": "Fein geraspelte Karotten, langsam in Milch und Ghee eingekocht und mit Kardamom, Nüssen und Rosinen verfeinert – das winterliche Festdessert Nordindiens.",
+          "time": 70,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "karotte",
+              "amount": 500,
+              "unit": "g"
+            },
+            {
+              "key": "milch",
+              "amount": 500,
+              "unit": "ml",
+              "note": "Vollmilch"
+            },
+            {
+              "key": "ghee",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "zucker",
+              "amount": 70,
+              "unit": "g"
+            },
+            {
+              "key": "kardamom",
+              "amount": 4,
+              "unit": "Stk",
+              "note": "Samen zerstoßen"
+            },
+            {
+              "key": "cashews",
+              "amount": 20,
+              "unit": "g",
+              "note": "grob gehackt"
+            },
+            {
+              "key": "rosinen",
+              "amount": 20,
+              "unit": "g"
+            },
+            {
+              "key": "pistazien",
+              "amount": 15,
+              "unit": "g",
+              "note": "gehackt"
+            }
+          ],
+          "steps": [
+            "Karotten schälen und fein raspeln.",
+            "2 EL Ghee in einer breiten Pfanne oder einem Topf erhitzen, Karotten darin 5 Minuten unter Rühren anschwitzen.",
+            "Milch angießen und bei mittlerer Hitze 40–45 Minuten offen köcheln lassen, dabei regelmäßig rühren, bis die Milch fast vollständig verkocht ist.",
+            "Zucker und Kardamom einrühren und weitere 8–10 Minuten unter ständigem Rühren garen, bis die Masse glänzt und sich vom Pfannenboden löst.",
+            "Restliches Ghee in einer kleinen Pfanne erhitzen, Cashews darin goldbraun rösten, Rosinen 30 Sekunden mitschwenken. Unter das Halwa heben.",
+            "Warm servieren und mit gehackten Pistazien bestreuen."
+          ],
+          "tip": "Schmeckt warm mit einer Kugel Vanilleeis besonders gut und hält sich im Kühlschrank 3–4 Tage.",
+          "substitutes": [
+            "Statt Milch und langem Einkochen: 200 ml Milch plus 100 ml gezuckerte Kondensmilch (dann Zucker halbieren)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "flag": "🇵🇰",
+      "region": "Südasien & Zentralasien",
+      "intro": "Pakistans Küche ist fleischbetonter und kräftiger als die indische: Lamm, Rind und Hähnchen werden mit viel Ingwer, Knoblauch, grünen Chilis und Tomaten im Wok-artigen Karahi geschmort. Persische, afghanische und Mogul-Einflüsse sind deutlich zu schmecken. Gegessen wird mit frischem Naan oder Roti – und Nihari ist traditionell ein Frühstück nach dem Morgengebet.",
+      "recipes": [
+        {
+          "id": "pk-chicken-karahi",
+          "title": "Chicken Karahi",
+          "local": "کڑاہی مرغ",
+          "type": "main",
+          "desc": "Hähnchen, scharf im Wok angebraten und in reichlich frischen Tomaten mit Ingwer, grünen Chilis und schwarzem Pfeffer eingekocht – das Lieblingsgericht der pakistanischen Straßenrestaurants.",
+          "time": 45,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Curry",
+            "Geflügel",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenkeule",
+              "amount": 700,
+              "unit": "g",
+              "note": "in 5 cm Stücke gehackt, oder 450 g Schenkel ohne Knochen"
+            },
+            {
+              "key": "tomate",
+              "amount": 400,
+              "unit": "g",
+              "note": "ca. 4 Stück, reif"
+            },
+            {
+              "key": "ingwer",
+              "amount": 5,
+              "unit": "cm",
+              "note": "3 cm gerieben, 2 cm in feinen Streifen zum Garnieren"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 4,
+              "unit": "Zehe",
+              "note": "gerieben"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "längs geschlitzt"
+            },
+            {
+              "key": "ghee",
+              "amount": 4,
+              "unit": "EL",
+              "note": "oder Pflanzenöl"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL",
+              "note": "leicht zerstoßen"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "chiliflocken",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 1,
+              "unit": "TL",
+              "note": "frisch grob gemahlen"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "joghurt",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 0.5,
+              "unit": "Bund"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Ghee im Wok oder einer großen, tiefen Pfanne stark erhitzen. Hähnchen mit 1 TL Salz darin 6–8 Minuten rundum kräftig anbraten.",
+            "Geriebenen Ingwer und Knoblauch zugeben und 1 Minute unter Rühren braten.",
+            "Tomaten halbieren und mit der Schnittfläche nach unten auf das Fleisch legen. Deckel auflegen und 8–10 Minuten bei mittlerer Hitze garen, bis sich die Haut löst. Tomatenhäute mit einer Zange entfernen.",
+            "Tomaten mit dem Kochlöffel zerdrücken und offen bei hoher Hitze 8–10 Minuten einkochen, bis sich das Fett an der Oberfläche absetzt.",
+            "Kreuzkümmel, Koriander, Chiliflocken und Pfeffer einrühren, Joghurt zugeben und 3 Minuten weiterbraten, bis die Sauce dick an den Fleischstücken haftet.",
+            "Garam Masala, grüne Chilis und Ingwerstreifen unterheben, 1 Minute ziehen lassen. Mit Salz abschmecken und mit gehacktem Koriander bestreuen."
+          ],
+          "tip": "Direkt aus dem Wok mit warmem Naan servieren. Fleisch mit Knochen macht die Sauce deutlich aromatischer.",
+          "substitutes": [
+            "Hähnchen mit Knochen in Stücken → beim Metzger hacken lassen oder Keulen am Gelenk teilen"
+          ]
+        },
+        {
+          "id": "pk-nihari",
+          "title": "Nihari",
+          "local": "نہاری",
+          "type": "main",
+          "desc": "Stundenlang geschmortes Rindfleisch in einer seidigen, tiefroten Gewürzsauce, serviert mit frischem Ingwer, Chili und Zitrone – Pakistans Nationalgericht.",
+          "time": 220,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Eintopf",
+            "Fleisch",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "rindergulasch",
+              "amount": 500,
+              "unit": "g",
+              "note": "ideal Beinscheibe mit Knochen in großen Stücken"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "in feinen Halbringen"
+            },
+            {
+              "key": "ghee",
+              "amount": 5,
+              "unit": "EL"
+            },
+            {
+              "key": "ingwer",
+              "amount": 6,
+              "unit": "cm",
+              "note": "3 cm gerieben, 3 cm in feinen Streifen zum Garnieren"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe",
+              "note": "gerieben"
+            },
+            {
+              "key": "mehl",
+              "amount": 2,
+              "unit": "EL",
+              "note": "ideal Atta (Vollkorn-Weizenmehl)"
+            },
+            {
+              "key": "fenchelsaat",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "nelken",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "kardamom",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Gewürzmischung",
+              "note": "nur die Samen"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "paprika-edelsuess",
+              "amount": 2,
+              "unit": "TL",
+              "group": "Gewürzmischung",
+              "note": "1 TL fürs Schmoren, 1 TL fürs Würzfett"
+            },
+            {
+              "key": "cayennepfeffer",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "ingwer-gemahlen",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "lorbeer",
+              "amount": 1,
+              "unit": "Blatt",
+              "group": "Gewürzmischung"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Zum Servieren",
+              "note": "in Ringen"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Zum Servieren"
+            },
+            {
+              "key": "zitrone",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Zum Servieren",
+              "note": "in Spalten"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Fenchel, Kreuzkümmel, Nelken und Kardamomsamen in einer trockenen Pfanne 1 Minute rösten und im Mörser fein zerstoßen. Mit Koriander, 1 TL Paprika, Cayennepfeffer, Kurkuma, Garam Masala und Ingwerpulver mischen.",
+            "3 EL Ghee in einem schweren Schmortopf erhitzen, Zwiebel darin 10 Minuten goldbraun braten. Die Hälfte herausnehmen und beiseitestellen.",
+            "Fleisch zugeben und rundum 5 Minuten anbraten. Geriebenen Ingwer und Knoblauch 1 Minute mitbraten, dann die Gewürzmischung 30 Sekunden anrösten.",
+            "1 l Wasser, Lorbeer und 1 TL Salz zugeben, aufkochen und zugedeckt bei kleinster Hitze 3 Stunden schmoren, bis das Fleisch zerfällt. Bei Bedarf Wasser nachgießen.",
+            "Mehl mit 100 ml kaltem Wasser glatt rühren, langsam in den Schmortopf rühren und weitere 15 Minuten sanft köcheln, bis die Sauce seidig gebunden ist. Mit Salz abschmecken.",
+            "Restliches Ghee erhitzen, 1 TL Paprika darin 10 Sekunden ziehen lassen und das rote Würzfett über das Nihari gießen.",
+            "Mit Röstzwiebeln, Ingwerstreifen, Chili und Koriander bestreuen und mit Zitronenspalten servieren."
+          ],
+          "tip": "Am besten am Vortag kochen – aufgewärmt schmeckt Nihari noch besser. Dazu Naan zum Tunken.",
+          "substitutes": [
+            "Beinscheibe → Rindergulasch aus der Schulter",
+            "Fenchelsaat → 1/2 TL Anis"
+          ]
+        },
+        {
+          "id": "pk-chapli-kebab",
+          "title": "Chapli Kebab",
+          "local": "چپلی کباب",
+          "type": "main",
+          "desc": "Flache, knusprig gebratene Hackfleisch-Patties aus Peschawar, voller grober Gewürze, Tomate, Chili und Granatapfel.",
+          "time": 35,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Fleisch",
+            "Pfanne",
+            "Streetfood"
+          ],
+          "ingredients": [
+            {
+              "key": "rinderhack",
+              "amount": 400,
+              "unit": "g",
+              "note": "nicht zu mager"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "fein gewürfelt und ausgedrückt"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "entkernt, fein gewürfelt"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "fein gehackt"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm",
+              "note": "gerieben"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "note": "gehackt"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "EL",
+              "note": "ideal ganze Samen, grob zerstoßen"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL",
+              "note": "geröstet und zerstoßen"
+            },
+            {
+              "key": "chiliflocken",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "granatapfel",
+              "amount": 3,
+              "unit": "EL",
+              "note": "Kerne, grob gehackt"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "mehl",
+              "amount": 2,
+              "unit": "EL",
+              "note": "traditionell Maismehl"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 5,
+              "unit": "EL",
+              "note": "oder Ghee"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "TL"
+            }
+          ],
+          "steps": [
+            "Zwiebel und Tomate gut ausdrücken, damit die Masse nicht zu feucht wird.",
+            "Hackfleisch mit allen übrigen Zutaten außer dem Öl gründlich verkneten. 10 Minuten kalt stellen.",
+            "Mit nassen Händen 4 Kugeln formen und zu ca. 1 cm dicken, handtellergroßen Fladen flach drücken.",
+            "Öl in einer großen Pfanne stark erhitzen. Kebabs darin je Seite 3–4 Minuten braten, bis sie dunkelbraun und knusprig sind und innen gar.",
+            "Kurz auf Küchenpapier abtropfen lassen und sofort servieren."
+          ],
+          "tip": "Klassisch mit Naan, Zwiebelringen, Zitronenspalten und Minz-Joghurt-Chutney.",
+          "substitutes": [
+            "Granatapfelkerne → 1 TL Sumach (ersetzt das säuerliche Anardana-Pulver)"
+          ]
+        },
+        {
+          "id": "pk-shahi-tukray",
+          "title": "Shahi Tukray",
+          "local": "شاہی ٹکڑے",
+          "type": "dessert",
+          "desc": "Knusprig in Ghee gebratenes Brot, getränkt mit eingekochter Safran-Kardamom-Milch und bestreut mit Pistazien – das königliche Brotdessert der Mogulküche.",
+          "time": 50,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "toastbrot",
+              "amount": 4,
+              "unit": "Scheibe"
+            },
+            {
+              "key": "ghee",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "milch",
+              "amount": 500,
+              "unit": "ml",
+              "note": "Vollmilch"
+            },
+            {
+              "key": "kondensmilch-gezuckert",
+              "amount": 100,
+              "unit": "ml"
+            },
+            {
+              "key": "zucker",
+              "amount": 30,
+              "unit": "g"
+            },
+            {
+              "key": "kardamom",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "Samen zerstoßen"
+            },
+            {
+              "key": "safran",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "pistazien",
+              "amount": 15,
+              "unit": "g",
+              "note": "gehackt"
+            },
+            {
+              "key": "mandeln",
+              "amount": 15,
+              "unit": "g",
+              "note": "gehobelt oder gehackt"
+            }
+          ],
+          "steps": [
+            "Milch in einem breiten Topf aufkochen und bei mittlerer Hitze unter häufigem Rühren 20–25 Minuten auf etwa die Hälfte einkochen.",
+            "Kondensmilch, Zucker, Kardamom und Safran einrühren und weitere 5 Minuten köcheln, bis eine cremige Sauce (Rabri) entsteht.",
+            "Toastbrot entrinden und diagonal halbieren. Ghee in einer Pfanne erhitzen und die Dreiecke darin pro Seite 1–2 Minuten goldbraun und knusprig braten.",
+            "Brotdreiecke auf eine Servierplatte legen und die warme Rabri gleichmäßig darüber gießen.",
+            "Mit Pistazien und Mandeln bestreuen. Warm servieren oder 30 Minuten kühlen."
+          ],
+          "tip": "Gekühlt wird das Brot weicher und puddingartig, warm bleibt es etwas knuspriger – beides ist üblich.",
+          "substitutes": [
+            "Toastbrot → Brioche oder altbackenes Weißbrot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "flag": "🇱🇰",
+      "region": "Südasien & Zentralasien",
+      "intro": "Sri Lankas Küche lebt von Kokosnuss, Curryblättern, Zimt (die Insel ist Heimat des echten Ceylon-Zimts) und dunkel geröstetem Currypulver. Typisch ist „Rice and Curry“: Reis mit mehreren kleinen Currys, Dhal und scharfen Sambols. Die Gerichte sind oft schärfer und säuerlicher als in Südindien.",
+      "recipes": [
+        {
+          "id": "lk-chicken-curry",
+          "title": "Sri-lankisches Hähnchencurry",
+          "local": "Kukul Mas Curry",
+          "type": "main",
+          "desc": "Dunkles, aromatisches Hähnchencurry mit geröstetem Currypulver, Zimt, Curryblättern und Kokosmilch – Herzstück jedes Rice-and-Curry-Tellers.",
+          "time": 70,
+          "active": 30,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Curry",
+            "Geflügel",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenkeule",
+              "amount": 600,
+              "unit": "g",
+              "note": "in Stücke geteilt, oder 400 g Schenkel ohne Knochen"
+            },
+            {
+              "key": "currypulver",
+              "amount": 2,
+              "unit": "EL",
+              "note": "ideal geröstetes Sri-Lanka-Currypulver (Roasted Curry Powder)"
+            },
+            {
+              "key": "chiliflocken",
+              "amount": 1,
+              "unit": "TL",
+              "note": "fein gemörsert"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "curryblaetter",
+              "amount": 12,
+              "unit": "Blatt"
+            },
+            {
+              "key": "zimtstange",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "ideal Ceylon-Zimt"
+            },
+            {
+              "key": "kardamom",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "angedrückt"
+            },
+            {
+              "key": "nelken",
+              "amount": 3,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "kokosmilch",
+              "amount": 200,
+              "unit": "ml"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL",
+              "note": "ideal Kokosöl"
+            },
+            {
+              "key": "limette",
+              "amount": 0.5,
+              "unit": "Stk",
+              "note": "Saft"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Hähnchen mit Currypulver, Chili, Kurkuma und 1 TL Salz gründlich einreiben und 20 Minuten ziehen lassen.",
+            "Zwiebel fein würfeln, Knoblauch und Ingwer fein hacken, Chilis längs schlitzen, Tomate würfeln.",
+            "Öl in einem Topf erhitzen. Zimt, Kardamom, Nelken und Curryblätter darin 30 Sekunden braten, bis es duftet. Zwiebel, Knoblauch, Ingwer und Chilis zugeben und 6 Minuten goldgelb dünsten.",
+            "Hähnchen zugeben und 5 Minuten rundum anbraten. Tomate und 150 ml Wasser zugeben, zugedeckt 25 Minuten bei kleiner Hitze schmoren.",
+            "Kokosmilch einrühren und offen 10 Minuten köcheln lassen, bis die Sauce dicklich ist. Mit Limettensaft und Salz abschmecken."
+          ],
+          "tip": "Die Marinierzeit (20 Minuten) ist eingerechnet. Ein Stück Pandanblatt (Asialaden) beim Anbraten gibt den typischen Duft. Dazu Reis und Parippu.",
+          "substitutes": [
+            "Sri-Lanka-Currypulver → normales Currypulver 3 Minuten in der trockenen Pfanne dunkel rösten",
+            "Curryblätter → weglassen, dafür 1 Lorbeerblatt"
+          ]
+        },
+        {
+          "id": "lk-parippu",
+          "title": "Linsencurry mit Kokosmilch",
+          "local": "Parippu",
+          "type": "main",
+          "desc": "Cremiges Dhal aus roten Linsen mit Kokosmilch, getoppt mit knusprig gebratenen Zwiebeln, Senfsaat und Curryblättern – täglich auf jedem sri-lankischen Tisch.",
+          "time": 30,
+          "active": 15,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "vegan",
+            "Curry",
+            "schnell"
+          ],
+          "ingredients": [
+            {
+              "key": "rote-linsen",
+              "amount": 150,
+              "unit": "g"
+            },
+            {
+              "key": "kokosmilch",
+              "amount": 200,
+              "unit": "ml"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "halb fein gewürfelt, halb in Ringen"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe",
+              "note": "in Scheiben"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "geschlitzt"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL",
+              "note": "ideal Kokosöl"
+            },
+            {
+              "key": "senfsaat",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "curryblaetter",
+              "amount": 8,
+              "unit": "Blatt"
+            },
+            {
+              "key": "chiliflocken",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Linsen in einem Sieb waschen, bis das Wasser fast klar ist.",
+            "Linsen mit 400 ml Wasser, der gewürfelten Zwiebelhälfte, Knoblauch, Chili und Kurkuma aufkochen und 12–15 Minuten köcheln, bis sie zerfallen.",
+            "Kokosmilch einrühren, 3–5 Minuten sämig köcheln lassen und mit Salz abschmecken.",
+            "Für das Würzöl Öl in einer kleinen Pfanne erhitzen, Senfsaat zugeben und warten, bis sie springt. Kreuzkümmel, Curryblätter und Zwiebelringe zugeben und 3–4 Minuten goldbraun braten. Chiliflocken kurz mitrösten.",
+            "Würzöl über das Dhal gießen und kurz unterrühren."
+          ],
+          "tip": "Mit Basmatireis, dem Hähnchencurry und einem Kokos-Sambol servieren.",
+          "substitutes": [
+            "Curryblätter → weglassen, dafür etwas frischer Koriander zum Schluss"
+          ]
+        },
+        {
+          "id": "lk-kottu",
+          "title": "Kottu Roti",
+          "local": "කොත්තු රොටි",
+          "type": "main",
+          "desc": "Klein gehacktes Fladenbrot, in der Pfanne mit Gemüse, Ei, Hähnchen und Currysauce zusammengehackt – das laute, scharfe Streetfood Sri Lankas.",
+          "time": 35,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Streetfood",
+            "Pfanne",
+            "scharf"
+          ],
+          "ingredients": [
+            {
+              "key": "tortilla-weizen",
+              "amount": 4,
+              "unit": "Stk",
+              "note": "Ersatz für Godhamba-Roti; TK-Paratha aus dem Asialaden ist noch näher am Original"
+            },
+            {
+              "key": "haehnchenbrust",
+              "amount": 200,
+              "unit": "g",
+              "note": "in dünnen Streifen"
+            },
+            {
+              "key": "currypulver",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "ei",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "lauch",
+              "amount": 1,
+              "unit": "Stange",
+              "note": "klein, in feinen Ringen"
+            },
+            {
+              "key": "karotte",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "in feinen Streifen"
+            },
+            {
+              "key": "weisskohl",
+              "amount": 150,
+              "unit": "g",
+              "note": "in feinen Streifen"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 2,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "curryblaetter",
+              "amount": 8,
+              "unit": "Blatt"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Tortillas aufrollen und in 1 cm breite Streifen schneiden. Zwiebel, Knoblauch, Ingwer und Chilis fein hacken.",
+            "Hähnchen mit Currypulver und etwas Salz mischen. 1 EL Öl im Wok oder in einer großen Pfanne erhitzen und das Hähnchen 4–5 Minuten durchbraten. Herausnehmen.",
+            "Restliches Öl erhitzen. Zwiebel, Knoblauch, Ingwer, Chilis und Curryblätter 2 Minuten braten. Lauch, Karotte und Kohl zugeben und 4 Minuten unter Rühren bissfest braten.",
+            "Gemüse an den Rand schieben, Eier in die Mitte schlagen, verrühren und stocken lassen.",
+            "Brotstreifen und Hähnchen zugeben, mit Sojasauce und 4 EL Wasser beträufeln. Alles 3–4 Minuten mit zwei Pfannenwendern kräftig hacken und wenden, bis das Brot Sauce aufgenommen hat und stellenweise knusprig ist. Mit Salz und Pfeffer abschmecken."
+          ],
+          "tip": "Perfekte Resteverwertung: Statt Wasser 4–5 EL Sauce vom Hähnchencurry untermischen – so wird es am Original-Kottu am ähnlichsten.",
+          "substitutes": [
+            "Godhamba-Roti → Weizentortillas oder TK-Paratha"
+          ]
+        },
+        {
+          "id": "lk-watalappan",
+          "title": "Watalappan",
+          "local": "වටලප්පන්",
+          "type": "dessert",
+          "desc": "Seidiger Kokos-Pudding mit dunklem Palmzucker, Kardamom und Muskat, im Wasserbad gegart – das Festdessert der sri-lankischen Muslime zum Ende des Ramadan.",
+          "time": 200,
+          "active": 20,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Ofen",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "kokosmilch",
+              "amount": 400,
+              "unit": "ml"
+            },
+            {
+              "key": "palmzucker",
+              "amount": 120,
+              "unit": "g",
+              "note": "ideal Kithul-Jaggery, grob gehackt"
+            },
+            {
+              "key": "ei",
+              "amount": 4,
+              "unit": "Stk"
+            },
+            {
+              "key": "kardamom",
+              "amount": 4,
+              "unit": "Stk",
+              "note": "Samen fein gemörsert"
+            },
+            {
+              "key": "muskat",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "cashews",
+              "amount": 20,
+              "unit": "g",
+              "note": "grob gehackt"
+            }
+          ],
+          "steps": [
+            "Backofen auf 160 °C Ober-/Unterhitze vorheizen. Palmzucker mit 4 EL Wasser bei kleiner Hitze auflösen und etwas abkühlen lassen.",
+            "Eier in einer Schüssel mit dem Schneebesen verquirlen, ohne viel Schaum zu schlagen. Kokosmilch, Zuckerlösung, Kardamom, Muskat und Salz einrühren.",
+            "Masse durch ein feines Sieb gießen und auf 4 ofenfeste Förmchen (ca. 150 ml) verteilen. Cashews darauf streuen.",
+            "Förmchen in eine Auflaufform stellen und so viel heißes Wasser angießen, dass sie zur Hälfte darin stehen.",
+            "Im Ofen 40–45 Minuten garen, bis der Pudding gestockt ist und in der Mitte nur noch leicht wackelt.",
+            "Abkühlen lassen und mindestens 2 Stunden kühl stellen."
+          ],
+          "tip": "Die Kühlzeit von 2 Stunden ist in der Gesamtzeit enthalten. Am besten am Vortag zubereiten.",
+          "substitutes": [
+            "Kithul-Jaggery/Palmzucker → dunkler Muscovado- oder brauner Zucker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "flag": "🇳🇵",
+      "region": "Südasien & Zentralasien",
+      "intro": "Nepals Küche verbindet indische Gewürze mit tibetischen Einflüssen aus dem Himalaya. Grundlage ist Dal Bhat – Linsen und Reis, zweimal täglich gegessen –, ergänzt durch Gemüse-Tarkari und scharfe Achar. Zitrusartig-prickelnder Timur-Pfeffer gibt vielen Gerichten ihren besonderen Kick, und Momos sind die unangefochtenen Lieblingsteigtaschen des Landes.",
+      "recipes": [
+        {
+          "id": "np-momo",
+          "title": "Momos mit Tomaten-Achar",
+          "local": "मम",
+          "type": "main",
+          "desc": "Saftige, gedämpfte Teigtaschen mit würziger Hackfleischfüllung, dazu ein rauchig-scharfer Tomaten-Sesam-Dip – Nepals beliebtester Snack.",
+          "time": 90,
+          "active": 60,
+          "difficulty": 3,
+          "servings": 2,
+          "tags": [
+            "Teig",
+            "Streetfood",
+            "Fleisch"
+          ],
+          "ingredients": [
+            {
+              "key": "mehl",
+              "amount": 200,
+              "unit": "g",
+              "group": "Teig"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Teig"
+            },
+            {
+              "key": "rinderhack",
+              "amount": 250,
+              "unit": "g",
+              "group": "Füllung",
+              "note": "in Nepal oft Büffel; auch Hähnchen- oder Schweinehack"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Füllung",
+              "note": "sehr fein gehackt"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Füllung"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 4,
+              "unit": "Zehe",
+              "group": "Füllung",
+              "note": "2 für die Füllung, 2 für das Achar"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm",
+              "group": "Füllung",
+              "note": "gerieben"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Füllung",
+              "note": "gehackt, etwas für das Achar abnehmen"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Füllung"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.25,
+              "unit": "TL",
+              "group": "Füllung"
+            },
+            {
+              "key": "sichuanpfeffer",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Füllung",
+              "note": "Ersatz für Timur; zerstoßen, halb Füllung, halb Achar"
+            },
+            {
+              "key": "butter",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Füllung",
+              "note": "geschmolzen, macht die Füllung saftig"
+            },
+            {
+              "key": "tomate",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Achar"
+            },
+            {
+              "key": "chilischote-getrocknet",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Achar"
+            },
+            {
+              "key": "sesam",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Achar"
+            },
+            {
+              "key": "limette",
+              "amount": 0.5,
+              "unit": "Stk",
+              "group": "Achar",
+              "note": "Saft"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Achar",
+              "note": "plus etwas zum Einfetten"
+            }
+          ],
+          "steps": [
+            "Mehl mit Salz und ca. 110 ml Wasser 5 Minuten zu einem glatten, festen Teig kneten. Abgedeckt 30 Minuten ruhen lassen.",
+            "Für die Füllung Hackfleisch mit Zwiebel, Frühlingszwiebeln, 2 Zehen gehacktem Knoblauch, Ingwer, Koriander, Kreuzkümmel, Kurkuma, 1/2 TL Sichuanpfeffer, Butter, 1 TL Salz und 2 EL Wasser gut verkneten.",
+            "Für das Achar Tomaten, Chilis und 2 Knoblauchzehen in einer trockenen Pfanne 8–10 Minuten rösten, bis die Tomatenhaut schwarze Stellen hat. Sesam separat goldbraun rösten. Alles mit restlichem Sichuanpfeffer, Öl, Limettensaft, etwas Koriander und Salz pürieren.",
+            "Teig zu einer Rolle formen, in ca. 24 Stücke teilen und jedes zu einem dünnen Kreis von 8 cm ausrollen; die Ränder dünner als die Mitte.",
+            "Je 1 TL Füllung in die Mitte setzen, Rand rundherum in kleinen Falten zusammenraffen und oben zudrehen.",
+            "Dämpfeinsatz oder ein Metallsieb einfetten, über einen Topf mit kochendem Wasser hängen und die Momos mit etwas Abstand hineinsetzen. Zugedeckt 10–12 Minuten dämpfen, in Portionen.",
+            "Heiß mit dem Achar servieren."
+          ],
+          "tip": "Die Teigruhezeit ist eingerechnet. Rohe Momos lassen sich auf einem bemehlten Blech einfrieren und gefroren 15 Minuten dämpfen.",
+          "substitutes": [
+            "Timur → Sichuanpfeffer",
+            "Teig selbst machen → fertige Teigblätter für Dumplings (Asialaden, TK)"
+          ]
+        },
+        {
+          "id": "np-dal-bhat",
+          "title": "Dal Bhat mit Tarkari",
+          "local": "दाल भात तरकारी",
+          "type": "main",
+          "desc": "Das Nationalgericht: Reis, gewürzte Linsensuppe mit Knoblauch-Kreuzkümmel-Öl und ein trockenes Kartoffel-Blumenkohl-Curry.",
+          "time": 50,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "vegetarisch",
+            "Reis",
+            "Curry"
+          ],
+          "ingredients": [
+            {
+              "key": "reis-basmati",
+              "amount": 150,
+              "unit": "g",
+              "group": "Bhat (Reis)"
+            },
+            {
+              "key": "rote-linsen",
+              "amount": 120,
+              "unit": "g",
+              "group": "Dal",
+              "note": "oder gemischt mit gelben Linsen"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Dal",
+              "note": "halb Dal, halb Tarkari"
+            },
+            {
+              "key": "ghee",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Dal"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1.5,
+              "unit": "TL",
+              "group": "Dal",
+              "note": "1 TL Dal, 1/2 TL Tarkari"
+            },
+            {
+              "key": "asafoetida",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Dal"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe",
+              "group": "Dal",
+              "note": "in Scheiben"
+            },
+            {
+              "key": "kartoffel",
+              "amount": 300,
+              "unit": "g",
+              "group": "Tarkari",
+              "note": "in 2 cm Würfeln"
+            },
+            {
+              "key": "blumenkohl",
+              "amount": 250,
+              "unit": "g",
+              "group": "Tarkari",
+              "note": "kleine Röschen"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Tarkari"
+            },
+            {
+              "key": "ingwer",
+              "amount": 2,
+              "unit": "cm",
+              "group": "Tarkari",
+              "note": "gerieben"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Tarkari"
+            },
+            {
+              "key": "bockshornklee",
+              "amount": 0.25,
+              "unit": "TL",
+              "group": "Tarkari",
+              "note": "Samen"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Tarkari"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 2,
+              "unit": "EL",
+              "group": "Tarkari"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "group": "Tarkari"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Reis waschen und mit 300 ml Wasser und einer Prise Salz aufkochen, dann zugedeckt bei kleinster Hitze 12 Minuten garen und 5 Minuten ruhen lassen.",
+            "Linsen waschen und mit 600 ml Wasser und 1/2 TL Kurkuma aufkochen. 20 Minuten köcheln lassen, bis sie zerfallen, glatt rühren und salzen. Das Dal soll suppig sein.",
+            "Für das Tarkari Öl in einer Pfanne erhitzen, Bockshornkleesamen darin rösten, bis sie dunkel werden, dann 1/2 TL Kreuzkümmel zugeben.",
+            "Kartoffeln, Blumenkohl, Ingwer, gehackte Chili, restliches Kurkuma, Koriander und 1 TL Salz zugeben und 3 Minuten anbraten. Gewürfelte Tomate und 4 EL Wasser zugeben und zugedeckt 15–18 Minuten bei kleiner Hitze garen, bis das Gemüse weich ist.",
+            "Für das Dal-Würzöl Ghee erhitzen, 1 TL Kreuzkümmel und Asafoetida 20 Sekunden rösten, Knoblauch goldbraun braten. Zischend über das Dal gießen.",
+            "Reis, Dal und Tarkari zusammen anrichten und mit Koriander bestreuen."
+          ],
+          "tip": "In Nepal gehören noch ein scharfes Achar (z. B. das Tomaten-Achar von den Momos) und etwas Gurke dazu. Nachschlag ist üblich!",
+          "substitutes": [
+            "Asafoetida → weglassen, dafür eine Knoblauchzehe mehr",
+            "Jimbu (Himalaya-Lauch) → etwas Schnittlauch im Würzöl"
+          ]
+        },
+        {
+          "id": "np-thukpa",
+          "title": "Thukpa",
+          "local": "थुक्पा",
+          "type": "main",
+          "desc": "Wärmende Himalaya-Nudelsuppe mit Hähnchen, Gemüse und einer würzigen, leicht scharfen Brühe mit Timur-Prickeln.",
+          "time": 40,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Suppe",
+            "Nudeln",
+            "Geflügel"
+          ],
+          "ingredients": [
+            {
+              "key": "eiernudeln",
+              "amount": 150,
+              "unit": "g"
+            },
+            {
+              "key": "haehnchenbrust",
+              "amount": 200,
+              "unit": "g"
+            },
+            {
+              "key": "huehnerbruehe",
+              "amount": 800,
+              "unit": "ml"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "ingwer",
+              "amount": 3,
+              "unit": "cm"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "karotte",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "spinat",
+              "amount": 60,
+              "unit": "g"
+            },
+            {
+              "key": "chili-gruen",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "kreuzkuemmel",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "kurkuma",
+              "amount": 0.25,
+              "unit": "TL"
+            },
+            {
+              "key": "garam-masala",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "sichuanpfeffer",
+              "amount": 0.25,
+              "unit": "TL",
+              "note": "zerstoßen, Ersatz für Timur"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll"
+            },
+            {
+              "key": "limette",
+              "amount": 0.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Zwiebel in Streifen schneiden, Knoblauch und Ingwer fein hacken, Tomate würfeln, Karotte in dünne Stifte und Hähnchen in feine Streifen schneiden.",
+            "Öl in einem Topf erhitzen, Zwiebel 4 Minuten anbraten. Knoblauch, Ingwer und Chili 1 Minute mitbraten.",
+            "Kreuzkümmel, Koriander, Kurkuma, Garam Masala und Sichuanpfeffer 30 Sekunden anrösten, dann Tomate zugeben und 3 Minuten schmoren.",
+            "Brühe angießen, aufkochen, Hähnchen und Karotte zugeben und 8 Minuten sanft köcheln lassen. Mit Sojasauce und Salz abschmecken.",
+            "Inzwischen Nudeln nach Packungsangabe kochen, abgießen und auf Schalen verteilen.",
+            "Spinat 1 Minute in der Suppe zusammenfallen lassen. Suppe über die Nudeln schöpfen, mit Frühlingszwiebeln und Koriander bestreuen und mit Limettenspalten servieren."
+          ],
+          "tip": "Ein Löffel Tomaten-Achar oder Chiliöl in der Suppe macht sie noch typischer.",
+          "substitutes": [
+            "Mie-Nudeln → Spaghetti oder Udon"
+          ]
+        },
+        {
+          "id": "np-sikarni",
+          "title": "Sikarni",
+          "local": "सिकर्नी",
+          "type": "dessert",
+          "desc": "Cremiger, gesüßter Joghurt mit Safran, Kardamom und Muskat, bestreut mit Nüssen – ein festliches Newari-Dessert.",
+          "time": 75,
+          "active": 15,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Vorbereiten"
+          ],
+          "ingredients": [
+            {
+              "key": "griechischer-joghurt",
+              "amount": 400,
+              "unit": "g",
+              "note": "10 % Fett"
+            },
+            {
+              "key": "puderzucker",
+              "amount": 50,
+              "unit": "g"
+            },
+            {
+              "key": "safran",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "milch",
+              "amount": 1,
+              "unit": "EL",
+              "note": "warm"
+            },
+            {
+              "key": "kardamom",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "Samen fein gemörsert"
+            },
+            {
+              "key": "muskat",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "pistazien",
+              "amount": 15,
+              "unit": "g",
+              "note": "gehackt"
+            },
+            {
+              "key": "mandeln",
+              "amount": 15,
+              "unit": "g",
+              "note": "gehackt"
+            },
+            {
+              "key": "rosinen",
+              "amount": 15,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "Safran in der warmen Milch 10 Minuten ziehen lassen.",
+            "Joghurt mit Puderzucker, Kardamom, Muskat und Safranmilch glatt und cremig rühren.",
+            "Die Hälfte der Nüsse und die Rosinen unterheben.",
+            "Mindestens 1 Stunde kalt stellen und mit den restlichen Nüssen bestreut servieren."
+          ],
+          "tip": "Traditionell wird Naturjoghurt über Nacht in einem Tuch abgehängt – griechischer Joghurt spart diesen Schritt. Die Kühlzeit ist eingerechnet.",
+          "substitutes": [
+            "Griechischer Joghurt → 600 g Naturjoghurt, über Nacht im Sieb mit Küchentuch abgetropft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UZ",
+      "name": "Usbekistan",
+      "flag": "🇺🇿",
+      "region": "Südasien & Zentralasien",
+      "intro": "Usbekistans Küche ist von der Seidenstraße geprägt: Lamm, Reis, Karotten, Zwiebeln und Kreuzkümmel, dazu Nudeln und Teigtaschen mit chinesischen und persischen Wurzeln. Plov ist mehr als ein Gericht – er wird von Männern in riesigen Kesseln für Hochzeiten und Feste gekocht. Neben Lagman und Samsa sind auch die gedämpften Teigtaschen Manti sehr beliebt.",
+      "recipes": [
+        {
+          "id": "uz-plov",
+          "title": "Usbekischer Plov",
+          "local": "Osh / Палов",
+          "type": "main",
+          "desc": "Saftiges Lammfleisch, süße Karottenstreifen, Kichererbsen und Kreuzkümmel, in einem Topf mit Reis gegart – in der Mitte eine ganze Knoblauchknolle.",
+          "time": 120,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Reis",
+            "Fleisch",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "lammschulter",
+              "amount": 350,
+              "unit": "g",
+              "note": "ohne Knochen, in 3 cm Würfeln; oder Rindfleisch"
+            },
+            {
+              "key": "reis-langkorn",
+              "amount": 200,
+              "unit": "g",
+              "note": "ideal Devzira-Reis; Parboiled geht auch"
+            },
+            {
+              "key": "karotte",
+              "amount": 300,
+              "unit": "g",
+              "note": "in 5 mm dicken Stiften, ideal teils gelbe Karotten"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "in Halbringen"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "ganze Knolle, äußere Haut entfernt"
+            },
+            {
+              "key": "kichererbsen-dose",
+              "amount": 0.5,
+              "unit": "Dose"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 80,
+              "unit": "ml"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 2,
+              "unit": "TL"
+            },
+            {
+              "key": "koriander-gemahlen",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "chilischote-getrocknet",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "rosinen",
+              "amount": 1,
+              "unit": "EL",
+              "note": "oder Berberitzen"
+            },
+            {
+              "key": "salz",
+              "amount": 2,
+              "unit": "TL"
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Reis waschen, bis das Wasser klar ist, und 30 Minuten in lauwarmem Salzwasser einweichen.",
+            "Öl in einem schweren Topf (ideal Gusseisen) sehr stark erhitzen. Fleisch darin 8 Minuten rundum kräftig anbraten.",
+            "Zwiebel zugeben und 5 Minuten goldbraun braten. Karotten obenauf legen, 5 Minuten ohne Rühren garen, dann 5 Minuten unter Rühren weiterbraten.",
+            "1 TL Kreuzkümmel zwischen den Händen zerreiben und mit Koriander, 1 1/2 TL Salz und Pfeffer zugeben. Mit 400 ml heißem Wasser auffüllen und 30 Minuten offen leise köcheln lassen. Abgetropfte Kichererbsen und Rosinen unterrühren.",
+            "Abgetropften Reis gleichmäßig darauf verteilen, nicht mehr umrühren. Vorsichtig so viel heißes Wasser angießen, dass der Reis 1–1,5 cm bedeckt ist, restliches Salz zugeben.",
+            "Bei hoher Hitze kochen, bis an der Oberfläche kein Wasser mehr steht. Knoblauchknolle und Chili in die Mitte drücken, restlichen Kreuzkümmel aufstreuen, mit einem Kochlöffelstiel einige Löcher bis zum Boden stechen.",
+            "Deckel auflegen und bei kleinster Hitze 25 Minuten garen.",
+            "Knoblauch herausnehmen, alles locker mischen und auf einer großen Platte anrichten, Knoblauch obenauf setzen."
+          ],
+          "tip": "Die Einweichzeit ist eingerechnet. Dazu einen Salat aus Tomaten und hauchdünnen Zwiebelringen (Achichuk) und grünen Tee servieren.",
+          "substitutes": [
+            "Devzira-Reis → Parboiled-Langkornreis",
+            "Berberitzen → Rosinen oder getrocknete Cranberrys"
+          ]
+        },
+        {
+          "id": "uz-lagman",
+          "title": "Lagman",
+          "local": "Лағмон",
+          "type": "main",
+          "desc": "Dicke Nudeln mit einem kräftigen Rindfleisch-Gemüse-Ragout aus Paprika, Rettich, Bohnen und Tomate, gewürzt mit Kreuzkümmel und Sternanis.",
+          "time": 50,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Nudeln",
+            "Fleisch"
+          ],
+          "ingredients": [
+            {
+              "key": "spaghetti",
+              "amount": 200,
+              "unit": "g",
+              "note": "dicke Spaghetti oder Udon; original handgezogen"
+            },
+            {
+              "key": "rinderhuefte-duenn",
+              "amount": 250,
+              "unit": "g"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "paprika-rot",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomate",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomatenmark",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "rettich",
+              "amount": 100,
+              "unit": "g"
+            },
+            {
+              "key": "gruene-bohnen",
+              "amount": 100,
+              "unit": "g"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "sternanis",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "chiliflocken",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "sojasauce",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "rinderbruehe",
+              "amount": 400,
+              "unit": "ml"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "koriander-frisch",
+              "amount": 1,
+              "unit": "Handvoll",
+              "note": "oder Dill"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Fleisch in dünne Streifen schneiden. Zwiebel, Paprika, Rettich und Tomaten in 1 cm Würfel schneiden, Bohnen in 3 cm Stücke, Knoblauch hacken.",
+            "Öl im Wok oder in einem breiten Topf stark erhitzen. Fleisch darin 3–4 Minuten scharf anbraten.",
+            "Zwiebel zugeben und 3 Minuten braten, dann Paprika, Rettich und Bohnen 4 Minuten mitbraten.",
+            "Knoblauch, Kreuzkümmel, Sternanis und Chiliflocken 1 Minute mitrösten. Tomaten und Tomatenmark zugeben und 3 Minuten schmoren.",
+            "Brühe und Sojasauce angießen und 15 Minuten köcheln lassen, bis das Gemüse weich und die Sauce sämig ist. Mit Salz und Pfeffer abschmecken, Sternanis entfernen.",
+            "Inzwischen Nudeln in Salzwasser bissfest kochen und abgießen.",
+            "Nudeln in tiefe Teller geben, Ragout darüber schöpfen und mit Koriander bestreuen."
+          ],
+          "tip": "Mit etwas Reisessig und Knoblauch-Chiliöl am Tisch nachwürzen, wie in den Teehäusern Taschkents.",
+          "substitutes": [
+            "Rettich → Kohlrabi oder Radieschen",
+            "Grüne Bohnen → Aubergine oder Weißkohl"
+          ]
+        },
+        {
+          "id": "uz-samsa",
+          "title": "Samsa mit Lammfüllung",
+          "local": "Сомса",
+          "type": "main",
+          "desc": "Knusprige Blätterteig-Dreiecke, gefüllt mit saftigem Lammhack, viel Zwiebel und Kreuzkümmel – Usbekistans Lieblingssnack aus dem Tandir.",
+          "time": 50,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Ofen",
+            "Fleisch",
+            "Snack"
+          ],
+          "ingredients": [
+            {
+              "key": "blaetterteig",
+              "amount": 1,
+              "unit": "Pck",
+              "note": "ca. 275 g, rechteckig"
+            },
+            {
+              "key": "lammhack",
+              "amount": 250,
+              "unit": "g",
+              "note": "oder fein gewürfelte Lammschulter"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "sehr fein gewürfelt"
+            },
+            {
+              "key": "kreuzkuemmel-ganz",
+              "amount": 1,
+              "unit": "TL",
+              "note": "zerrieben"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "pfeffer",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "Eigelb zum Bestreichen"
+            },
+            {
+              "key": "sesam",
+              "amount": 1,
+              "unit": "EL",
+              "note": "ideal schwarzer Sesam oder Schwarzkümmel"
+            }
+          ],
+          "steps": [
+            "Backofen auf 200 °C Ober-/Unterhitze vorheizen, ein Blech mit Backpapier belegen.",
+            "Hackfleisch mit Zwiebeln, Kreuzkümmel, Salz, Pfeffer und 2 EL kaltem Wasser verkneten.",
+            "Blätterteig entrollen und in 6 Quadrate schneiden. Je einen Löffel Füllung in die Mitte setzen.",
+            "Zwei gegenüberliegende Ecken über der Füllung zusammenführen, dann die beiden anderen Seiten hochklappen und alle Kanten fest zu einem Dreieck verschließen.",
+            "Mit der Naht nach unten aufs Blech setzen, mit verquirltem Eigelb bestreichen und mit Sesam bestreuen.",
+            "Im Ofen 25–28 Minuten goldbraun backen, bis die Füllung durchgegart ist."
+          ],
+          "tip": "Warm mit grünem Tee und einem Tomaten-Zwiebel-Salat servieren. Die Manti, gedämpfte Teigtaschen mit ähnlicher Füllung, sind die aufwändigere Verwandte.",
+          "substitutes": [
+            "Lammhack → Rinderhack mit 1 EL Butter in der Füllung"
+          ]
+        },
+        {
+          "id": "uz-chak-chak",
+          "title": "Chak-Chak",
+          "local": "Чак-чак",
+          "type": "dessert",
+          "desc": "Knusprig frittierte Teigstückchen, mit heißem Honigsirup zu einem glänzenden Berg verklebt – zu Hochzeiten und Festen in ganz Zentralasien beliebt.",
+          "time": 100,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Teig",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "mehl",
+              "amount": 150,
+              "unit": "g",
+              "group": "Teig"
+            },
+            {
+              "key": "ei",
+              "amount": 2,
+              "unit": "Stk",
+              "group": "Teig"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Teig"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 500,
+              "unit": "ml",
+              "group": "Teig",
+              "note": "zum Frittieren"
+            },
+            {
+              "key": "honig",
+              "amount": 120,
+              "unit": "g",
+              "group": "Sirup"
+            },
+            {
+              "key": "zucker",
+              "amount": 40,
+              "unit": "g",
+              "group": "Sirup"
+            },
+            {
+              "key": "walnuesse",
+              "amount": 30,
+              "unit": "g",
+              "group": "Sirup",
+              "note": "grob gehackt, optional"
+            }
+          ],
+          "steps": [
+            "Mehl, Eier und Salz zu einem festen, glatten Teig kneten (bei Bedarf 1 EL Mehl oder Wasser ergänzen). In Folie 20 Minuten ruhen lassen.",
+            "Teig auf bemehlter Fläche 2 mm dünn ausrollen, in 1 cm breite Streifen und diese in 5 mm kleine Stückchen schneiden. Mit Mehl bestäuben, damit nichts klebt.",
+            "Öl in einem kleinen Topf auf 180 °C erhitzen (an einem Holzlöffelstiel steigen Bläschen auf). Teigstückchen portionsweise 1–2 Minuten hellgolden frittieren und auf Küchenpapier abtropfen lassen.",
+            "Honig und Zucker in einem großen Topf aufkochen und 2–3 Minuten sprudelnd kochen, bis ein Tropfen in kaltem Wasser eine weiche Kugel bildet.",
+            "Topf vom Herd nehmen, Teigstückchen und Walnüsse zugeben und rasch mischen, bis alles überzogen ist.",
+            "Masse mit nassen Händen auf einem Teller zu einem Kegel formen oder in eine gefettete Schüssel drücken. Mindestens 1 Stunde fest werden lassen und in Stücke schneiden."
+          ],
+          "tip": "Die Ruhe- und Festwerdezeit ist eingerechnet. Hält sich abgedeckt mehrere Tage.",
+          "substitutes": []
+        }
+      ]
+    },
+    {
+      "id": "AU",
+      "name": "Australien",
+      "flag": "🇦🇺",
+      "region": "Ozeanien",
+      "intro": "Australiens Küche ist britisch geprägt, aber durch Einwanderer aus Italien, Griechenland und Asien und durch das Leben draußen am Grill bunt geworden. Meat Pies sind das Stadion-Essen schlechthin, Pubs servieren Chicken Parmi, und beim Barbie darf Rote Bete auf dem Burger nicht fehlen. Um die Pavlova streitet man sich seit Jahrzehnten mit Neuseeland.",
+      "recipes": [
+        {
+          "id": "au-meat-pie",
+          "title": "Aussie Meat Pie",
+          "local": "",
+          "type": "main",
+          "desc": "Herzhafte Pie mit Rinderhack in dicker, würziger Bratensauce unter einer goldenen Blätterteighaube – mit Ketchup („Tomato Sauce“) gegessen.",
+          "time": 90,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Ofen",
+            "Fleisch",
+            "Teig"
+          ],
+          "ingredients": [
+            {
+              "key": "rinderhack",
+              "amount": 400,
+              "unit": "g"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "mehl",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "tomatenmark",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "rinderbruehe",
+              "amount": 250,
+              "unit": "ml"
+            },
+            {
+              "key": "worcestersauce",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "thymian-getrocknet",
+              "amount": 0.5,
+              "unit": "TL"
+            },
+            {
+              "key": "speisestaerke",
+              "amount": 1,
+              "unit": "TL",
+              "note": "bei Bedarf zum Andicken"
+            },
+            {
+              "key": "blaetterteig",
+              "amount": 2,
+              "unit": "Pck",
+              "note": "2 Rollen à ca. 275 g"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "zum Bestreichen"
+            },
+            {
+              "key": "ketchup",
+              "amount": null,
+              "unit": "",
+              "note": "zum Servieren"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Zwiebel fein würfeln. Öl in einer Pfanne erhitzen, Hackfleisch darin krümelig und kräftig braun braten, Zwiebel 4 Minuten mitbraten.",
+            "Mehl und Tomatenmark einrühren und 1 Minute anschwitzen. Brühe, Worcestershiresauce und Thymian zugeben und 15 Minuten köcheln, bis die Sauce dick ist. Falls nötig mit in wenig Wasser angerührter Speisestärke binden. Salzen, pfeffern und vollständig abkühlen lassen.",
+            "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Eine Pie- oder Tarteform (ca. 20 cm) mit einer Teigrolle auslegen, überstehenden Rand abschneiden und den Boden mehrmals mit der Gabel einstechen.",
+            "Abgekühlte Füllung einfüllen. Zweite Teigplatte als Deckel auflegen, Ränder fest andrücken und ein kleines Dampfloch in die Mitte schneiden.",
+            "Deckel mit verquirltem Ei bestreichen. Auf der untersten Schiene 35–40 Minuten backen, bis die Pie tief goldbraun und der Boden durchgebacken ist.",
+            "10 Minuten ruhen lassen, aufschneiden und mit Ketchup servieren."
+          ],
+          "tip": "Die Füllung muss wirklich kalt sein, sonst weicht der Boden durch – gut am Vortag vorbereiten. Klassisch mit Erbsen und Kartoffelpüree („Pie Floater“ in Adelaide sogar in Erbsensuppe).",
+          "substitutes": [
+            "Zweite Blätterteigrolle als Boden → Mürbeteig (Kühlregal), wie oft in Australien"
+          ]
+        },
+        {
+          "id": "au-chicken-parmi",
+          "title": "Chicken Parmi",
+          "local": "Chicken Parmigiana",
+          "type": "main",
+          "desc": "Paniertes Hähnchenschnitzel, mit Tomatensauce und Mozzarella überbacken – Australiens unangefochtener Pub-Klassiker.",
+          "time": 45,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Geflügel",
+            "Ofen",
+            "Pfanne"
+          ],
+          "ingredients": [
+            {
+              "key": "haehnchenbrust",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "à ca. 180 g"
+            },
+            {
+              "key": "mehl",
+              "amount": 3,
+              "unit": "EL",
+              "group": "Panade"
+            },
+            {
+              "key": "ei",
+              "amount": 1,
+              "unit": "Stk",
+              "group": "Panade"
+            },
+            {
+              "key": "paniermehl",
+              "amount": 70,
+              "unit": "g",
+              "group": "Panade",
+              "note": "oder Panko"
+            },
+            {
+              "key": "parmesan",
+              "amount": 40,
+              "unit": "g",
+              "group": "Panade",
+              "note": "gerieben; 20 g Panade, 20 g Topping"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 100,
+              "unit": "ml",
+              "group": "Panade",
+              "note": "zum Braten"
+            },
+            {
+              "key": "passierte-tomaten",
+              "amount": 200,
+              "unit": "ml",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "olivenoel",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 1,
+              "unit": "Zehe",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "oregano-getrocknet",
+              "amount": 0.5,
+              "unit": "TL",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "zucker",
+              "amount": 1,
+              "unit": "Prise",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "mozzarella",
+              "amount": 125,
+              "unit": "g",
+              "group": "Sauce & Topping"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Olivenöl erhitzen, gehackten Knoblauch 1 Minute dünsten, passierte Tomaten, Oregano, Zucker, Salz und Pfeffer zugeben und 10 Minuten dicklich einkochen.",
+            "Hähnchenbrüste waagerecht aufschneiden (nicht ganz durch), aufklappen und zwischen Frischhaltefolie auf ca. 1 cm Dicke klopfen. Salzen und pfeffern.",
+            "Paniermehl mit 20 g Parmesan mischen. Fleisch nacheinander in Mehl, verquirltem Ei und Paniermehl wenden.",
+            "Backofen auf 220 °C Ober-/Unterhitze vorheizen. Öl in einer großen Pfanne erhitzen und die Schnitzel je Seite 3 Minuten goldbraun braten.",
+            "Schnitzel auf ein Backblech legen, mit Tomatensauce bestreichen, mit zerzupftem Mozzarella und restlichem Parmesan belegen.",
+            "Im Ofen 8–10 Minuten überbacken, bis der Käse blubbert und das Fleisch durchgegart ist."
+          ],
+          "tip": "Wie im Pub mit Pommes („Chips“) und grünem Salat servieren – ein Schinkenblatt unter dem Käse macht daraus eine „Parmi with ham“.",
+          "substitutes": []
+        },
+        {
+          "id": "au-burger-the-lot",
+          "title": "Aussie Burger „With the Lot“",
+          "local": "",
+          "type": "main",
+          "desc": "Saftiger Rindfleischburger mit allem: Spiegelei, Speck, Käse, Ananas und – ganz australisch – Roter Bete.",
+          "time": 35,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Grill",
+            "Fleisch",
+            "Streetfood"
+          ],
+          "ingredients": [
+            {
+              "key": "rinderhack",
+              "amount": 300,
+              "unit": "g"
+            },
+            {
+              "key": "burgerbroetchen",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "rote-bete",
+              "amount": 4,
+              "unit": "Scheibe",
+              "note": "vorgegart oder eingelegt"
+            },
+            {
+              "key": "ananas",
+              "amount": 2,
+              "unit": "Scheibe",
+              "note": "frisch oder aus der Dose"
+            },
+            {
+              "key": "ei",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "speck",
+              "amount": 4,
+              "unit": "Scheibe",
+              "note": "Frühstücksspeck in Scheiben"
+            },
+            {
+              "key": "cheddar",
+              "amount": 2,
+              "unit": "Scheibe"
+            },
+            {
+              "key": "eisbergsalat",
+              "amount": 2,
+              "unit": "Blatt"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "zwiebel",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "in Ringen"
+            },
+            {
+              "key": "ketchup",
+              "amount": 2,
+              "unit": "EL"
+            },
+            {
+              "key": "pflanzenoel",
+              "amount": 1,
+              "unit": "EL"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Hackfleisch mit Salz und Pfeffer leicht verkneten und zu 2 flachen Patties formen, etwas größer als die Brötchen, mit einer Daumenmulde in der Mitte.",
+            "Grillpfanne oder Grill stark erhitzen und leicht ölen. Speck knusprig braten, Zwiebelringe und Ananasscheiben je 3 Minuten mitgrillen, bis sie Röststreifen haben. Warm halten.",
+            "Patties je Seite 3–4 Minuten grillen. In der letzten Minute Cheddar auflegen und schmelzen lassen.",
+            "Gleichzeitig in einer Pfanne zwei Spiegeleier braten, das Eigelb darf noch flüssig sein. Brötchen aufgeschnitten kurz anrösten.",
+            "Burger schichten: Brötchenunterseite, Ketchup, Salat, Tomatenscheiben, Patty mit Käse, Rote Bete, Ananas, Speck, Zwiebeln, Spiegelei, Deckel."
+          ],
+          "tip": "Rote Bete gut auf Küchenpapier abtropfen lassen, sonst färbt sie das Brötchen pink.",
+          "substitutes": [
+            "Burgerbrötchen → Brioche- oder Laugenbrötchen"
+          ]
+        },
+        {
+          "id": "au-lamingtons",
+          "title": "Lamingtons",
+          "local": "",
+          "type": "dessert",
+          "desc": "Fluffige Biskuitwürfel, in Schokoladenglasur getaucht und in Kokosraspeln gewälzt – Australiens Kuchenklassiker (9 Stück).",
+          "time": 120,
+          "active": 45,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Backen",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "ei",
+              "amount": 3,
+              "unit": "Stk",
+              "group": "Biskuit"
+            },
+            {
+              "key": "zucker",
+              "amount": 100,
+              "unit": "g",
+              "group": "Biskuit"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck",
+              "group": "Biskuit"
+            },
+            {
+              "key": "mehl",
+              "amount": 100,
+              "unit": "g",
+              "group": "Biskuit"
+            },
+            {
+              "key": "backpulver",
+              "amount": 1,
+              "unit": "TL",
+              "group": "Biskuit"
+            },
+            {
+              "key": "butter",
+              "amount": 55,
+              "unit": "g",
+              "group": "Biskuit",
+              "note": "40 g geschmolzen für den Teig, 15 g für die Glasur"
+            },
+            {
+              "key": "puderzucker",
+              "amount": 200,
+              "unit": "g",
+              "group": "Glasur"
+            },
+            {
+              "key": "kakao",
+              "amount": 3,
+              "unit": "EL",
+              "group": "Glasur"
+            },
+            {
+              "key": "milch",
+              "amount": 80,
+              "unit": "ml",
+              "group": "Glasur"
+            },
+            {
+              "key": "kokosraspeln",
+              "amount": 100,
+              "unit": "g",
+              "group": "Glasur"
+            }
+          ],
+          "steps": [
+            "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine quadratische Form (20 × 20 cm) mit Backpapier auslegen.",
+            "Eier mit Zucker und Vanillezucker mit dem Handrührgerät 8 Minuten zu einer hellen, sehr dicken Creme aufschlagen.",
+            "Mehl und Backpulver darübersieben und vorsichtig unterheben, dann 40 g geschmolzene, abgekühlte Butter unterziehen.",
+            "Teig in die Form füllen und 20–22 Minuten backen (Stäbchenprobe). Vollständig abkühlen lassen, dann 30 Minuten ins Gefrierfach stellen – so krümelt er beim Tauchen nicht.",
+            "Für die Glasur Milch mit 15 g Butter erhitzen, Puderzucker und Kakao einsieben und glatt rühren. Die Glasur soll flüssig sein, bei Bedarf 1 EL heißes Wasser zugeben.",
+            "Kuchen in 9 Würfel schneiden. Jeden Würfel mit zwei Gabeln kurz in die Glasur tauchen, abtropfen lassen und sofort in Kokosraspeln wälzen.",
+            "Auf einem Gitter 30 Minuten fest werden lassen."
+          ],
+          "tip": "Biskuit vom Vortag lässt sich am besten tauchen. Aufgeschnitten mit Himbeermarmelade und Sahne gefüllt werden sie noch festlicher.",
+          "substitutes": []
+        }
+      ]
+    },
+    {
+      "id": "NZ",
+      "name": "Neuseeland",
+      "flag": "🇳🇿",
+      "region": "Ozeanien",
+      "intro": "Neuseelands Küche verbindet britische Hausmannskost mit Māori-Traditionen und hervorragenden Zutaten: Lamm von den Weiden, Grünlippmuscheln, Fisch und Kumara, die rote Süßkartoffel. Das traditionelle Māori-Hāngi, bei dem Fleisch und Gemüse stundenlang in einer Erdgrube auf heißen Steinen garen, ist zu Hause kaum machbar – der sonntägliche Lammbraten mit Ofengemüse kommt dem Gefühl aber nahe. Fish and Chips sind auch hier beliebt – das Rezept findest du bei Großbritannien.",
+      "recipes": [
+        {
+          "id": "nz-roast-lamb",
+          "title": "Lammbraten mit Kumara und Minzsauce",
+          "local": "Sunday Roast Lamb",
+          "type": "main",
+          "desc": "Mit Knoblauch und Rosmarin gespickte Lammkeule auf einem Bett aus Süßkartoffeln, Kartoffeln und Kürbis, dazu frische Minzsauce und Erbsen.",
+          "time": 130,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": [
+            "Ofen",
+            "Fleisch",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "lammschulter",
+              "amount": 1000,
+              "unit": "g",
+              "note": "Lammkeule mit Knochen, ca. 1 kg – Reste ergeben tolle Sandwiches"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 4,
+              "unit": "Zehe",
+              "note": "in Stiften"
+            },
+            {
+              "key": "rosmarin",
+              "amount": 3,
+              "unit": "Zweig"
+            },
+            {
+              "key": "olivenoel",
+              "amount": 3,
+              "unit": "EL"
+            },
+            {
+              "key": "suesskartoffel",
+              "amount": 400,
+              "unit": "g",
+              "note": "die neuseeländische Kumara"
+            },
+            {
+              "key": "kartoffel",
+              "amount": 300,
+              "unit": "g"
+            },
+            {
+              "key": "kuerbis",
+              "amount": 300,
+              "unit": "g"
+            },
+            {
+              "key": "erbsen-tk",
+              "amount": 200,
+              "unit": "g"
+            },
+            {
+              "key": "minze",
+              "amount": 1,
+              "unit": "Bund",
+              "group": "Minzsauce"
+            },
+            {
+              "key": "zucker",
+              "amount": 1,
+              "unit": "EL",
+              "group": "Minzsauce"
+            },
+            {
+              "key": "weissweinessig",
+              "amount": 3,
+              "unit": "EL",
+              "group": "Minzsauce"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Lamm 30 Minuten vor dem Braten aus dem Kühlschrank nehmen. Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+            "Mit einem spitzen Messer rundum ca. 12 kleine Taschen ins Fleisch stechen und mit Knoblauchstiften und Rosmarinnadeln spicken. Mit 1 EL Öl einreiben, kräftig salzen und pfeffern.",
+            "Süßkartoffeln, Kartoffeln und Kürbis schälen bzw. entkernen, in 4 cm Stücke schneiden, mit restlichem Öl, Salz und den übrigen Rosmarinzweigen in einem Bräter mischen.",
+            "Lamm auf das Gemüse legen und 15 Minuten braten, dann die Temperatur auf 170 °C reduzieren und weitere 50–60 Minuten braten, bis ein Fleischthermometer 58–60 °C (rosa) anzeigt. Gemüse zwischendurch einmal wenden.",
+            "Lamm in Alufolie gewickelt 15 Minuten ruhen lassen, Gemüse solange im Ofen weiterrösten.",
+            "Für die Minzsauce Minzblätter fein hacken, mit Zucker, einer Prise Salz und 2 EL kochendem Wasser verrühren, dann Essig zugeben und 10 Minuten ziehen lassen.",
+            "Erbsen 3 Minuten in Salzwasser kochen. Lamm aufschneiden und mit Gemüse, Erbsen und Minzsauce servieren."
+          ],
+          "tip": "Die 30 Minuten Temperieren und 15 Minuten Ruhezeit sind eingerechnet. Aus dem Bratensatz mit etwas Brühe und Mehl lässt sich schnell eine Gravy kochen.",
+          "substitutes": [
+            "Kumara → normale orange Süßkartoffel",
+            "Lammkeule mit Knochen → 600 g Lammkeule ohne Knochen (Garzeit ca. 40 Minuten bei 170 °C)"
+          ]
+        },
+        {
+          "id": "nz-bacon-egg-pie",
+          "title": "Bacon and Egg Pie",
+          "local": "",
+          "type": "main",
+          "desc": "Der Kiwi-Klassiker für Picknick und Familienessen: Blätterteig, gefüllt mit Speck, Erbsen und ganzen Eiern, die beim Backen sanft stocken.",
+          "time": 65,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Ofen",
+            "Teig"
+          ],
+          "ingredients": [
+            {
+              "key": "blaetterteig",
+              "amount": 2,
+              "unit": "Stk",
+              "note": "2 Rollen (je ca. 275 g)"
+            },
+            {
+              "key": "speck",
+              "amount": 150,
+              "unit": "g",
+              "note": "Bacon-Scheiben, grob geschnitten"
+            },
+            {
+              "key": "ei",
+              "amount": 7,
+              "unit": "Stk",
+              "note": "6 für die Füllung, 1 zum Bestreichen"
+            },
+            {
+              "key": "erbsen-tk",
+              "amount": 100,
+              "unit": "g"
+            },
+            {
+              "key": "fruehlingszwiebel",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "tomate",
+              "amount": 1,
+              "unit": "Stk",
+              "note": "in Scheiben"
+            },
+            {
+              "key": "milch",
+              "amount": 50,
+              "unit": "ml"
+            },
+            {
+              "key": "petersilie",
+              "amount": 0.5,
+              "unit": "Bund"
+            },
+            {
+              "key": "salz",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            },
+            {
+              "key": "ketchup",
+              "amount": null,
+              "unit": "",
+              "note": "zum Servieren – in NZ „Tomato Sauce“"
+            }
+          ],
+          "steps": [
+            "Ofen auf 200 °C Ober-/Unterhitze vorheizen, Blätterteig 10 Minuten vorher aus dem Kühlschrank nehmen.",
+            "Eine Tarte- oder Springform (ca. 22–24 cm) mit einer Teigrolle auslegen, überstehenden Rand hängen lassen. Boden mehrfach mit der Gabel einstechen.",
+            "Speck in einer Pfanne ohne Fett 3–4 Minuten anbraten, auf Küchenpapier abtropfen lassen. Frühlingszwiebeln in Ringe schneiden, Petersilie hacken.",
+            "Speck, Erbsen, Frühlingszwiebeln und Petersilie auf dem Teigboden verteilen. 6 Eier einzeln daraufschlagen, nicht verrühren – nur das Eigelb leicht anstechen. Milch darübergießen, salzen und pfeffern, Tomatenscheiben auflegen.",
+            "Mit der zweiten Teigrolle abdecken, Ränder fest zusammendrücken und überstehenden Teig abschneiden. Das letzte Ei verquirlen, Deckel bestreichen und 2–3 kleine Löcher einstechen.",
+            "Im unteren Drittel 35–40 Minuten goldbraun backen. 10 Minuten ruhen lassen, dann anschneiden."
+          ],
+          "tip": "Schmeckt warm und kalt – Reste sind das perfekte Mittagessen am nächsten Tag. Dazu einen grünen Salat.",
+          "substitutes": []
+        },
+        {
+          "id": "nz-green-lipped-mussels",
+          "title": "Grünlippmuscheln in Weißwein-Knoblauch-Sud",
+          "local": "Kuku / Green-Lipped Mussels",
+          "type": "main",
+          "desc": "Neuseelands berühmte Muscheln, gedämpft in Weißwein mit Knoblauch, Chili und Butter – mit Brot zum Auftunken.",
+          "time": 30,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": [
+            "Meeresfrüchte",
+            "schnell"
+          ],
+          "ingredients": [
+            {
+              "key": "muscheln",
+              "amount": 1000,
+              "unit": "g",
+              "note": "Grünlippmuscheln (TK, Asia- oder Fischtheke) oder Miesmuscheln"
+            },
+            {
+              "key": "weisswein",
+              "amount": 150,
+              "unit": "ml",
+              "note": "ideal neuseeländischer Sauvignon Blanc"
+            },
+            {
+              "key": "schalotte",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "knoblauch",
+              "amount": 3,
+              "unit": "Zehe"
+            },
+            {
+              "key": "chili-rot",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "butter",
+              "amount": 30,
+              "unit": "g"
+            },
+            {
+              "key": "petersilie",
+              "amount": 0.5,
+              "unit": "Bund"
+            },
+            {
+              "key": "zitrone",
+              "amount": 0.5,
+              "unit": "Stk"
+            },
+            {
+              "key": "baguette",
+              "amount": 1,
+              "unit": "Stk"
+            },
+            {
+              "key": "pfeffer",
+              "amount": null,
+              "unit": ""
+            }
+          ],
+          "steps": [
+            "Frische Muscheln unter kaltem Wasser abbürsten, Bärte entfernen. Geöffnete Muscheln, die sich beim Antippen nicht schließen, wegwerfen.",
+            "Schalotten und Knoblauch fein hacken, Chili in Ringe schneiden, Petersilie hacken.",
+            "Die Hälfte der Butter in einem großen Topf schmelzen, Schalotten, Knoblauch und Chili 2–3 Minuten glasig dünsten.",
+            "Wein angießen und aufkochen. Muscheln zugeben, Deckel auflegen und 5–6 Minuten bei hoher Hitze dämpfen, dabei den Topf zweimal schwenken, bis sich die Muscheln geöffnet haben. Geschlossene Muscheln aussortieren.",
+            "Restliche Butter, Petersilie, Zitronensaft und Pfeffer unterschwenken und sofort mit Baguette servieren."
+          ],
+          "tip": "TK-Grünlippmuscheln (halbschalig) sind meist vorgegart: Dann nur 3–4 Minuten im Sud erhitzen, sonst werden sie zäh.",
+          "substitutes": [
+            "Grünlippmuscheln → Miesmuscheln",
+            "Baguette → anderes knuspriges Weißbrot"
+          ]
+        },
+        {
+          "id": "nz-pavlova",
+          "title": "Pavlova",
+          "local": "",
+          "type": "dessert",
+          "desc": "Baiser mit knuspriger Kruste und marshmallowweichem Kern, getoppt mit Sahne, Kiwi und Beeren – Neuseelands (und Australiens) liebstes Festdessert.",
+          "time": 180,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": [
+            "vegetarisch",
+            "Backen",
+            "festlich"
+          ],
+          "ingredients": [
+            {
+              "key": "ei",
+              "amount": 3,
+              "unit": "Stk",
+              "note": "nur Eiweiß, zimmerwarm"
+            },
+            {
+              "key": "zucker",
+              "amount": 180,
+              "unit": "g",
+              "note": "möglichst feiner Zucker"
+            },
+            {
+              "key": "speisestaerke",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "weissweinessig",
+              "amount": 1,
+              "unit": "TL"
+            },
+            {
+              "key": "vanillezucker",
+              "amount": 1,
+              "unit": "Pck"
+            },
+            {
+              "key": "salz",
+              "amount": 1,
+              "unit": "Prise"
+            },
+            {
+              "key": "sahne",
+              "amount": 200,
+              "unit": "ml"
+            },
+            {
+              "key": "kiwi",
+              "amount": 2,
+              "unit": "Stk"
+            },
+            {
+              "key": "beeren",
+              "amount": 150,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "Backofen auf 120 °C Ober-/Unterhitze vorheizen. Auf Backpapier einen Kreis von 18 cm vorzeichnen und das Papier umgedreht aufs Blech legen.",
+            "Eiweiß mit Salz in einer fettfreien Schüssel steif schlagen. Zucker löffelweise einrieseln lassen und weitere 8–10 Minuten schlagen, bis der Eischnee fest und glänzend ist und sich zwischen den Fingern kein Zucker mehr spüren lässt.",
+            "Speisestärke, Essig und Vanillezucker vorsichtig unterheben.",
+            "Masse auf den Kreis streichen, Rand etwas höher formen als die Mitte.",
+            "75 Minuten backen, dann den Ofen ausschalten und die Pavlova bei leicht geöffneter Tür (Holzlöffel einklemmen) mindestens 1 Stunde abkühlen lassen.",
+            "Kurz vor dem Servieren Sahne steif schlagen, auf die Pavlova streichen und mit Kiwischeiben und Beeren belegen."
+          ],
+          "tip": "Erst unmittelbar vor dem Servieren belegen, sonst wird das Baiser weich. Mit Passionsfruchtmark beträufelt schmeckt sie wie in Neuseeland. Die übrigen Eigelbe eignen sich für den Watalappan oder eine Carbonara.",
+          "substitutes": [
+            "Feiner Zucker → normalen Zucker kurz im Mixer feiner mahlen"
+          ]
+        }
+      ]
+    }
+  ],
+  "newIngredients": {
+    "curryblaetter": [
+      "Curryblätter",
+      "asia",
+      "vorrat"
+    ],
+    "asafoetida": [
+      "Asafoetida (Asant)",
+      "gewuerze",
+      "vorrat"
+    ],
+    "fenchelsaat": [
+      "Fenchelsaat",
+      "gewuerze",
+      "vorrat"
+    ],
+    "burgerbroetchen": [
+      "Burgerbrötchen",
+      "brot",
+      "frisch"
+    ],
+    "kiwi": [
+      "Kiwi",
+      "gemuese",
+      "frisch"
+    ]
+  }
+}

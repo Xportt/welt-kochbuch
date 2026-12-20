@@ -1,0 +1,993 @@
+{
+  "countries": [
+    {
+      "id": "ET",
+      "name": "Äthiopien",
+      "flag": "🇪🇹",
+      "region": "Afrika",
+      "intro": "Die äthiopische Küche dreht sich um Injera, ein säuerliches, schwammiges Fladenbrot aus Teff, auf dem würzige Eintöpfe (Wat) serviert und mit den Händen gegessen werden. Prägend sind die Gewürzmischung Berbere und die gewürzte Butter Niter Kibbeh. Durch die vielen orthodoxen Fastentage gibt es eine besonders reiche vegane Tradition. Süße Desserts spielen kaum eine Rolle – stattdessen gibt es Honigbrot und zum Abschluss die berühmte Kaffeezeremonie.",
+      "recipes": [
+        {
+          "id": "et-doro-wat",
+          "title": "Doro Wat",
+          "local": "ዶሮ ወጥ",
+          "type": "main",
+          "desc": "Äthiopiens Nationalgericht: Hähnchen in einer tiefroten, langsam geschmorten Zwiebel-Berbere-Sauce mit hartgekochten Eiern – scharf, würzig und unglaublich aromatisch.",
+          "time": 105,
+          "active": 40,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Eintopf", "Geflügel", "scharf", "festlich"],
+          "ingredients": [
+            { "key": "haehnchenkeule", "amount": 4, "unit": "Stk", "note": "Unterschenkel oder 2 ganze Keulen, ca. 700 g, Haut entfernt" },
+            { "key": "zitrone", "amount": 1, "unit": "Stk", "note": "Saft" },
+            { "key": "rote-zwiebel", "amount": 4, "unit": "Stk", "note": "ca. 500 g, sehr fein gehackt" },
+            { "key": "berbere", "amount": 3, "unit": "EL" },
+            { "key": "butter", "amount": 60, "unit": "g", "group": "Für die Gewürzbutter (Niter Kibbeh)" },
+            { "key": "kardamom", "amount": 2, "unit": "Stk", "note": "angedrückt", "group": "Für die Gewürzbutter (Niter Kibbeh)" },
+            { "key": "bockshornklee", "amount": 0.5, "unit": "TL", "group": "Für die Gewürzbutter (Niter Kibbeh)" },
+            { "key": "kreuzkuemmel", "amount": 0.5, "unit": "TL", "group": "Für die Gewürzbutter (Niter Kibbeh)" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "note": "fein gehackt" },
+            { "key": "ingwer", "amount": 3, "unit": "cm", "note": "fein gerieben" },
+            { "key": "tomatenmark", "amount": 1, "unit": "EL" },
+            { "key": "huehnerbruehe", "amount": 300, "unit": "ml" },
+            { "key": "ei", "amount": 2, "unit": "Stk", "note": "hartgekocht und geschält" },
+            { "key": "injera", "amount": 4, "unit": "Stk", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Hähnchen mit Zitronensaft und 1 TL Salz einreiben und beiseitestellen.",
+            "Für die Gewürzbutter Butter in einem kleinen Topf schmelzen, Kardamom, Bockshornklee und Kreuzkümmel zugeben und 5 Minuten bei kleiner Hitze ziehen lassen; Kardamomkapseln entfernen.",
+            "Zwiebeln ohne Fett in einem breiten Schmortopf bei mittlerer Hitze 15–20 Minuten unter Rühren trocken anschwitzen, bis sie weich und goldbraun sind. Brennen sie an, einen Schuss Wasser zugeben.",
+            "Gewürzbutter und Berbere zu den Zwiebeln geben und 5 Minuten unter Rühren rösten. Knoblauch, Ingwer und Tomatenmark 2 Minuten mitrösten.",
+            "Hähnchen in die Sauce legen, rundum wenden, Brühe angießen und zugedeckt bei kleiner Hitze 45 Minuten schmoren, gelegentlich wenden. Die Sauce soll dick und glänzend werden.",
+            "Eier rundum mehrmals flach einritzen, in die Sauce legen und weitere 10 Minuten mitziehen lassen.",
+            "Mit Salz abschmecken und auf Injera servieren."
+          ],
+          "tip": "Traditionell gibt es dazu Ayib (milder Frischkäse) – ein Klecks Ricotta oder Hüttenkäse mildert die Schärfe. Doro Wat schmeckt am nächsten Tag noch besser.",
+          "substitutes": [
+            "Berbere → Afro-Laden oder online; selbst gemischt: 2 EL Paprika edelsüß, 1 TL Cayennepfeffer, je ½ TL Ingwer, Koriander, Bockshornklee, Kardamom, Zimt und eine Prise Nelken",
+            "Injera → frisch im Afro-/Eritrea-Laden (oft auch tiefgekühlt); ersatzweise dünne Pfannkuchen aus halb Buchweizen-, halb Weizenmehl mit Sprudelwasser oder Fladenbrot",
+            "Gewürzbutter → Ghee oder Butterschmalz"
+          ]
+        },
+        {
+          "id": "et-misir-wat",
+          "title": "Misir Wat",
+          "local": "ምስር ወጥ",
+          "type": "main",
+          "desc": "Samtiger roter Linseneintopf mit Berbere – der vegane Klassiker der Fastenzeit und fester Bestandteil jeder äthiopischen Platte.",
+          "time": 45,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegan", "Eintopf", "scharf"],
+          "ingredients": [
+            { "key": "rote-linsen", "amount": 200, "unit": "g" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk", "note": "sehr fein gehackt" },
+            { "key": "pflanzenoel", "amount": 4, "unit": "EL" },
+            { "key": "berbere", "amount": 2, "unit": "EL" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "note": "fein gehackt" },
+            { "key": "ingwer", "amount": 2, "unit": "cm", "note": "fein gerieben" },
+            { "key": "tomatenmark", "amount": 1, "unit": "EL" },
+            { "key": "gemuesebruehe", "amount": 700, "unit": "ml" },
+            { "key": "injera", "amount": 4, "unit": "Stk", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Linsen in einem Sieb gründlich waschen, bis das Wasser klar abläuft.",
+            "Zwiebeln ohne Fett in einem Topf bei mittlerer Hitze 8–10 Minuten trocken anschwitzen, bis sie weich und leicht gebräunt sind.",
+            "Öl und Berbere zugeben und 2–3 Minuten unter Rühren rösten. Knoblauch, Ingwer und Tomatenmark 1 Minute mitrösten.",
+            "Linsen und 500 ml Brühe zugeben, aufkochen und offen bei kleiner Hitze 20–25 Minuten köcheln lassen, dabei oft umrühren.",
+            "Nach und nach restliche Brühe zugeben, bis ein dicker, cremiger Eintopf entsteht. Die Linsen dürfen komplett zerfallen.",
+            "Mit Salz abschmecken und auf Injera servieren."
+          ],
+          "tip": "Mit Doro Wat oder etwas Gomen (gedünsteter Grünkohl mit Knoblauch) entsteht eine typische Beyaynetu-Platte.",
+          "substitutes": [
+            "Berbere → selbst gemischt: 2 EL Paprika edelsüß, 1 TL Cayennepfeffer, je ½ TL Ingwer, Koriander, Bockshornklee, Kardamom, Zimt und eine Prise Nelken",
+            "Injera → Fladenbrot oder Basmatireis"
+          ]
+        },
+        {
+          "id": "et-tibs",
+          "title": "Tibs",
+          "local": "ጥብስ",
+          "type": "main",
+          "desc": "Kurz gebratene Rindfleischwürfel mit Zwiebeln, grüner Chili und Rosmarin in Gewürzbutter – Äthiopiens beliebtestes Festtags- und Gastgericht, in Minuten fertig.",
+          "time": 25,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Fleisch", "Pfanne", "schnell"],
+          "ingredients": [
+            { "key": "rinderhuefte-duenn", "amount": 400, "unit": "g", "note": "in 2 cm große Würfel geschnitten" },
+            { "key": "butter", "amount": 30, "unit": "g", "note": "oder Ghee" },
+            { "key": "pflanzenoel", "amount": 1, "unit": "EL" },
+            { "key": "rote-zwiebel", "amount": 1, "unit": "Stk", "note": "in Spalten" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gehackt" },
+            { "key": "chili-gruen", "amount": 2, "unit": "Stk", "note": "längs halbiert" },
+            { "key": "tomate", "amount": 1, "unit": "Stk", "note": "gewürfelt" },
+            { "key": "rosmarin", "amount": 1, "unit": "Zweig" },
+            { "key": "berbere", "amount": 1, "unit": "TL", "note": "optional" },
+            { "key": "injera", "amount": 4, "unit": "Stk", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Fleisch trocken tupfen. Öl in einer großen Pfanne sehr heiß werden lassen.",
+            "Fleisch in einer Lage 2–3 Minuten scharf anbraten, ohne zu rühren, dann wenden und 1 Minute weiterbraten. Herausnehmen.",
+            "Hitze auf mittel reduzieren, Butter in die Pfanne geben, Zwiebel 3 Minuten anbraten.",
+            "Knoblauch, Chili, Rosmarin und Berbere zugeben und 1 Minute braten.",
+            "Tomate zugeben und 2 Minuten schmoren, bis sie leicht zerfällt.",
+            "Fleisch samt Saft zurück in die Pfanne geben, 1–2 Minuten durchschwenken, mit Salz und Pfeffer würzen. Sofort mit Injera servieren."
+          ],
+          "tip": "In Äthiopien kommt Tibs oft brutzelnd in einer Tonschale auf den Tisch – eine vorgewärmte Gusseisenpfanne macht den gleichen Effekt. Dazu Mitmita (scharfes Chilipulver) zum Dippen reichen.",
+          "substitutes": [
+            "Rindfleisch → Lammfleisch aus der Keule",
+            "Injera → Fladenbrot"
+          ]
+        },
+        {
+          "id": "et-honigbrot",
+          "title": "Äthiopisches Honig-Milch-Brot",
+          "local": "የማር እና የወተት ዳቦ (Yemarina Yewotet Dabo)",
+          "type": "dessert",
+          "desc": "Weiches, leicht süßes Hefebrot mit Honig, Koriander und Kardamom – wird in Äthiopien zu Festen und zum Kaffee gereicht.",
+          "time": 150,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": ["vegetarisch", "Backen", "Teig"],
+          "ingredients": [
+            { "key": "mehl", "amount": 400, "unit": "g" },
+            { "key": "trockenhefe", "amount": 1, "unit": "Pck", "note": "7 g" },
+            { "key": "milch", "amount": 200, "unit": "ml", "note": "lauwarm" },
+            { "key": "honig", "amount": 4, "unit": "EL" },
+            { "key": "ei", "amount": 1, "unit": "Stk" },
+            { "key": "butter", "amount": 50, "unit": "g", "note": "geschmolzen" },
+            { "key": "koriander-gemahlen", "amount": 1, "unit": "TL" },
+            { "key": "kardamom", "amount": 4, "unit": "Stk", "note": "Samen fein gemörsert" },
+            { "key": "salz", "amount": 1, "unit": "TL" }
+          ],
+          "steps": [
+            "Milch, Honig und Hefe verrühren und 10 Minuten stehen lassen, bis es schäumt.",
+            "Mehl, Salz, Koriander und Kardamom in einer Schüssel mischen. Hefemilch, Ei und geschmolzene Butter zugeben und 8–10 Minuten zu einem glatten, weichen Teig kneten.",
+            "Teig abgedeckt an einem warmen Ort 60 Minuten gehen lassen, bis er sich verdoppelt hat.",
+            "Teig kurz durchkneten, zu einem runden Laib formen und in eine gefettete Springform (24 cm) legen. Weitere 30 Minuten gehen lassen. Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+            "Oberfläche mit Messer leicht kreuzweise einritzen und 30–35 Minuten goldbraun backen. Das Brot klingt hohl, wenn man auf die Unterseite klopft.",
+            "Etwas abkühlen lassen und lauwarm mit Butter und Honig servieren."
+          ],
+          "tip": "Die Gehzeit (insgesamt 90 Minuten) ist in der Gesamtzeit enthalten. Passt perfekt zu einem starken Kaffee – Äthiopien ist das Ursprungsland des Kaffees.",
+          "substitutes": []
+        }
+      ]
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "flag": "🇳🇬",
+      "region": "Afrika",
+      "intro": "Nigerias Küche ist kräftig, scharf und herzhaft: Tomaten, Paprika und Scotch-Bonnet-Chilis bilden die Basis vieler Saucen, rotes Palmöl gibt Farbe und Geschmack. Zu Suppen wie Egusi isst man „Swallows“ wie Pounded Yam oder Fufu, die man mit den Fingern formt und eintunkt. Um das beste Jollof Rice liefert sich Nigeria seit Jahren einen leidenschaftlichen Wettstreit mit Ghana.",
+      "recipes": [
+        {
+          "id": "ng-jollof-rice",
+          "title": "Jollof Rice",
+          "local": "",
+          "type": "main",
+          "desc": "Rauchig-würziger Reis, in einer pürierten Tomaten-Paprika-Chili-Sauce gegart – Westafrikas berühmtestes Partygericht.",
+          "time": 60,
+          "active": 25,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Reis", "scharf"],
+          "ingredients": [
+            { "key": "tomate", "amount": 3, "unit": "Stk", "group": "Für die Sauce" },
+            { "key": "paprika-rot", "amount": 1, "unit": "Stk", "group": "Für die Sauce" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "group": "Für die Sauce" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "am besten Scotch Bonnet/Habanero, nach Geschmack", "group": "Für die Sauce" },
+            { "key": "reis-langkorn", "amount": 200, "unit": "g", "note": "am besten Parboiled-Reis" },
+            { "key": "pflanzenoel", "amount": 4, "unit": "EL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "in feinen Ringen" },
+            { "key": "tomatenmark", "amount": 2, "unit": "EL" },
+            { "key": "currypulver", "amount": 1, "unit": "TL" },
+            { "key": "thymian-getrocknet", "amount": 1, "unit": "TL" },
+            { "key": "lorbeer", "amount": 2, "unit": "Blatt" },
+            { "key": "huehnerbruehe", "amount": 300, "unit": "ml" },
+            { "key": "butter", "amount": 1, "unit": "EL" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Tomaten, Paprika, 1 Zwiebel und Chili grob schneiden und mit dem Pürierstab fein pürieren.",
+            "Reis in einem Sieb waschen, bis das Wasser klar ist, und abtropfen lassen.",
+            "Öl in einem schweren Topf erhitzen, Zwiebelringe 3 Minuten anbraten. Tomatenmark zugeben und 3 Minuten rösten, bis es dunkler wird.",
+            "Püree, Curry, Thymian und Lorbeer zugeben und offen 15 Minuten einkochen, bis die Sauce dick ist und sich das Öl absetzt.",
+            "Brühe und Reis einrühren, mit Salz kräftig abschmecken, aufkochen. Topf mit Alufolie und Deckel fest verschließen.",
+            "Bei kleinster Hitze 25–30 Minuten garen, ohne umzurühren. Butter unterheben und 5 Minuten ruhen lassen."
+          ],
+          "tip": "Ein leicht angesetzter Boden („Party Rice“-Aroma) ist erwünscht – nicht umrühren! Dazu passen gebratene Kochbananen und gebratenes Hähnchen.",
+          "substitutes": [
+            "Scotch Bonnet → Habanero (Afro-/Asia-Laden) oder 1–2 rote Chilischoten",
+            "Frische Tomaten → ½ Dose gehackte Tomaten"
+          ]
+        },
+        {
+          "id": "ng-egusi",
+          "title": "Egusi-Suppe",
+          "local": "Egusi Soup",
+          "type": "main",
+          "desc": "Dicke, nussige Suppe aus gemahlenen Melonenkernen mit Rindfleisch, Spinat und Palmöl – Nigerias beliebteste Suppe zu Fufu oder Pounded Yam.",
+          "time": 90,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Eintopf", "Fleisch", "scharf"],
+          "ingredients": [
+            { "key": "rindergulasch", "amount": 300, "unit": "g", "note": "in 3 cm großen Stücken" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk" },
+            { "key": "rinderbruehe", "amount": 600, "unit": "ml" },
+            { "key": "egusi", "amount": 100, "unit": "g", "note": "gemahlen" },
+            { "key": "palmoel", "amount": 4, "unit": "EL" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "am besten Scotch Bonnet, fein gehackt" },
+            { "key": "garnelen-getrocknet", "amount": 2, "unit": "EL", "note": "fein gemahlen" },
+            { "key": "spinat", "amount": 200, "unit": "g", "note": "grob gehackt" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Rindfleisch mit 1 gehackten Zwiebel, Salz und Brühe aufkochen und zugedeckt 45 Minuten köcheln, bis es weich ist.",
+            "Egusi mit 4–5 EL Wasser zu einer dicken Paste verrühren. Zweite Zwiebel fein hacken.",
+            "Palmöl in einem Topf bei mittlerer Hitze erwärmen (nicht rauchen lassen), Zwiebel 3 Minuten anbraten.",
+            "Egusi-Paste in kleinen Klecksen ins Öl geben und 5 Minuten braten, ohne viel zu rühren, sodass sich kleine Klümpchen bilden.",
+            "Fleisch mit Brühe, Chili und gemahlenen Garnelen zugeben, umrühren und 15 Minuten bei kleiner Hitze köcheln. Ist es zu dick, etwas Wasser zugeben.",
+            "Spinat unterheben und 3 Minuten mitgaren. Mit Salz abschmecken."
+          ],
+          "tip": "Klassisch mit Pounded Yam, Fufu oder Eba (aus Garri) – Fufu-Mehl gibt es im Afro-Laden. Ersatzweise mit Reis oder festem Kartoffelpüree servieren.",
+          "substitutes": [
+            "Egusi → Afro-Laden; ersatzweise geschälte Kürbiskerne, fein gemahlen",
+            "Palmöl → Afro-Laden; ersatzweise Pflanzenöl mit 1 TL Paprika edelsüß",
+            "Getrocknete Garnelen (Crayfish) → Asia-Laden oder 1 TL Fischsauce",
+            "Spinat → Bitterleaf oder Ugu (Afro-Laden, TK)"
+          ]
+        },
+        {
+          "id": "ng-suya",
+          "title": "Suya",
+          "local": "",
+          "type": "main",
+          "desc": "Hauchdünne Rindfleischspieße mit scharfer Erdnuss-Gewürzmischung (Yaji) – Nigerias legendäres Streetfood aus dem Haussa-Norden.",
+          "time": 60,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Grill", "Streetfood", "Fleisch", "scharf"],
+          "ingredients": [
+            { "key": "rindersteak", "amount": 400, "unit": "g", "note": "Hüfte, angefroren in 3 mm dünne Streifen geschnitten" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL" },
+            { "key": "erdnuesse", "amount": 50, "unit": "g", "group": "Für das Yaji-Gewürz" },
+            { "key": "ingwer-gemahlen", "amount": 1, "unit": "TL", "group": "Für das Yaji-Gewürz" },
+            { "key": "paprika-edelsuess", "amount": 1, "unit": "TL", "group": "Für das Yaji-Gewürz" },
+            { "key": "cayennepfeffer", "amount": 1, "unit": "TL", "note": "nach Geschmack", "group": "Für das Yaji-Gewürz" },
+            { "key": "gemuesebruehe", "amount": 1, "unit": "TL", "note": "Pulver", "group": "Für das Yaji-Gewürz" },
+            { "key": "salz", "amount": 0.5, "unit": "TL", "group": "Für das Yaji-Gewürz" },
+            { "key": "rote-zwiebel", "amount": 1, "unit": "Stk", "note": "in dünnen Ringen", "group": "Zum Servieren" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "note": "in Scheiben", "group": "Zum Servieren" },
+            { "key": "gurke", "amount": 0.5, "unit": "Stk", "note": "in Scheiben", "group": "Zum Servieren" }
+          ],
+          "steps": [
+            "Holzspieße 30 Minuten in Wasser einweichen.",
+            "Erdnüsse im Zerkleinerer oder Mörser fein mahlen (nicht zu Mus verarbeiten) und mit den übrigen Yaji-Zutaten mischen.",
+            "Fleisch mit Öl und zwei Dritteln des Yaji gründlich vermengen und 30 Minuten marinieren.",
+            "Fleisch wellenförmig auf die Spieße stecken.",
+            "Auf dem heißen Grill oder unter dem Backofengrill (250 °C, oberste Schiene) 3–4 Minuten pro Seite garen, bis die Ränder leicht knusprig sind.",
+            "Mit restlichem Yaji bestreuen und mit Zwiebeln, Tomaten und Gurke servieren."
+          ],
+          "tip": "Die Marinierzeit (30 Minuten) ist in der Gesamtzeit enthalten. Das Fleisch lässt sich angefroren viel dünner schneiden. Auch Hähnchenschenkel funktionieren gut.",
+          "substitutes": [
+            "Fertiges Suya-Gewürz (Yaji) → im Afro-Laden erhältlich",
+            "Grill → Grillpfanne, sehr heiß"
+          ]
+        },
+        {
+          "id": "ng-puff-puff",
+          "title": "Puff-Puff",
+          "local": "",
+          "type": "dessert",
+          "desc": "Fluffige, frittierte Hefebällchen mit einem Hauch Muskat – der Lieblingssnack auf jeder nigerianischen Party.",
+          "time": 90,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegan", "Snack", "Teig"],
+          "ingredients": [
+            { "key": "mehl", "amount": 250, "unit": "g" },
+            { "key": "trockenhefe", "amount": 1, "unit": "Pck", "note": "7 g" },
+            { "key": "zucker", "amount": 60, "unit": "g" },
+            { "key": "muskat", "amount": 1, "unit": "Prise", "note": "frisch gerieben" },
+            { "key": "salz", "amount": 1, "unit": "Prise" },
+            { "key": "pflanzenoel", "amount": 750, "unit": "ml", "note": "zum Frittieren" },
+            { "key": "puderzucker", "amount": null, "unit": "", "note": "optional zum Bestäuben" }
+          ],
+          "steps": [
+            "Mehl, Hefe, Zucker, Muskat und Salz mischen. 200 ml lauwarmes Wasser zugeben und 2–3 Minuten zu einem glatten, zähflüssigen Teig schlagen.",
+            "Abgedeckt an einem warmen Ort 60 Minuten gehen lassen, bis der Teig Blasen wirft und sich verdoppelt hat.",
+            "Öl in einem Topf auf 170 °C erhitzen (ein Holzlöffelstiel bildet feine Bläschen).",
+            "Teig mit der Hand oder zwei Esslöffeln portionieren und walnussgroße Kugeln ins Öl gleiten lassen.",
+            "Portionsweise 3–4 Minuten goldbraun frittieren, dabei wenden.",
+            "Auf Küchenpapier abtropfen lassen und warm, nach Wunsch mit Puderzucker, servieren."
+          ],
+          "tip": "Die Gehzeit (60 Minuten) ist in der Gesamtzeit enthalten. Ist das Öl zu heiß, bleiben die Bällchen innen roh – lieber etwas langsamer frittieren.",
+          "substitutes": []
+        }
+      ]
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "region": "Afrika",
+      "intro": "Senegal gilt als eine der feinsten Küchen Westafrikas: Fisch aus dem Atlantik, Reis, Erdnüsse und viel Zitrone und Zwiebel prägen die Gerichte. Gegessen wird gemeinsam aus einer großen Schüssel, und die Gastfreundschaft („Teranga“) ist Nationalstolz. Das Nationalgericht Thieboudienne gehört sogar zum immateriellen UNESCO-Kulturerbe.",
+      "recipes": [
+        {
+          "id": "sn-thieboudienne",
+          "title": "Thieboudienne",
+          "local": "Ceebu jën",
+          "type": "main",
+          "desc": "Senegals Nationalgericht: gefüllter Fisch und Gemüse in einer Tomatensauce geschmort, in der anschließend der Reis gart und all das Aroma aufsaugt.",
+          "time": 100,
+          "active": 45,
+          "difficulty": 3,
+          "servings": 2,
+          "tags": ["Fisch", "Reis", "festlich"],
+          "ingredients": [
+            { "key": "petersilie", "amount": 0.5, "unit": "Bund", "group": "Für die Füllung (Rof)" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "group": "Für die Füllung (Rof)" },
+            { "key": "fruehlingszwiebel", "amount": 2, "unit": "Stk", "group": "Für die Füllung (Rof)" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "group": "Für die Füllung (Rof)" },
+            { "key": "weisser-fisch", "amount": 400, "unit": "g", "note": "2 dicke Steaks mit Haut, z. B. Kabeljau, Seehecht oder Zackenbarsch" },
+            { "key": "pflanzenoel", "amount": 5, "unit": "EL" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk", "note": "fein gehackt" },
+            { "key": "tomatenmark", "amount": 3, "unit": "EL" },
+            { "key": "fischsauce", "amount": 1, "unit": "EL", "note": "statt fermentiertem Fisch (Guedj)" },
+            { "key": "karotte", "amount": 2, "unit": "Stk", "note": "längs halbiert" },
+            { "key": "weisskohl", "amount": 200, "unit": "g", "note": "1 Spalte" },
+            { "key": "aubergine", "amount": 1, "unit": "Stk", "note": "klein, geviertelt" },
+            { "key": "suesskartoffel", "amount": 1, "unit": "Stk", "note": "klein, in großen Stücken" },
+            { "key": "tamarindenpaste", "amount": 1, "unit": "TL", "note": "optional" },
+            { "key": "reis-jasmin", "amount": 200, "unit": "g", "note": "am besten Bruchreis (Asia-Laden)" },
+            { "key": "limette", "amount": 1, "unit": "Stk", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Für das Rof Petersilie, Knoblauch, Frühlingszwiebeln, Chili und ½ TL Salz fein hacken oder im Mörser zur Paste zerstoßen. Fischsteaks seitlich tief einschneiden und mit der Hälfte der Paste füllen.",
+            "Öl in einem großen, breiten Topf erhitzen, Fisch von beiden Seiten je 2 Minuten anbraten und herausnehmen.",
+            "Zwiebeln im Bratöl 5 Minuten weich braten. Tomatenmark und restliches Rof zugeben und 5 Minuten rösten, bis das Tomatenmark dunkelrot ist.",
+            "800 ml Wasser, Fischsauce, Tamarinde, Salz und Pfeffer zugeben. Karotten, Kohl, Aubergine und Süßkartoffel einlegen und 15 Minuten köcheln.",
+            "Fisch in die Sauce legen und 10 Minuten mitgaren. Fisch und Gemüse mit einer Schaumkelle herausnehmen und warm halten (z. B. im 80 °C warmen Ofen, abgedeckt).",
+            "Reis waschen. Brühe im Topf abmessen: Es werden 400 ml benötigt – zu viel einkochen, zu wenig mit Wasser auffüllen. Reis einrühren, aufkochen und zugedeckt bei kleinster Hitze 20 Minuten garen.",
+            "Reis auf eine große Platte geben, Fisch und Gemüse darauf anrichten und mit Limettenspalten servieren. Die angesetzte Kruste am Topfboden (Xoon) ist eine Delikatesse."
+          ],
+          "tip": "Etwas von der Gemüsesauce mit frischer Chili und Limettensaft verrührt ergibt eine schnelle Beilagensauce.",
+          "substitutes": [
+            "Guedj (fermentierter Fisch) → Fischsauce oder 1 Sardellenfilet",
+            "Bruchreis → Jasminreis, im Zerkleinerer kurz angebrochen",
+            "Süßkartoffel → Maniok (Afro-Laden) wie im Original"
+          ]
+        },
+        {
+          "id": "sn-yassa-poulet",
+          "title": "Poulet Yassa",
+          "local": "Yassa ginaar",
+          "type": "main",
+          "desc": "Zitronig marinierte Hähnchenkeulen auf einem Berg langsam geschmorter Senf-Zwiebeln – säuerlich, süß und leicht scharf.",
+          "time": 180,
+          "active": 40,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Geflügel", "Vorbereiten"],
+          "ingredients": [
+            { "key": "haehnchenkeule", "amount": 2, "unit": "Stk", "note": "ganze Keulen, ca. 700 g" },
+            { "key": "zwiebel", "amount": 4, "unit": "Stk", "note": "groß, in dünnen Halbringen" },
+            { "key": "zitrone", "amount": 2, "unit": "Stk", "note": "Saft" },
+            { "key": "dijonsenf", "amount": 2, "unit": "EL" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "note": "gehackt" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "fein gehackt, oder Habanero im Ganzen" },
+            { "key": "lorbeer", "amount": 2, "unit": "Blatt" },
+            { "key": "pflanzenoel", "amount": 4, "unit": "EL" },
+            { "key": "huehnerbruehe", "amount": 150, "unit": "ml" },
+            { "key": "oliven-gruen", "amount": 10, "unit": "Stk", "note": "optional" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Zwiebeln, Zitronensaft, Senf, Knoblauch, Chili, Lorbeer, 2 EL Öl, 1 TL Salz und Pfeffer in einer Schüssel vermengen. Hähnchen einritzen, unterheben und abgedeckt mindestens 2 Stunden (besser über Nacht) im Kühlschrank marinieren.",
+            "Hähnchen aus der Marinade nehmen und abtropfen lassen. Zwiebeln mit einer Schaumkelle herausheben, die Marinadeflüssigkeit aufbewahren.",
+            "Hähnchen im Backofen unter dem Grill (250 °C) oder in einer Pfanne mit 1 EL Öl von beiden Seiten je 5–6 Minuten kräftig bräunen.",
+            "Restliches Öl in einem Schmortopf erhitzen, Zwiebeln darin bei mittlerer Hitze 15–20 Minuten weich und hellbraun schmoren.",
+            "Marinadeflüssigkeit und Brühe zugeben, Hähnchen auf die Zwiebeln legen und zugedeckt 25–30 Minuten bei kleiner Hitze schmoren, bis das Fleisch gar ist. Oliven in den letzten 5 Minuten zugeben.",
+            "Reis währenddessen nach Packungsanweisung kochen. Yassa mit Salz und Zitrone abschmecken und auf dem Reis servieren."
+          ],
+          "tip": "Die Marinierzeit (2 Stunden) ist in der Gesamtzeit enthalten – über Nacht wird es noch besser. Auch mit Fisch (Yassa Poisson) ein Klassiker.",
+          "substitutes": [
+            "Dijonsenf → mittelscharfer Senf",
+            "Hähnchenkeulen → Hähnchenschenkel ohne Knochen (Schmorzeit 15–20 Minuten)"
+          ]
+        },
+        {
+          "id": "sn-mafe",
+          "title": "Mafé",
+          "local": "Maafe",
+          "type": "main",
+          "desc": "Cremiger Erdnusseintopf mit zartem Rindfleisch, Süßkartoffel und Tomate – wärmendes Soulfood aus ganz Westafrika.",
+          "time": 120,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Eintopf", "Fleisch"],
+          "ingredients": [
+            { "key": "rindergulasch", "amount": 400, "unit": "g" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "gehackt" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gehackt" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "im Ganzen, nach Geschmack" },
+            { "key": "tomatenmark", "amount": 2, "unit": "EL" },
+            { "key": "tomaten-dose", "amount": 0.5, "unit": "Dose" },
+            { "key": "erdnussbutter", "amount": 100, "unit": "g", "note": "ungesüßt, ohne Zuckerzusatz" },
+            { "key": "gemuesebruehe", "amount": 600, "unit": "ml" },
+            { "key": "suesskartoffel", "amount": 1, "unit": "Stk", "note": "ca. 300 g, in großen Würfeln" },
+            { "key": "karotte", "amount": 2, "unit": "Stk", "note": "in dicken Scheiben" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Fleisch trocken tupfen, salzen und im heißen Öl in einem Schmortopf rundum kräftig anbraten.",
+            "Zwiebel und Knoblauch zugeben und 3 Minuten mitbraten. Tomatenmark 2 Minuten mitrösten.",
+            "Tomaten und Brühe zugeben, Erdnussbutter darin glatt rühren. Chili einlegen.",
+            "Zugedeckt bei kleiner Hitze 60 Minuten köcheln, dabei öfter umrühren, damit nichts ansetzt.",
+            "Süßkartoffel und Karotten zugeben und weitere 25 Minuten garen, bis Gemüse und Fleisch weich sind und sich auf der Sauce ein leichter Ölfilm zeigt.",
+            "Reis währenddessen kochen. Chili entfernen, Mafé mit Salz und Pfeffer abschmecken und mit Reis servieren."
+          ],
+          "tip": "Schmeckt auch mit Hähnchenschenkeln (Garzeit dann nur 30 Minuten) oder vegan mit Kichererbsen und mehr Gemüse.",
+          "substitutes": [
+            "Erdnussbutter → 100 g geröstete Erdnüsse, fein gemahlen"
+          ]
+        },
+        {
+          "id": "sn-thiakry",
+          "title": "Thiakry",
+          "local": "Cakri",
+          "type": "dessert",
+          "desc": "Kühles Dessert aus süßem Joghurt mit Hirse- oder Couscousperlen, Muskat und Vanille – erfrischend und blitzschnell gemacht.",
+          "time": 20,
+          "active": 15,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "schnell"],
+          "ingredients": [
+            { "key": "couscous", "amount": 100, "unit": "g" },
+            { "key": "butter", "amount": 10, "unit": "g" },
+            { "key": "griechischer-joghurt", "amount": 400, "unit": "g" },
+            { "key": "kondensmilch-gezuckert", "amount": 100, "unit": "ml" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck" },
+            { "key": "muskat", "amount": 1, "unit": "Prise" },
+            { "key": "rosinen", "amount": 30, "unit": "g", "note": "optional" },
+            { "key": "salz", "amount": 1, "unit": "Prise" }
+          ],
+          "steps": [
+            "Couscous mit Butter und einer Prise Salz in einer Schüssel mischen, mit 100 ml kochendem Wasser übergießen und abgedeckt 5 Minuten quellen lassen.",
+            "Couscous mit einer Gabel auflockern und vollständig abkühlen lassen.",
+            "Joghurt, Kondensmilch, Vanillezucker und Muskat glatt rühren.",
+            "Couscous und Rosinen unterheben. Ist die Masse zu fest, mit etwas Milch verdünnen.",
+            "Gut gekühlt in Gläsern servieren."
+          ],
+          "tip": "Mit frischer Mango oder Ananas obendrauf wird es noch tropischer. Hält gekühlt 2 Tage.",
+          "substitutes": [
+            "Couscous → Hirse-Couscous (Arraw/Thiakry, Afro-Laden) wie im Original",
+            "Griechischer Joghurt → Naturjoghurt mit 2 EL Quark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ZA",
+      "name": "Südafrika",
+      "flag": "🇿🇦",
+      "region": "Afrika",
+      "intro": "Südafrikas „Regenbogenküche“ vereint Einflüsse der Kapmalaien, indischer Einwanderer, niederländischer Siedler und afrikanischer Völker. Typisch sind mild-süße Currys mit Trockenfrüchten, Maisbrei (Pap) und die Liebe zum Grillen – beim Braai mit Boerewors-Würsten trifft sich das ganze Land. Da echte Boerewors hierzulande kaum zu bekommen ist, stehen hier die großen Klassiker aus Topf und Ofen im Vordergrund.",
+      "recipes": [
+        {
+          "id": "za-bobotie",
+          "title": "Bobotie",
+          "local": "",
+          "type": "main",
+          "desc": "Kapmalaiischer Hackfleischauflauf mit Curry, Aprikosenkonfitüre und Rosinen unter einer goldenen Eierhaube – würzig, süß und herzhaft zugleich.",
+          "time": 70,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Ofen", "Fleisch"],
+          "ingredients": [
+            { "key": "toastbrot", "amount": 1, "unit": "Scheibe" },
+            { "key": "milch", "amount": 250, "unit": "ml", "note": "aufgeteilt" },
+            { "key": "pflanzenoel", "amount": 1, "unit": "EL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "gehackt" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gehackt" },
+            { "key": "rinderhack", "amount": 400, "unit": "g" },
+            { "key": "currypulver", "amount": 1, "unit": "EL", "note": "mild" },
+            { "key": "kurkuma", "amount": 0.5, "unit": "TL" },
+            { "key": "mango-chutney", "amount": 2, "unit": "EL" },
+            { "key": "aprikosenkonfituere", "amount": 1, "unit": "EL" },
+            { "key": "rosinen", "amount": 30, "unit": "g" },
+            { "key": "zitrone", "amount": 0.5, "unit": "Stk", "note": "Saft" },
+            { "key": "ei", "amount": 2, "unit": "Stk" },
+            { "key": "lorbeer", "amount": 3, "unit": "Blatt" },
+            { "key": "mandeln", "amount": 20, "unit": "g", "note": "gehobelt, optional" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Toastbrot in 100 ml Milch einweichen.",
+            "Öl in einer Pfanne erhitzen, Zwiebel 4 Minuten weich braten, Knoblauch, Curry und Kurkuma 1 Minute mitrösten.",
+            "Hackfleisch zugeben und krümelig braten, bis es nicht mehr rosa ist. Vom Herd nehmen.",
+            "Eingeweichtes Brot ausdrücken (Milch auffangen) und mit Chutney, Konfitüre, Rosinen, Zitronensaft, Mandeln, 1 TL Salz und Pfeffer unter das Hack mischen.",
+            "Masse in eine kleine Auflaufform (ca. 20 × 15 cm) füllen und glatt streichen.",
+            "Eier mit der aufgefangenen und der restlichen Milch (insgesamt 150 ml) sowie einer Prise Salz verquirlen, über das Hack gießen und die Lorbeerblätter hineinstecken.",
+            "30–35 Minuten backen, bis die Eiermasse gestockt und goldgelb ist."
+          ],
+          "tip": "Dazu gehört „Geelrys“: Reis mit 1 TL Kurkuma, 1 Zimtstange und einer Handvoll Rosinen gekocht, dazu Chutney und Bananenscheiben.",
+          "substitutes": [
+            "Rinderhack → Lammhack wie in vielen Kap-Rezepten",
+            "Mango-Chutney → Aprikosen- oder Pfirsich-Chutney"
+          ]
+        },
+        {
+          "id": "za-bunny-chow",
+          "title": "Bunny Chow",
+          "local": "",
+          "type": "main",
+          "desc": "Durbans Kultgericht: ein ausgehöhlter Weißbrotlaib, gefüllt mit scharfem Lamm-Kartoffel-Curry – Streetfood der indisch-südafrikanischen Küche.",
+          "time": 100,
+          "active": 30,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Curry", "Streetfood", "Fleisch", "scharf"],
+          "ingredients": [
+            { "key": "lammschulter", "amount": 400, "unit": "g", "note": "ohne Knochen, in 3 cm Würfeln" },
+            { "key": "pflanzenoel", "amount": 3, "unit": "EL" },
+            { "key": "zimtstange", "amount": 1, "unit": "Stk" },
+            { "key": "kardamom", "amount": 3, "unit": "Stk", "note": "angedrückt" },
+            { "key": "kreuzkuemmel-ganz", "amount": 1, "unit": "TL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "fein gehackt" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "note": "gerieben" },
+            { "key": "ingwer", "amount": 3, "unit": "cm", "note": "gerieben" },
+            { "key": "garam-masala", "amount": 2, "unit": "TL" },
+            { "key": "kurkuma", "amount": 0.5, "unit": "TL" },
+            { "key": "cayennepfeffer", "amount": 1, "unit": "TL", "note": "nach Geschmack" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "note": "gewürfelt" },
+            { "key": "kartoffel", "amount": 300, "unit": "g", "note": "in 3 cm Würfeln" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund" },
+            { "key": "toastbrot", "amount": 1, "unit": "Stk", "note": "ungeschnittenes Kastenweißbrot (ca. 500 g)" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Öl in einem Schmortopf erhitzen, Zimt, Kardamom und Kreuzkümmel 30 Sekunden anrösten, bis es duftet.",
+            "Zwiebel zugeben und 6–8 Minuten goldbraun braten. Knoblauch, Ingwer, Garam Masala, Kurkuma und Cayenne 1 Minute mitrösten.",
+            "Lamm zugeben, rundum anbraten und salzen. Tomaten zugeben und 5 Minuten einkochen.",
+            "300 ml Wasser angießen und zugedeckt bei kleiner Hitze 45 Minuten schmoren.",
+            "Kartoffeln zugeben und offen weitere 20–25 Minuten garen, bis Kartoffeln und Fleisch weich sind und die Sauce dicklich ist. Gehackten Koriander unterrühren.",
+            "Brot halbieren und jede Hälfte so aushöhlen, dass ein ca. 1,5 cm dicker Rand bleibt. Das herausgelöste Brotstück aufbewahren.",
+            "Curry in die Brothälften füllen, das Brotstück als „Deckel“ obenauf setzen und sofort servieren."
+          ],
+          "tip": "Gegessen wird mit den Händen: Mit dem Brotdeckel tunkt man die Sauce, dann wird die Brotwand nach und nach abgebrochen. Dazu passt ein Karotten-Chili-Salat (Sambals).",
+          "substitutes": [
+            "Lamm → Hähnchenschenkel (Schmorzeit 25 Minuten) oder vegetarisch mit Bohnen",
+            "Kastenweißbrot → großes Brötchen oder Ciabatta"
+          ]
+        },
+        {
+          "id": "za-chakalaka-pap",
+          "title": "Chakalaka mit Pap",
+          "local": "",
+          "type": "main",
+          "desc": "Würziges Gemüse-Bohnen-Relish aus den Townships von Johannesburg zu cremigem Maisbrei – Südafrikas Alltagsessen und Pflichtbeilage zu jedem Braai.",
+          "time": 40,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegetarisch", "Eintopf", "scharf"],
+          "ingredients": [
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Für das Chakalaka" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "gehackt", "group": "Für das Chakalaka" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gehackt", "group": "Für das Chakalaka" },
+            { "key": "ingwer", "amount": 2, "unit": "cm", "note": "gerieben", "group": "Für das Chakalaka" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "gehackt", "group": "Für das Chakalaka" },
+            { "key": "currypulver", "amount": 2, "unit": "TL", "group": "Für das Chakalaka" },
+            { "key": "paprika-rot", "amount": 1, "unit": "Stk", "note": "gewürfelt", "group": "Für das Chakalaka" },
+            { "key": "paprika-gruen", "amount": 1, "unit": "Stk", "note": "gewürfelt", "group": "Für das Chakalaka" },
+            { "key": "karotte", "amount": 2, "unit": "Stk", "note": "grob geraspelt", "group": "Für das Chakalaka" },
+            { "key": "tomaten-dose", "amount": 0.5, "unit": "Dose", "group": "Für das Chakalaka" },
+            { "key": "weisse-bohnen-dose", "amount": 1, "unit": "Dose", "note": "abgetropft", "group": "Für das Chakalaka" },
+            { "key": "zucker", "amount": 1, "unit": "TL", "group": "Für das Chakalaka" },
+            { "key": "polenta", "amount": 150, "unit": "g", "note": "fein, am besten weißes Maismehl", "group": "Für den Pap" },
+            { "key": "butter", "amount": 20, "unit": "g", "group": "Für den Pap" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Öl in einer Pfanne erhitzen, Zwiebel 3 Minuten anbraten. Knoblauch, Ingwer, Chili und Curry 1 Minute mitrösten.",
+            "Paprika und Karotten zugeben und 5 Minuten braten, bis sie etwas weicher werden.",
+            "Tomaten, Bohnen und Zucker zugeben, salzen und offen 15 Minuten köcheln, bis es dicklich ist.",
+            "Für den Pap 600 ml Wasser mit 1 TL Salz aufkochen. Maisgrieß unter ständigem Rühren mit dem Schneebesen einrieseln lassen.",
+            "Hitze auf kleinste Stufe reduzieren und den Pap zugedeckt 15–20 Minuten quellen lassen, dabei alle 5 Minuten kräftig mit einem Holzlöffel umrühren. Butter unterrühren.",
+            "Pap auf Teller geben, mit Chakalaka servieren."
+          ],
+          "tip": "Chakalaka schmeckt warm wie kalt und ist die perfekte Beilage zu Grillwürsten. Für festeren „Stywe Pap“ nur 450 ml Wasser verwenden.",
+          "substitutes": [
+            "Weiße Bohnen + Tomaten → 1 Dose Baked Beans (so in Südafrika üblich)",
+            "Weißes Maismehl (Afro-Laden: „White Maize Meal“) → feine Polenta"
+          ]
+        },
+        {
+          "id": "za-malva-pudding",
+          "title": "Malva Pudding",
+          "local": "Malvapoeding",
+          "type": "dessert",
+          "desc": "Saftiger, karamelliger Aprikosen-Schwammkuchen, der heiß mit Sahne-Butter-Sirup getränkt wird – Südafrikas Lieblingsdessert.",
+          "time": 55,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegetarisch", "Backen", "Ofen"],
+          "ingredients": [
+            { "key": "zucker", "amount": 120, "unit": "g", "group": "Für den Teig" },
+            { "key": "ei", "amount": 1, "unit": "Stk", "group": "Für den Teig" },
+            { "key": "aprikosenkonfituere", "amount": 1, "unit": "EL", "group": "Für den Teig" },
+            { "key": "mehl", "amount": 120, "unit": "g", "group": "Für den Teig" },
+            { "key": "backpulver", "amount": 1.5, "unit": "TL", "group": "Für den Teig" },
+            { "key": "salz", "amount": 1, "unit": "Prise", "group": "Für den Teig" },
+            { "key": "butter", "amount": 15, "unit": "g", "note": "geschmolzen", "group": "Für den Teig" },
+            { "key": "weissweinessig", "amount": 1, "unit": "TL", "group": "Für den Teig" },
+            { "key": "milch", "amount": 125, "unit": "ml", "group": "Für den Teig" },
+            { "key": "sahne", "amount": 125, "unit": "ml", "group": "Für die Sauce" },
+            { "key": "butter", "amount": 60, "unit": "g", "group": "Für die Sauce" },
+            { "key": "zucker", "amount": 80, "unit": "g", "group": "Für die Sauce" },
+            { "key": "vanillezucker", "amount": 1, "unit": "Pck", "group": "Für die Sauce" }
+          ],
+          "steps": [
+            "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Auflaufform (ca. 20 × 20 cm) buttern.",
+            "Zucker und Ei mit dem Handrührgerät 3–4 Minuten hell und schaumig schlagen. Konfitüre unterrühren.",
+            "Mehl, Backpulver und Salz mischen. Butter, Essig und Milch verrühren.",
+            "Mehlmischung und Milchmischung abwechselnd kurz unter die Eiermasse rühren.",
+            "Teig in die Form füllen und 30–35 Minuten backen, bis er tief goldbraun ist und ein Stäbchen sauber herauskommt.",
+            "Kurz vor Ende der Backzeit alle Sauce-Zutaten mit 60 ml Wasser aufkochen, bis Butter und Zucker gelöst sind.",
+            "Kuchen direkt nach dem Backen mehrmals mit einem Spieß einstechen und die heiße Sauce langsam darübergießen. 10 Minuten einziehen lassen und warm servieren."
+          ],
+          "tip": "Klassisch mit Vanillesauce (Custard) oder Vanilleeis servieren. Mit Natron statt Backpulver (1 TL) wird er authentischer dunkel und karamellig.",
+          "substitutes": [
+            "Aprikosenkonfitüre → Pfirsich- oder Orangenmarmelade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KE",
+      "name": "Kenia",
+      "flag": "🇰🇪",
+      "region": "Afrika",
+      "intro": "Kenias Küche ist bodenständig und ehrlich: Maisbrei (Ugali), Blattgemüse und gegrilltes Fleisch bilden den Alltag. An der Swahili-Küste bringen arabische und indische Händler seit Jahrhunderten Gewürze wie Kardamom, Nelken und Zimt ins Spiel – Pilau und Kokos-Mandazi zeugen davon. Am Wochenende trifft man sich zum Nyama Choma, dem gemeinsamen Grillfest.",
+      "recipes": [
+        {
+          "id": "ke-nyama-choma",
+          "title": "Nyama Choma mit Kachumbari",
+          "local": "Nyama choma",
+          "type": "main",
+          "desc": "Kenias Nationalgericht: schlicht gewürztes, über Holzkohle gegrilltes Fleisch mit frischem Tomaten-Zwiebel-Salat.",
+          "time": 100,
+          "active": 35,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Grill", "Fleisch", "Salat"],
+          "ingredients": [
+            { "key": "lammschulter", "amount": 600, "unit": "g", "note": "Lammkoteletts oder Keulenscheiben mit Knochen (in Kenia meist Ziege)" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gerieben" },
+            { "key": "ingwer", "amount": 2, "unit": "cm", "note": "gerieben" },
+            { "key": "zitrone", "amount": 1, "unit": "Stk", "note": "Saft" },
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL" },
+            { "key": "tomate", "amount": 3, "unit": "Stk", "note": "gewürfelt", "group": "Für das Kachumbari" },
+            { "key": "rote-zwiebel", "amount": 1, "unit": "Stk", "note": "in sehr dünnen Ringen", "group": "Für das Kachumbari" },
+            { "key": "chili-gruen", "amount": 1, "unit": "Stk", "note": "fein gehackt", "group": "Für das Kachumbari" },
+            { "key": "koriander-frisch", "amount": 0.5, "unit": "Bund", "note": "gehackt", "group": "Für das Kachumbari" },
+            { "key": "limette", "amount": 1, "unit": "Stk", "note": "Saft", "group": "Für das Kachumbari" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Fleisch mit Knoblauch, Ingwer, Zitronensaft, Öl, 1 TL Salz und Pfeffer einreiben und 1 Stunde bei Raumtemperatur marinieren.",
+            "Für das Kachumbari Zwiebelringe 10 Minuten in kaltem Salzwasser einweichen (nimmt die Schärfe), abgießen. Mit Tomaten, Chili, Koriander und Limettensaft mischen und salzen.",
+            "Grill auf mittlere bis hohe Hitze vorbereiten (alternativ Backofengrill 250 °C, oberste Schiene).",
+            "Fleisch je nach Dicke 6–8 Minuten pro Seite grillen, bis es außen kräftig gebräunt und innen durch, aber saftig ist.",
+            "5 Minuten ruhen lassen, in mundgerechte Stücke schneiden und mit grobem Salz bestreuen.",
+            "Mit Kachumbari und nach Wunsch Ugali servieren."
+          ],
+          "tip": "Die Marinierzeit (1 Stunde) ist in der Gesamtzeit enthalten. In Kenia wird das Fleisch am Tisch auf einem Holzbrett geschnitten und mit den Fingern gegessen – dazu Salz mit Chili zum Dippen.",
+          "substitutes": [
+            "Ziege → Lamm; Ziegenfleisch gibt es manchmal beim türkischen Metzger oder im Afro-Laden (TK)",
+            "Lamm → Rindersteak (kürzere Grillzeit)"
+          ]
+        },
+        {
+          "id": "ke-pilau",
+          "title": "Pilau",
+          "local": "",
+          "type": "main",
+          "desc": "Duftender Swahili-Gewürzreis mit Rindfleisch, Kreuzkümmel, Kardamom und Nelken – an der Küste Pflicht bei jeder Feier.",
+          "time": 110,
+          "active": 30,
+          "difficulty": 2,
+          "servings": 2,
+          "tags": ["Reis", "Fleisch", "festlich"],
+          "ingredients": [
+            { "key": "rindergulasch", "amount": 300, "unit": "g", "note": "in 2 cm Würfeln" },
+            { "key": "rinderbruehe", "amount": 700, "unit": "ml" },
+            { "key": "pflanzenoel", "amount": 3, "unit": "EL" },
+            { "key": "kreuzkuemmel-ganz", "amount": 1.5, "unit": "TL", "group": "Für das Pilau-Masala" },
+            { "key": "kardamom", "amount": 4, "unit": "Stk", "note": "angedrückt", "group": "Für das Pilau-Masala" },
+            { "key": "nelken", "amount": 4, "unit": "Stk", "group": "Für das Pilau-Masala" },
+            { "key": "zimtstange", "amount": 1, "unit": "Stk", "group": "Für das Pilau-Masala" },
+            { "key": "pfeffer", "amount": 0.5, "unit": "TL", "note": "ganze Körner", "group": "Für das Pilau-Masala" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk", "note": "in dünnen Ringen" },
+            { "key": "knoblauch", "amount": 3, "unit": "Zehe", "note": "gerieben" },
+            { "key": "ingwer", "amount": 2, "unit": "cm", "note": "gerieben" },
+            { "key": "tomate", "amount": 1, "unit": "Stk", "note": "gewürfelt" },
+            { "key": "reis-basmati", "amount": 200, "unit": "g" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Rindfleisch mit 500 ml Brühe aufkochen und zugedeckt 50–60 Minuten weich köcheln. Fleisch abgießen, die Brühe auffangen und mit der restlichen Brühe auf 400 ml ergänzen.",
+            "Reis waschen, bis das Wasser klar ist, und 15 Minuten in Wasser einweichen, dann abtropfen lassen.",
+            "Öl in einem schweren Topf erhitzen, Zwiebeln bei mittlerer Hitze 10–12 Minuten tief goldbraun braten – sie geben dem Pilau seine braune Farbe.",
+            "Pilau-Masala-Gewürze zugeben und 1 Minute rösten. Knoblauch, Ingwer und Tomate zugeben und 3 Minuten braten.",
+            "Fleisch zugeben und 2 Minuten anbraten. Reis unterrühren, bis alle Körner mit Öl überzogen sind.",
+            "400 ml Brühe angießen, salzen, aufkochen und zugedeckt bei kleinster Hitze 15 Minuten garen. Vom Herd nehmen und 10 Minuten ruhen lassen, dann mit einer Gabel auflockern."
+          ],
+          "tip": "Unbedingt mit Kachumbari servieren – die Frische passt perfekt zum warmen Gewürzreis. Fertiges „Pilau Masala“ gibt es im Afro- oder Indien-Laden.",
+          "substitutes": [
+            "Ganze Gewürze → 2 TL Garam Masala + 1 TL gemahlener Kreuzkümmel",
+            "Rind → Hähnchenschenkel (ohne Vorkochen, direkt mitbraten)"
+          ]
+        },
+        {
+          "id": "ke-ugali-sukuma-wiki",
+          "title": "Ugali mit Sukuma Wiki",
+          "local": "Ugali na sukuma wiki",
+          "type": "main",
+          "desc": "Fester weißer Maisbrei mit geschmortem Grünkohl, Tomaten und Zwiebeln – das Alltagsessen schlechthin in Kenia, einfach und sättigend.",
+          "time": 35,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegan", "Eintopf"],
+          "ingredients": [
+            { "key": "pflanzenoel", "amount": 2, "unit": "EL", "group": "Für das Sukuma Wiki" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "gehackt", "group": "Für das Sukuma Wiki" },
+            { "key": "knoblauch", "amount": 1, "unit": "Zehe", "note": "gehackt", "group": "Für das Sukuma Wiki" },
+            { "key": "tomate", "amount": 2, "unit": "Stk", "note": "gewürfelt", "group": "Für das Sukuma Wiki" },
+            { "key": "gruenkohl", "amount": 300, "unit": "g", "note": "ohne Strünke, in feinen Streifen", "group": "Für das Sukuma Wiki" },
+            { "key": "gemuesebruehe", "amount": 100, "unit": "ml", "group": "Für das Sukuma Wiki" },
+            { "key": "polenta", "amount": 200, "unit": "g", "note": "fein, am besten weißes Maismehl", "group": "Für das Ugali" },
+            { "key": "salz", "amount": null, "unit": "" },
+            { "key": "pfeffer", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Öl in einer Pfanne erhitzen, Zwiebel 4 Minuten glasig braten, Knoblauch 1 Minute mitbraten.",
+            "Tomaten zugeben und 3–4 Minuten zu einer Sauce einkochen.",
+            "Grünkohl und Brühe zugeben, salzen und pfeffern, zugedeckt 10–12 Minuten schmoren, bis der Kohl weich, aber noch grün ist.",
+            "Für das Ugali 500 ml Wasser mit ½ TL Salz aufkochen. Ein Drittel des Maismehls einrühren und 2 Minuten köcheln lassen.",
+            "Restliches Maismehl nach und nach zugeben und mit einem kräftigen Holzlöffel ständig rühren und gegen den Topfrand drücken, bis eine feste, glatte Masse entsteht, die sich vom Topf löst (ca. 5–8 Minuten).",
+            "Ugali auf einen nassen Teller stürzen, zu einem Laib formen und mit Sukuma Wiki servieren."
+          ],
+          "tip": "Gegessen wird mit der rechten Hand: Ein Stück Ugali abzupfen, mit dem Daumen eine Mulde drücken und damit das Gemüse aufnehmen. Dazu passt Nyama Choma.",
+          "substitutes": [
+            "Grünkohl (Collard Greens) → Mangold, Wirsing oder Blattspinat (kürzer garen)",
+            "Weißes Maismehl (Afro-Laden: „White Maize Meal“/„Unga“) → feine Polenta"
+          ]
+        },
+        {
+          "id": "ke-mandazi",
+          "title": "Mandazi",
+          "local": "",
+          "type": "dessert",
+          "desc": "Luftige Kokos-Kardamom-Krapfen in Dreiecksform – Kenias liebstes Gebäck zum Chai, außen goldbraun, innen fluffig.",
+          "time": 90,
+          "active": 35,
+          "difficulty": 2,
+          "servings": 4,
+          "tags": ["vegetarisch", "Snack", "Teig"],
+          "ingredients": [
+            { "key": "mehl", "amount": 250, "unit": "g" },
+            { "key": "zucker", "amount": 50, "unit": "g" },
+            { "key": "trockenhefe", "amount": 1, "unit": "TL" },
+            { "key": "kardamom", "amount": 5, "unit": "Stk", "note": "Samen fein gemörsert" },
+            { "key": "salz", "amount": 1, "unit": "Prise" },
+            { "key": "kokosmilch", "amount": 130, "unit": "ml", "note": "lauwarm" },
+            { "key": "ei", "amount": 1, "unit": "Stk" },
+            { "key": "butter", "amount": 15, "unit": "g", "note": "geschmolzen" },
+            { "key": "pflanzenoel", "amount": 750, "unit": "ml", "note": "zum Frittieren" }
+          ],
+          "steps": [
+            "Mehl, Zucker, Hefe, Kardamom und Salz mischen. Kokosmilch, Ei und Butter zugeben und 5–7 Minuten zu einem glatten, weichen Teig kneten.",
+            "Abgedeckt 45 Minuten an einem warmen Ort gehen lassen.",
+            "Teig auf bemehlter Fläche 1 cm dick ausrollen, in ca. 8 cm große Quadrate und diese diagonal in Dreiecke schneiden. 10 Minuten ruhen lassen.",
+            "Öl in einem Topf auf 170 °C erhitzen.",
+            "Mandazi portionsweise 2–3 Minuten pro Seite goldbraun frittieren, bis sie aufgehen.",
+            "Auf Küchenpapier abtropfen lassen und warm servieren."
+          ],
+          "tip": "Die Gehzeit (insgesamt 55 Minuten) ist in der Gesamtzeit enthalten. Klassisch zum Frühstück oder Nachmittags-Chai; auch mit Puderzucker bestäubt sehr gut.",
+          "substitutes": [
+            "Kokosmilch → Milch (dann weniger Kokosaroma)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "region": "Afrika",
+      "intro": "Ghanas Küche lebt von Suppen und Eintöpfen, die mit Fufu, Banku oder Reisbällchen gegessen werden, und von Erdnüssen, Kochbananen, Bohnen und rotem Palmöl. Jollof Rice ist auch hier Nationalstolz – der „Jollof-Krieg“ mit Nigeria ist legendär. Ebenso beliebt ist Waakye, Reis mit Bohnen, als Streetfood-Frühstück.",
+      "recipes": [
+        {
+          "id": "gh-nkatenkwan",
+          "title": "Nkatenkwan (Erdnusssuppe)",
+          "local": "Nkate nkwan",
+          "type": "main",
+          "desc": "Samtige, leicht scharfe Erdnusssuppe mit Hähnchen, Tomaten und Ingwer – sonntägliches Familienessen in ganz Ghana.",
+          "time": 75,
+          "active": 25,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Suppe", "Geflügel", "scharf"],
+          "ingredients": [
+            { "key": "haehnchenkeule", "amount": 4, "unit": "Stk", "note": "Unterschenkel oder 2 ganze Keulen, ca. 700 g" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk" },
+            { "key": "ingwer", "amount": 3, "unit": "cm" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "am besten Scotch Bonnet, im Ganzen" },
+            { "key": "tomate", "amount": 2, "unit": "Stk" },
+            { "key": "tomatenmark", "amount": 1, "unit": "EL" },
+            { "key": "erdnussbutter", "amount": 120, "unit": "g", "note": "ungesüßt" },
+            { "key": "huehnerbruehe", "amount": 800, "unit": "ml" },
+            { "key": "reis-langkorn", "amount": 150, "unit": "g", "note": "zum Servieren" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Zwiebel, Ingwer und Knoblauch grob schneiden und mit 2 EL Wasser fein pürieren.",
+            "Hähnchen mit der Hälfte der Paste und 1 TL Salz in einem Topf ohne Fett zugedeckt 10 Minuten bei mittlerer Hitze im eigenen Saft dämpfen.",
+            "Tomaten, Tomatenmark, restliche Paste, Chili und Brühe zugeben und 15 Minuten köcheln.",
+            "Tomaten und Chili herausnehmen, pürieren und zurück in den Topf geben (Chili nach Schärfewunsch nur teilweise).",
+            "Erdnussbutter mit etwas heißer Brühe glatt rühren und in die Suppe geben.",
+            "Offen 30 Minuten bei kleiner Hitze köcheln, gelegentlich umrühren, bis sich ein leichter roter Ölfilm auf der Oberfläche bildet. Mit Salz abschmecken.",
+            "Reis kochen und als Klöße geformt (Omo Tuo) oder einfach daneben servieren."
+          ],
+          "tip": "Traditionell mit Fufu oder Omo Tuo (weich gekochter Rundkornreis, zu Kugeln geformt). Fufu-Pulver gibt es im Afro-Laden.",
+          "substitutes": [
+            "Scotch Bonnet → Habanero oder 1–2 rote Chilischoten",
+            "Erdnussbutter → 120 g geröstete Erdnüsse, fein gemahlen"
+          ]
+        },
+        {
+          "id": "gh-red-red",
+          "title": "Red Red",
+          "local": "",
+          "type": "main",
+          "desc": "Augenbohnen in rotem Palmöl-Tomaten-Sud mit gebratenen Kochbananen – der Name kommt von den zwei roten Komponenten auf dem Teller.",
+          "time": 40,
+          "active": 30,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["vegan", "Eintopf"],
+          "ingredients": [
+            { "key": "augenbohnen", "amount": 2, "unit": "Dose", "note": "à 400 g, abgetropft (oder 200 g getrocknet, eingeweicht und 45 min gekocht)" },
+            { "key": "palmoel", "amount": 4, "unit": "EL" },
+            { "key": "zwiebel", "amount": 1, "unit": "Stk", "note": "fein gehackt" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe", "note": "gehackt" },
+            { "key": "ingwer", "amount": 2, "unit": "cm", "note": "gerieben" },
+            { "key": "chili-rot", "amount": 1, "unit": "Stk", "note": "fein gehackt" },
+            { "key": "tomaten-dose", "amount": 0.5, "unit": "Dose" },
+            { "key": "garnelen-getrocknet", "amount": 1, "unit": "EL", "note": "gemahlen, optional (dann nicht vegan)" },
+            { "key": "kochbanane", "amount": 2, "unit": "Stk", "note": "sehr reif, Schale fast schwarz" },
+            { "key": "pflanzenoel", "amount": 4, "unit": "EL", "note": "zum Braten" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "Palmöl in einem Topf bei mittlerer Hitze erwärmen, Zwiebel 5 Minuten weich braten.",
+            "Knoblauch, Ingwer und Chili 1 Minute mitbraten. Tomaten und Garnelen zugeben und 8 Minuten einkochen.",
+            "Bohnen und 100 ml Wasser zugeben, salzen und 10 Minuten köcheln. Einige Bohnen mit dem Löffel zerdrücken, damit es sämig wird.",
+            "Kochbananen schälen, schräg in 1 cm dicke Scheiben schneiden und leicht salzen.",
+            "Pflanzenöl in einer Pfanne erhitzen und die Kochbananen 2–3 Minuten pro Seite goldbraun und karamellig braten.",
+            "Bohnen mit den Kochbananen servieren."
+          ],
+          "tip": "Traditionell wird Gari (geröstetes Maniokgranulat, Afro-Laden) über die Bohnen gestreut – gibt Biss. Auch ein Spiegelei passt hervorragend.",
+          "substitutes": [
+            "Palmöl → Afro-Laden; ersatzweise Pflanzenöl mit 1 TL Paprika edelsüß",
+            "Augenbohnen → im türkischen Supermarkt („Börülce“) oder Kidneybohnen",
+            "Kochbanane → Afro-/Asia-Laden; ersatzweise Süßkartoffelscheiben"
+          ]
+        },
+        {
+          "id": "gh-light-soup",
+          "title": "Light Soup",
+          "local": "Nkrakra",
+          "type": "main",
+          "desc": "Klare, feurige Tomaten-Chili-Suppe mit Hähnchen und viel Ingwer – leicht, wärmend und das ghanaische Mittel gegen jede Erkältung.",
+          "time": 60,
+          "active": 20,
+          "difficulty": 1,
+          "servings": 2,
+          "tags": ["Suppe", "Geflügel", "scharf"],
+          "ingredients": [
+            { "key": "haehnchenkeule", "amount": 4, "unit": "Stk", "note": "Unterschenkel oder 2 ganze Keulen, ca. 700 g, in Stücke geteilt" },
+            { "key": "zwiebel", "amount": 2, "unit": "Stk" },
+            { "key": "ingwer", "amount": 4, "unit": "cm" },
+            { "key": "knoblauch", "amount": 2, "unit": "Zehe" },
+            { "key": "tomate", "amount": 4, "unit": "Stk" },
+            { "key": "chili-rot", "amount": 2, "unit": "Stk", "note": "am besten Scotch Bonnet, nach Geschmack" },
+            { "key": "tomatenmark", "amount": 1, "unit": "EL" },
+            { "key": "huehnerbruehe", "amount": 1000, "unit": "ml" },
+            { "key": "salz", "amount": null, "unit": "" }
+          ],
+          "steps": [
+            "1 Zwiebel, Ingwer und Knoblauch fein pürieren. Hähnchen mit der Paste und 1 TL Salz in einem Topf zugedeckt 10 Minuten bei mittlerer Hitze im eigenen Saft dämpfen.",
+            "Brühe, ganze Tomaten, die zweite Zwiebel (halbiert) und Chilis zugeben und 15 Minuten köcheln.",
+            "Tomaten, Zwiebel und Chilis herausnehmen, mit dem Tomatenmark und etwas Brühe fein pürieren (Chilis nach Schärfewunsch).",
+            "Püree durch ein Sieb zurück in den Topf streichen, damit die Suppe fein bleibt.",
+            "Weitere 20 Minuten köcheln, bis das Hähnchen zart ist. Mit Salz abschmecken."
+          ],
+          "tip": "Klassisch mit Fufu oder Omo Tuo – ersatzweise mit Reis oder Baguette. Statt Hähnchen ist auch Ziege, Lamm oder fester Fisch (letzte 10 Minuten) üblich.",
+          "substitutes": [
+            "Scotch Bonnet → Habanero oder rote Chilischoten"
+          ]
+        },
+        {
+          "id": "gh-nkate-cake",
+          "title": "Nkate Cake",
+          "local": "",
+          "type": "dessert",
+          "desc": "Knackiger Erdnusskrokant aus nur zwei Zutaten – Ghanas beliebte Süßigkeit vom Straßenstand.",
+          "time": 40,
+          "active": 15,
+          "difficulty": 1,
+          "servings": 4,
+          "tags": ["vegan", "Snack"],
+          "ingredients": [
+            { "key": "erdnuesse", "amount": 200, "unit": "g", "note": "geröstet, ungesalzen, gehäutet" },
+            { "key": "zucker", "amount": 150, "unit": "g" },
+            { "key": "salz", "amount": 1, "unit": "Prise" },
+            { "key": "pflanzenoel", "amount": 1, "unit": "TL", "note": "zum Einfetten" }
+          ],
+          "steps": [
+            "Ein Backpapier oder Brett leicht einölen, ebenso ein Nudelholz oder einen Löffel.",
+            "Erdnüsse in einer trockenen Pfanne 3–4 Minuten bei mittlerer Hitze erwärmen, herausnehmen.",
+            "Zucker in der Pfanne bei mittlerer Hitze ohne Rühren schmelzen lassen, nur gelegentlich schwenken, bis ein goldbrauner Karamell entsteht (ca. 5–7 Minuten).",
+            "Erdnüsse und Salz zügig unterrühren, bis alle Nüsse überzogen sind.",
+            "Masse sofort auf das Backpapier geben und ca. 1 cm dick ausrollen oder flach drücken. Vorsicht, sehr heiß!",
+            "Noch warm in Rauten oder Quadrate schneiden und 20 Minuten vollständig abkühlen und hart werden lassen."
+          ],
+          "tip": "Luftdicht verpackt hält Nkate Cake ca. 2 Wochen. Eine Prise Ingwerpulver im Karamell ist eine beliebte Variante.",
+          "substitutes": []
+        }
+      ]
+    }
+  ],
+  "newIngredients": {
+    "berbere": ["Berbere (äthiopische Gewürzmischung)", "asia", "vorrat"],
+    "injera": ["Injera (Teff-Fladenbrot)", "asia", "frisch"],
+    "palmoel": ["Rotes Palmöl", "asia", "vorrat"],
+    "egusi": ["Egusi (gemahlene Melonenkerne)", "asia", "vorrat"],
+    "garnelen-getrocknet": ["Getrocknete Garnelen / Crayfish", "asia", "vorrat"],
+    "aprikosenkonfituere": ["Aprikosenkonfitüre", "backen", "vorrat"],
+    "mango-chutney": ["Mango-Chutney", "konserven", "vorrat"],
+    "gruenkohl": ["Grünkohl", "gemuese", "frisch"],
+    "augenbohnen": ["Augenbohnen (Black-eyed Peas, Dose)", "konserven", "vorrat"]
+  }
+}
